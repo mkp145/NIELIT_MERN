@@ -1,0 +1,485 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'DM Serif Display', serif;
+}
+
+/* Header section styling */
+.banner {
+    width: 96%;
+    padding: 15px 30px;
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.logo {
+    padding-left: 24px;
+    height: 74px;
+    width: auto;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-text p {
+    margin: 0;
+    font-size: 14.4px;
+    color: #343434;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Emblem section styling */
+.emblem-section {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.emblem-text {
+    max-width: 354px;
+}
+
+.emblem-text p {
+    margin: 0;
+    font-size: 14.4px;
+    line-height: 1.4;
+    text-align: right;
+    color: #343434;
+    font-family: 'Inter', sans-serif;
+}
+
+.emblem {
+    flex: 0 0 auto;
+}
+
+.emblem-image {
+    height: 60px;
+    width: auto;
+}
+
+/*Header section ends*/
+
+
+/* Navigation bar styling */
+.navbar {
+    width: 100%;
+    box-shadow: 0px 10px 4px -3px rgba(0, 0, 0, 0.27);
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+    background-color: white;
+}
+
+.nav-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px 20px;
+    height: 50px;
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li {
+    float: left;
+    text-align: center;
+    padding-right: 7%;
+    padding-left: 5%;
+    padding-bottom: 1%;
+}
+
+.nav-links a {
+    text-decoration: none;
+    align-content: center;
+    font-size: 14.4px;
+    color: #343434;
+    padding-top: 17px;
+    display: inline-block;
+    font-family: 'Inter', sans-serif;
+    transition: 0.5s;
+}
+
+.nav-links a:hover {
+    transform: scale(1.1);
+    color: #343434;
+}
+
+.nav-links a:hover {
+    color: #000;
+    transition: 1.5s;
+}
+
+.Login {
+    font-family: 'Inter', sans-serif;
+    padding: 15px 25px;
+    border: unset;
+    border-radius: 15px;
+    color: #ffffff;
+    z-index: 1;
+    background: #0c66ed;
+    position: relative;
+    font-weight: bold;
+    font-size: 17px;
+    -webkit-box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
+    box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
+    transition: all 250ms;
+    overflow: hidden;
+}
+
+.Login::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 0;
+    border-radius: 15px;
+    background-color: #212121;
+    z-index: -1;
+    -webkit-box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
+    box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
+    transition: all 250ms
+}
+
+.Login:hover {
+    color: #0c66ed
+}
+
+.Login:hover::before {
+    width: 100%;
+}
+
+/* Navigation bar styling ends */
+
+
+/* Image show bar */
+.InstiImag {
+    margin-top: 10px;
+    display: flexbox;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.InImg {
+    max-width: 100%;
+}
+
+/* Image show bar ends */
+
+/*Courses cards */
+
+.courses-container {
+    background-color: whitesmoke;
+    max-height: 1400px;
+    max-width: 100%;
+}
+
+.courses-heading {
+    margin-left: 10px;
+    line-height: 44px;
+    color: #343434;
+    font-weight: 449;
+}
+
+.courses-heading p {
+    text-align: center;
+}
+
+.courses {
+    margin-left: 80px;
+    margin-right: 80px;
+    max-width: 1318px;
+    max-height: 1400px;
+    border-left: 1px solid rgb(185, 185, 185);
+    border-right: 1px solid rgb(185, 185, 185);
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+.col1 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+}
+
+.col2 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    border-bottom: 40px solid whitesmoke;
+}
+
+.cards {
+    background-color: white;
+    display: flexbox;
+    flex-direction: column;
+    margin-top: 40px;
+    height: 290px;
+    width: 238px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.cards a {
+    all: unset;
+}
+
+.cards img {
+    height: 187px;
+    width: 238px;
+    margin-bottom: 4px;
+}
+
+#ctext {
+    padding-right: 10px;
+    padding-left: 10px;
+    margin-top: 0;
+    font-size: 21px;
+    text-align: center;
+    font-weight: normal;
+    line-height: 26px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 444;
+    color: rgb(24, 25, 56);
+}
+
+/*Courses cards ends*/
+
+/*Facilities col*/
+.fac-contain {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    max-height: 8200px;
+    background-color: rgb(233, 236, 239);
+    margin-left: 70px;
+    margin-right: 70px;
+}
+
+.fac-contain hr {
+    margin-left: 40px;
+    width: 96%;
+}
+
+.left-bar {
+    display: flex;
+    flex-direction: row;
+    margin-left: 60px;
+    max-height: 205px;
+    max-width: 1320px;
+    margin-top: 40px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+.col-img-l img {
+    height: 125px;
+    width: 188px;
+}
+
+.left-bar h5,
+.right-bar h5 {
+    all: unset;
+    font-size: 24px;
+    font-weight: 640;
+    color: rgb(24, 29, 56);
+}
+
+.left-bar p,
+.right-bar p {
+    margin-top: 14px;
+}
+
+.col-txt-l {
+    margin-left: 20px;
+    color: rgb(30, 30, 30);
+}
+
+.right-bar {
+    display: flex;
+    flex-direction: row-reverse;
+    margin-left: 60px;
+    max-height: 205px;
+    max-width: 1320px;
+    margin-right: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.col-img-r img {
+    height: 125px;
+    width: 188px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+.col-txt-l {
+    margin-top: 0;
+    margin-left: 20px;
+    color: rgb(30, 30, 30);
+}
+
+/*Facilities col ends*/
+
+/*Footer*/
+.foot-cont {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(4, 84, 124);
+    max-width: 1700px;
+    max-height: 424px;
+}
+
+.foot-cont a {
+    all: unset;
+}
+
+.foot-cont h5 {
+    all: unset;
+    font-size: 24px;
+    color: #ffffff;
+    font-weight: 450;
+}
+
+.links {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: row;
+    max-width: 1440px;
+    max-height: 279px;
+    margin-left: 150px;
+    gap: 140px;
+}
+
+.q-links {
+    display: flex;
+    flex-direction: column;
+    max-height: 240px;
+    max-width: 250px;
+}
+
+.q-links li {
+    color: #FFFFFF;
+    font-size: 15px;
+    line-height: 2;
+    cursor: pointer;
+    transition: transform 0.5s ease-in-out;
+}
+
+.q-links ul {
+    margin-top: 16px;
+    margin-left: 40px;
+}
+
+.q-links li:hover {
+    transform: scale(1.1);
+}
+
+.addr p {
+    margin-top: 20px;
+    color: #FFFFFF;
+    font-size: 15px;
+}
+
+.addr {
+    display: flex;
+    flex-direction: column;
+    max-width: 220px;
+}
+
+.addr img {
+    float: left;
+    height: 42px;
+    width: 42px;
+}
+
+#addr-han {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+}
+
+#addr-han img {
+    transition: transform 0.4s ease;
+    cursor: pointer;
+}
+
+#addr-han img:hover {
+    transform: scale(1.1);
+}
+
+.gallery {
+    display: block;
+    flex-direction: row;
+    max-width: 400px;
+    max-height: 300px;
+}
+
+.gal-img {
+    margin-top: 22px;
+}
+
+.gallery img {
+    height: 60px;
+    width: 90px;
+}
+
+.col-1,
+.col-2,
+.col-3,
+.col-4,
+.col-5,
+.col-6 {
+    display: flexbox;
+    flex-wrap: wrap;
+    float: left;
+    border: 5px solid white;
+    margin-right: 5px;
+}
+
+.col-1,
+.col-2,
+.col-3 {
+    margin-bottom: 5px;
+}
+
+.copyright h6 {
+    all: unset;
+    color: #ffffff;
+}
+
+.copyright {
+    margin-left: 40%;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+/*Footer ends*/

@@ -1,0 +1,420 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #fafafd;
+    /*Change bg color for only the login part*/
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Inter', sans-serif;
+}
+
+/*Login form*/
+
+.login {
+    display: flex;
+    font-family: 'DM Serif Display', serif;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+    margin-left: 560px;
+    max-width: 400px;
+    max-height: 780px;
+    border-radius: 20px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+
+}
+
+.login h4 {
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 40px;
+    font-size: 28px;
+    color: #181D38;
+    text-align: center;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.login h5 {
+    font-weight: 400;
+    font-size: 19px;
+    color: #1E1E1E;
+    text-align: left;
+    margin-bottom: 20px;
+    margin-top: 28px;
+}
+
+.login h6 {
+    font-size: 14px;
+    color: #1E1E1E;
+    text-align: center;
+    margin-bottom: 0;
+    font-weight: normal;
+}
+
+.userd {
+    margin-top: 40px;
+    margin-bottom: 50px;
+    margin-left: 30px;
+}
+
+.userd input {
+    width: 300px;
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+    background-color: #FAFAFD;
+}
+
+.userd input:focus {
+    border-color: #4A90E2;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+}
+
+.login a {
+    all: unset;
+}
+
+.Logi {
+    margin-left: 48px;
+    margin-top: 40px;
+    margin-bottom: 0;
+    font-family: 'Inter', sans-serif;
+    padding: 15px 25px;
+    border: unset;
+    border-radius: 15px;
+    color: #ffffff;
+    z-index: 1;
+    background: #1A3B6D;
+    position: relative;
+    font-weight: bold;
+    font-size: 22px;
+    -webkit-box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
+    box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
+    transition: all 250ms;
+    overflow: hidden;
+    width: 247px;
+    height: 60px;
+}
+
+.Logi::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 0;
+    border-radius: 15px;
+    background-color: #212121;
+    z-index: -1;
+    -webkit-box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
+    box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
+    transition: all 250ms
+}
+
+.Logi:hover {
+    color: #0c66ed
+}
+
+.Logi:hover::before {
+    width: 100%;
+}
+
+.copyright_login h6 {
+    all: unset;
+    color: #1E1E1E;
+}
+
+.copyright_login {
+    margin-left: 40%;
+    margin-top: 20px;
+    margin-right: 41%;
+    margin-bottom: 40px;
+}
+
+/*Login form ends*/
+
+/*About us*/
+.head-container {
+    margin-top: 12px;
+    max-width: 100%;
+    background-color: #181D38;
+    height: 200px;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#title {
+    margin-top: 50px;
+}
+
+#title h2 {
+    all: unset;
+    font-size: 64px;
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.about {
+    margin-top: 40px;
+    margin-left: 100px;
+    margin-right: 100px;
+    line-height: 1.45;
+    text-align: left;
+}
+
+.about p {
+    font-size: 16px;
+}
+
+.about ul {
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+/*About us ends*/
+
+
+/*Forgot password block*/
+
+.forgot-block {
+    background-color: #121a3b;
+    height: 280px;
+    max-width: 100%;
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.forgot-block h2 {
+    all: unset;
+    font-size: 64px;
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.forgot-card {
+    margin-top: 80px;
+    max-height: 301px;
+    width: 506px;
+    background-color: #FAFAFD;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+    border-radius: 14px;
+}
+
+.forgot-card h4 {
+    all: unset;
+    font-size: 25px;
+    color: #222222;
+    font-weight: 500;
+}
+
+#title {
+    margin-top: 40px;
+}
+
+#title h4 {
+    font-size: 30px;
+}
+
+.forgot-card input {
+    margin-top: 30px;
+    width: 300px;
+    padding: 10px 15px;
+    font-size: 20px;
+    color: #1E1E1E;
+    border: 2px solid #ccc;
+    border-radius: 22px;
+    outline: none;
+    transition: 0.3s;
+    background-color: #FAFAFD;
+}
+
+.forgot-card input::placeholder {
+    font-size: 20px;
+}
+
+.forgot-card input:focus {
+    border-color: #4A90E2;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+}
+
+a {
+    all: unset;
+}
+
+.forgot-block a h4 {
+    all: unset;
+    font-size: 22px;
+    color: #04547C;
+    text-align: left;
+}
+
+#reset {
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.copyright_forgot h6 {
+    all: unset;
+    color: #1E1E1E;
+}
+
+.copyright_forgot {
+    margin-left: 42%;
+    margin-top: 260px;
+    margin-right: 40%;
+}
+
+/*Forgot password block*/
+
+/*Available Course container*/
+
+.courses-data {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.Course_cont {
+    color: #1E1E1E;
+}
+
+.Course_header {
+    margin-left: 4%;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.Course_header h5 {
+    all: unset;
+    font-size: 32px;
+}
+
+.head-box {
+    display: flex;
+    flex-direction: row;
+    gap: 2px;
+    margin-top: 40px;
+    margin-left: 4%;
+}
+
+.head-box h4 {
+    all: unset;
+    font-size: 22px;
+    margin: 0;
+}
+
+.table-1 {
+    margin-right: 24%;
+    margin-left: 26%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+.table_course th {
+    background-color: #F5F5FF;
+    font-weight: normal;
+    font-size: 20px;
+    outline: 1px solid rgb(176, 175, 175);
+    border: 1px solid white;
+    border-radius: 4px;
+    padding: 6px;
+    margin-left: 20%;
+}
+
+.table_course tbody td {
+    outline: 1px solid rgb(176, 175, 175);
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 4px;
+}
+
+.tr-alternate {
+    background-color: #F5F5FF;
+}
+
+.table-2 {
+    margin-right: 19%;
+    margin-left: 14%;
+    margin-top: 20px;
+}
+
+
+.table-3 {
+    margin-right: 1%;
+    margin-top: 20px;
+}
+
+/*Available Course container ends*/
+
+/*Contact Us*/
+
+.contact-container {
+    margin-top: 50px;
+}
+
+#contact_subhead {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #07507B;
+    height: 100px;
+    margin-left: 72px;
+    margin-right: 72px;
+}
+
+#contact_subhead h4 {
+    font-size: 32px;
+    color: white;
+    font-weight: 500;
+}
+
+.contact_campus_head_cont {
+    margin-left: 72px;
+    margin-right: 72px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    row-gap: 40px;
+    padding: 40px;
+    align-items: start;
+    background-color: #F5F5FF;
+}
+
+.contact-item {
+    line-height: 1.5;
+    margin-top: 0;
+}
+
+.contact-item h5 {
+    font-weight: 400;
+    font-size: 16px;
+    color: #07507B;
+}
+
+.contact-item p {
+    font-size: 16px;
+    color: #1E1E1E;
+}
+
+/*Contact Us ends*/
