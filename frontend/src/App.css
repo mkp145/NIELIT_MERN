@@ -15,7 +15,7 @@ h6 {
 
 /* Header section styling */
 .banner {
-    width: 96%;
+    width: 100%;
     padding: 15px 30px;
     background-color: #fff;
     display: flex;
@@ -133,39 +133,33 @@ h6 {
 }
 
 .Login {
+    display: inline-block;
     font-family: 'Inter', sans-serif;
     padding: 15px 25px;
-    border: unset;
     border-radius: 15px;
-    color: #ffffff;
-    z-index: 1;
     background: #0c66ed;
-    position: relative;
+    color: #ffffff !important;
+    text-decoration: none;
     font-weight: bold;
     font-size: 17px;
-    -webkit-box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
-    box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
-    transition: all 250ms;
+    position: relative;
     overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
 }
 
 .Login::before {
     content: "";
     position: absolute;
-    top: 0;
-    left: 0;
-    height: 100%;
+    inset: 0;
     width: 0;
-    border-radius: 15px;
-    background-color: #212121;
+    background: #212121;
+    transition: width 0.3s ease;
     z-index: -1;
-    -webkit-box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
-    box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
-    transition: all 250ms
 }
 
 .Login:hover {
-    color: #0c66ed
+    color: #ffffff !important;
 }
 
 .Login:hover::before {
@@ -190,86 +184,212 @@ h6 {
 /* Image show bar ends */
 
 /*Courses cards */
+/* ===========================
+   COURSES SECTION
+=========================== */
 
 .courses-container {
     background-color: whitesmoke;
-    max-height: 1400px;
-    max-width: 100%;
+    width: 100%;
+    padding: 40px 0;
 }
 
 .courses-heading {
-    margin-left: 10px;
-    line-height: 44px;
+    margin: 0 15px 30px;
     color: #343434;
-    font-weight: 449;
+    text-align: center;
 }
 
-.courses-heading p {
-    text-align: center;
+.courses-heading p:first-child {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.courses-heading p:nth-child(2) {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.courses-heading p:last-child {
+    font-size: 20px;
 }
 
 .courses {
-    margin-left: 80px;
-    margin-right: 80px;
-    max-width: 1318px;
-    max-height: 1400px;
-    border-left: 1px solid rgb(185, 185, 185);
-    border-right: 1px solid rgb(185, 185, 185);
-    padding-left: 24px;
-    padding-right: 24px;
+    max-width: 1300px;
+    margin: auto;
+    padding: 0 20px 40px;
+    border-left: 1px solid rgb(185,185,185);
+    border-right: 1px solid rgb(185,185,185);
 }
 
-.col1 {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 24px;
-    justify-content: center;
-}
-
+.col1,
 .col2 {
     display: flex;
     flex-wrap: wrap;
-    gap: 24px;
     justify-content: center;
-    border-bottom: 40px solid whitesmoke;
+    gap: 25px;
+}
+
+.col2 {
+    padding-bottom: 40px;
 }
 
 .cards {
-    background-color: white;
-    display: flexbox;
-    flex-direction: column;
-    margin-top: 40px;
-    height: 290px;
     width: 238px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,.25);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.cards:hover {
+    transform: translateY(-5px);
 }
 
 .cards a {
-    all: unset;
+    display: block;
+    text-decoration: none;
+    color: inherit;
 }
 
 .cards img {
+    width: 100%;
     height: 187px;
-    width: 238px;
-    margin-bottom: 4px;
+    object-fit: cover;
+    display: block;
 }
 
 #ctext {
-    padding-right: 10px;
-    padding-left: 10px;
-    margin-top: 0;
-    font-size: 21px;
+    padding: 15px;
+    font-size: 20px;
+    line-height: 1.4;
     text-align: center;
-    font-weight: normal;
-    line-height: 26px;
+    color: rgb(24,25,56);
     font-family: 'Inter', sans-serif;
-    font-weight: 444;
-    color: rgb(24, 25, 56);
+    font-weight: 500;
+}
+
+/* ===========================
+   TABLET
+=========================== */
+
+@media (max-width:992px){
+
+    .courses{
+        margin:0 20px;
+        border:none;
+    }
+
+    .courses-heading p:first-child{
+        font-size:28px;
+    }
+
+    .courses-heading p:nth-child(2){
+        font-size:22px;
+    }
+
+    .courses-heading p:last-child{
+        font-size:18px;
+    }
+
+    .cards{
+        width:220px;
+    }
+
+    .cards img{
+        height:170px;
+    }
+
+    #ctext{
+        font-size:18px;
+    }
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media (max-width:768px){
+
+    .courses{
+        margin:0 10px;
+        padding:0 10px 30px;
+    }
+
+    .col1,
+    .col2{
+        flex-direction:column;
+        align-items:center;
+        gap:20px;
+    }
+
+    .cards{
+        width:95%;
+        max-width:340px;
+    }
+
+    .cards img{
+        width:100%;
+        height:220px;
+    }
+
+    #ctext{
+        font-size:18px;
+    }
+
+    .courses-heading p:first-child{
+        font-size:24px;
+    }
+
+    .courses-heading p:nth-child(2){
+        font-size:20px;
+    }
+
+    .courses-heading p:last-child{
+        font-size:17px;
+    }
+}
+
+/* ===========================
+   SMALL MOBILE
+=========================== */
+
+@media (max-width:480px){
+
+    .courses-container{
+        padding:25px 0;
+    }
+
+    .cards{
+        width:100%;
+    }
+
+    .cards img{
+        height:200px;
+    }
+
+    .courses-heading p:first-child{
+        font-size:22px;
+    }
+
+    .courses-heading p:nth-child(2){
+        font-size:18px;
+    }
+
+    .courses-heading p:last-child{
+        font-size:16px;
+    }
+
+    #ctext{
+        font-size:17px;
+    }
 }
 
 /*Courses cards ends*/
 
-/*Facilities col*/
+
+
 .fac-contain {
     margin-top: 40px;
     display: flex;
@@ -279,6 +399,10 @@ h6 {
     background-color: rgb(233, 236, 239);
     margin-left: 70px;
     margin-right: 70px;
+    width: calc(100% - 140px);
+    margin: 40px 70px;
+    background: rgb(233, 236, 239);
+    padding: 20px 0;
 }
 
 .fac-contain hr {
@@ -288,18 +412,19 @@ h6 {
 
 .left-bar {
     display: flex;
-    flex-direction: row;
-    margin-left: 60px;
-    max-height: 205px;
+    align-items: flex-start;
+    gap: 20px;
+    margin: 40px 20px;
     max-width: 1320px;
-    margin-top: 40px;
-    margin-right: 20px;
-    margin-bottom: 20px;
+    height: auto;
 }
 
-.col-img-l img {
-    height: 125px;
-    width: 188px;
+.col-img-l img,
+.col-img-r img {
+    width: 220px;
+    height: 150px;
+    object-fit: cover;
+    display: block;
 }
 
 .left-bar h5,
@@ -323,20 +448,16 @@ h6 {
 .right-bar {
     display: flex;
     flex-direction: row-reverse;
-    margin-left: 60px;
-    max-height: 205px;
+    align-items: flex-start;
+    gap: 20px;
+    margin: 40px 20px;
     max-width: 1320px;
-    margin-right: 20px;
-    margin-right: 20px;
-    margin-bottom: 20px;
-    margin-top: 20px;
+    height: auto;
 }
 
-.col-img-r img {
-    height: 125px;
-    width: 188px;
-    margin-left: 20px;
-    margin-top: 20px;
+.col-txt-l,
+.col-txt-r {
+    flex: 1;
 }
 
 .col-txt-l {
@@ -345,10 +466,10 @@ h6 {
     color: rgb(30, 30, 30);
 }
 
-/*Facilities col ends*/
+/*Facilities col ends */
 
 /*Footer*/
-.foot-cont {
+/* .foot-cont {
     margin-top: 50px;
     display: flex;
     flex-direction: column;
@@ -480,6 +601,399 @@ h6 {
     margin-left: 40%;
     margin-top: 20px;
     margin-bottom: 40px;
-}
+} */
 
 /*Footer ends*/
+
+/* ===========================================
+   RESPONSIVE DESIGN
+=========================================== */
+
+/* Tablet */
+@media (max-width: 992px) {
+
+    /* Header */
+    .banner {
+        width: 100%;
+        padding: 15px;
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .logo {
+        padding-left: 0;
+    }
+
+    .logo-section,
+    .emblem-section {
+        justify-content: center;
+    }
+
+    .emblem-text p {
+        text-align: center;
+    }
+
+    /* Course Cards */
+    .courses {
+        margin: 0 20px;
+        padding: 20px;
+        border: none;
+    }
+
+    .cards {
+        width: 280px;
+        height: auto;
+    }
+
+    .cards img {
+        width: 100%;
+        height: 200px;
+    }
+
+    #ctext {
+        font-size: 18px;
+        padding: 15px;
+    }
+
+    /* Facilities */
+
+    /* ===========================
+   Facilities Section
+=========================== */
+
+    .fac-contain {
+        margin: 40px 70px;
+        background: rgb(233, 236, 239);
+        display: flex;
+        flex-direction: column;
+        padding: 30px 0;
+    }
+
+    .fac-contain hr {
+        width: 95%;
+        margin: 0 auto;
+    }
+
+    /* Left Layout */
+
+    .left-bar {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        margin: 40px;
+    }
+
+    .col-img-l img {
+        width: 190px;
+        height: 125px;
+        object-fit: cover;
+    }
+
+    .col-txt-l {
+        flex: 1;
+    }
+
+    .col-txt-l h5 {
+        font-size: 24px;
+        color: rgb(24, 29, 56);
+        margin-bottom: 12px;
+    }
+
+    .col-txt-l p {
+        line-height: 1.8;
+        color: rgb(30, 30, 30);
+    }
+
+    /* Right Layout */
+
+    .right-bar {
+        display: flex;
+        flex-direction: row-reverse;
+        align-items: center;
+        gap: 30px;
+        margin: 40px;
+    }
+
+    .col-img-r img {
+        width: 190px;
+        height: 125px;
+        object-fit: cover;
+    }
+
+    .col-txt-r {
+        flex: 1;
+    }
+
+    .col-txt-r h5 {
+        font-size: 24px;
+        color: rgb(24, 29, 56);
+        margin-bottom: 12px;
+    }
+
+    .col-txt-r p {
+        line-height: 1.8;
+        color: rgb(30, 30, 30);
+    }
+
+    /* ===========================
+   Tablet
+=========================== */
+
+    @media (max-width:992px) {
+
+        .fac-contain {
+            margin: 30px;
+        }
+
+        .left-bar,
+        .right-bar {
+            gap: 20px;
+            margin: 30px;
+        }
+
+    }
+
+    /* ===========================
+   Mobile
+=========================== */
+
+    @media (max-width:768px) {
+
+        .fac-contain {
+            margin: 15px;
+            padding: 20px 0;
+        }
+
+        .left-bar,
+        .right-bar {
+            flex-direction: column;
+            text-align: center;
+            margin: 25px 15px;
+            gap: 20px;
+        }
+
+        .col-img-l img,
+        .col-img-r img {
+            width: 100%;
+            max-width: 320px;
+            height: auto;
+        }
+
+        .col-txt-l,
+        .col-txt-r {
+            width: 100%;
+        }
+
+        .col-txt-l h5,
+        .col-txt-r h5 {
+            font-size: 22px;
+        }
+
+        .col-txt-l p,
+        .col-txt-r p {
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+    }
+
+    /* ===========================
+   Small Phones
+=========================== */
+
+    @media (max-width:480px) {
+
+        .fac-contain {
+            margin: 10px;
+        }
+
+        .col-img-l img,
+        .col-img-r img {
+            max-width: 260px;
+        }
+
+        .col-txt-l h5,
+        .col-txt-r h5 {
+            font-size: 20px;
+        }
+
+        .col-txt-l p,
+        .col-txt-r p {
+            font-size: 14px;
+        }
+
+    }
+
+    /* Footer */
+
+    .links {
+        margin: 40px 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 40px;
+    }
+
+    .gallery {
+        text-align: center;
+    }
+
+    .copyright {
+        margin: 30px auto;
+        text-align: center;
+    }
+}
+
+/* Mobile */
+@media (max-width:768px) {
+
+    .courses-heading p:nth-child(2) {
+        font-size: 24px !important;
+    }
+
+    .courses-heading p:nth-child(3) {
+        font-size: 18px !important;
+    }
+
+    .courses-heading p:nth-child(4) {
+        font-size: 16px !important;
+    }
+
+    .courses {
+        margin: 0 10px;
+        padding: 10px;
+    }
+
+    .cards {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .cards img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .fac-contain {
+        margin: 20px 10px;
+        padding: 20px 10px;
+    }
+
+    .left-bar,
+    .right-bar {
+        margin: 20px 0;
+        padding: 0 10px;
+    }
+
+    .left-bar h5,
+    .right-bar h5 {
+        font-size: 22px;
+    }
+
+    .left-bar p,
+    .right-bar p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .links {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        margin: 30px 15px;
+        gap: 30px;
+    }
+
+    .q-links ul {
+        margin-left: 0;
+        list-style: none;
+    }
+
+    .addr {
+        text-align: center;
+    }
+
+    #addr-han {
+        justify-content: center;
+    }
+
+    .gallery {
+        text-align: center;
+    }
+
+    .copyright {
+        margin: 25px auto;
+        text-align: center;
+    }
+}
+
+/* Small Phones */
+@media (max-width:480px) {
+
+    .banner {
+        padding: 10px;
+    }
+
+    .logo {
+        height: 55px;
+    }
+
+    .emblem-image {
+        height: 50px;
+    }
+
+    .logo-text p,
+    .emblem-text p {
+        font-size: 12px;
+    }
+
+    .courses-heading {
+        line-height: 1.5;
+    }
+
+    .courses-heading p:nth-child(2) {
+        font-size: 22px !important;
+    }
+
+    .courses-heading p:nth-child(3) {
+        font-size: 18px !important;
+    }
+
+    .courses-heading p:nth-child(4) {
+        font-size: 15px !important;
+    }
+
+    .cards {
+        max-width: 100%;
+    }
+
+    .cards img {
+        height: 190px;
+    }
+
+    #ctext {
+        font-size: 17px;
+        line-height: 24px;
+    }
+
+    .col-img-l img,
+    .col-img-r img {
+        width: 100%;
+        max-width: 220px;
+        height: auto;
+    }
+
+    .foot-cont {
+        max-height: none;
+    }
+
+    .foot-cont h5 {
+        font-size: 20px;
+    }
+
+    .gallery img {
+        width: 75px;
+        height: 50px;
+    }
+}

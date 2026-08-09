@@ -1,0 +1,293 @@
+/* ==========================================
+   FORGOT PASSWORD PAGE
+========================================== */
+
+body{
+    margin:0;
+    padding:0;
+    background:#fafafd;
+    font-family:'Inter',sans-serif;
+}
+
+/* ==========================================
+   HEADER SECTION
+========================================== */
+
+.forgot-block{
+    width:100%;
+    min-height:420px;
+    background:#121a3b;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    padding:50px 20px 120px;
+    box-sizing:border-box;
+}
+
+#title{
+    margin-top:20px;
+}
+
+#title h2{
+    margin:0;
+    font-size:52px;
+    color:#fff;
+    font-weight:700;
+    text-align:center;
+}
+
+/* ==========================================
+   CARD
+========================================== */
+
+.forgot-card{
+    width:520px;
+    max-width:95%;
+
+    margin-top:70px;
+    padding:40px 35px;
+
+    background:#fff;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    border-radius:18px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+    box-sizing:border-box;
+}
+
+.forgot-card h4{
+    margin:0;
+    font-size:30px;
+    color:#222;
+    font-weight:600;
+}
+
+/* ==========================================
+   INPUT
+========================================== */
+
+.forgot-card input{
+    width:100%;
+    margin-top:30px;
+
+    padding:15px 18px;
+
+    font-size:17px;
+
+    border:2px solid #d9d9d9;
+    border-radius:12px;
+
+    outline:none;
+
+    transition:.3s;
+    box-sizing:border-box;
+}
+
+.forgot-card input::placeholder{
+    color:#999;
+}
+
+.forgot-card input:focus{
+    border-color:#0c66ed;
+    box-shadow:0 0 10px rgba(12,102,237,.2);
+}
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+#reset{
+    width:100%;
+    margin-top:25px;
+
+    padding:15px;
+
+    border:none;
+    border-radius:12px;
+
+    background:linear-gradient(135deg,#04547C,#0C66ED);
+
+    color:#fff;
+
+    font-size:18px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+#reset:hover{
+    transform:translateY(-2px);
+    box-shadow:0 12px 25px rgba(12,102,237,.35);
+}
+
+#reset:active{
+    transform:scale(.98);
+}
+
+#reset:disabled{
+    opacity:.7;
+    cursor:not-allowed;
+}
+
+/* ==========================================
+   SUCCESS MESSAGE
+========================================== */
+
+.success-message{
+
+    width:100%;
+    margin-top:20px;
+
+    padding:12px;
+
+    background:#eaf8ee;
+    color:#198754;
+
+    border:1px solid #b8e6c7;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    font-size:15px;
+    font-weight:600;
+
+    box-sizing:border-box;
+}
+
+/* ==========================================
+   ERROR MESSAGE
+========================================== */
+
+.error-message{
+
+    width:100%;
+    margin-top:20px;
+
+    padding:12px;
+
+    background:#fdecec;
+    color:#dc3545;
+
+    border:1px solid #f5b5b5;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    font-size:15px;
+    font-weight:600;
+
+    box-sizing:border-box;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.copyright_forgot{
+
+    width:100%;
+
+    padding:25px;
+
+    text-align:center;
+
+    box-sizing:border-box;
+}
+
+.copyright_forgot h6{
+
+    margin:0;
+
+    font-size:14px;
+
+    color:#555;
+
+    font-weight:500;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media(max-width:768px){
+
+    #title h2{
+        font-size:42px;
+    }
+
+    .forgot-card{
+        width:90%;
+        padding:35px 25px;
+    }
+
+    .forgot-card h4{
+        font-size:26px;
+    }
+
+    .forgot-card input{
+        font-size:16px;
+    }
+
+    #reset{
+        font-size:17px;
+    }
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:480px){
+
+    .forgot-block{
+        padding:35px 15px 80px;
+    }
+
+    #title h2{
+        font-size:30px;
+    }
+
+    .forgot-card{
+        width:100%;
+        margin-top:40px;
+        padding:25px 18px;
+        border-radius:14px;
+    }
+
+    .forgot-card h4{
+        font-size:22px;
+        text-align:center;
+    }
+
+    .forgot-card input{
+        font-size:15px;
+        padding:13px 15px;
+    }
+
+    #reset{
+        font-size:16px;
+        padding:14px;
+    }
+
+    .success-message,
+    .error-message{
+        font-size:14px;
+    }
+
+    .copyright_forgot h6{
+        font-size:12px;
+    }
+
+}

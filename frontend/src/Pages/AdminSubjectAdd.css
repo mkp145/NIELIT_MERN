@@ -1,0 +1,473 @@
+
+/* =========================================================
+   ADMIN SUBJECT ADD
+========================================================= */
+
+.admin-subject-add {
+    min-height: 100vh;
+    background: #f4f7fb;
+    padding: 30px 40px;
+    box-sizing: border-box;
+    color: #123b63;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.subject-add-header {
+    margin-bottom: 25px;
+}
+
+.subject-add-header h1 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin: 18px 0 5px;
+
+    color: #123b63;
+    font-size: 30px;
+}
+
+.subject-add-header h1 svg {
+    color: #075985;
+}
+
+.subject-add-header p {
+    margin: 0 0 0 42px;
+
+    color: #7b8d9d;
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   BACK BUTTON
+========================================================= */
+
+.subject-back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 9px 14px;
+
+    background: white;
+    color: #075985;
+
+    border: 1px solid #dce6ed;
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .25s ease;
+}
+
+.subject-back-btn:hover {
+    background: #075985;
+    color: white;
+    border-color: #075985;
+}
+
+
+/* =========================================================
+   MAIN FORM CARD
+========================================================= */
+
+.subject-add-card {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    background: white;
+
+    border-radius: 17px;
+
+    box-shadow:
+        0 6px 25px rgba(20, 50, 80, .07);
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   FORM SECTION
+========================================================= */
+
+.subject-form-section {
+    padding: 28px 32px;
+
+    border-bottom: 1px solid #edf1f4;
+}
+
+.subject-form-section:last-of-type {
+    border-bottom: none;
+}
+
+.subject-form-section h2 {
+    margin: 0 0 22px;
+
+    color: #234766;
+
+    font-size: 17px;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   FORM GRID
+========================================================= */
+
+.subject-form-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px 25px;
+}
+
+
+/* =========================================================
+   FIELD
+========================================================= */
+
+.subject-field {
+    display: flex;
+    flex-direction: column;
+}
+
+.subject-field label {
+    margin-bottom: 8px;
+
+    color: #456176;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.subject-field label span {
+    margin-left: 4px;
+
+    color: #e53935;
+}
+
+
+/* =========================================================
+   INPUT / SELECT / TEXTAREA
+========================================================= */
+
+.subject-field input,
+.subject-field select,
+.subject-field textarea {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    border: 1px solid #d7e1e8;
+    border-radius: 9px;
+
+    background: #fff;
+
+    color: #29465f;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    outline: none;
+
+    transition:
+        border-color .2s ease,
+        box-shadow .2s ease,
+        background .2s ease;
+}
+
+
+/* INPUT */
+
+.subject-field input {
+    height: 46px;
+
+    padding: 0 13px;
+}
+
+
+/* SELECT */
+
+.subject-field select {
+    height: 46px;
+
+    padding: 0 13px;
+
+    cursor: pointer;
+}
+
+
+/* TEXTAREA */
+
+.subject-field textarea {
+    min-height: 125px;
+
+    padding: 13px;
+
+    resize: vertical;
+
+    line-height: 1.6;
+}
+
+
+/* PLACEHOLDER */
+
+.subject-field input::placeholder,
+.subject-field textarea::placeholder {
+    color: #a5b1bb;
+}
+
+
+/* FOCUS */
+
+.subject-field input:focus,
+.subject-field select:focus,
+.subject-field textarea:focus {
+    border-color: #075985;
+
+    box-shadow:
+        0 0 0 3px rgba(7, 89, 133, .08);
+}
+
+
+/* DISABLED */
+
+.subject-field select:disabled {
+    background: #f5f7f9;
+
+    color: #9aa7b1;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.subject-form-section:last-of-type .subject-field {
+    width: 100%;
+}
+
+
+/* =========================================================
+   FORM ACTIONS
+========================================================= */
+
+.subject-form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 12px;
+
+    padding: 22px 32px;
+
+    background: #fafcfd;
+
+    border-top: 1px solid #edf1f4;
+}
+
+
+/* =========================================================
+   CANCEL
+========================================================= */
+
+.subject-cancel-btn {
+    min-width: 100px;
+
+    height: 43px;
+
+    padding: 0 18px;
+
+    border: 1px solid #d6e0e7;
+
+    border-radius: 8px;
+
+    background: white;
+    color: #657989;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+.subject-cancel-btn:hover {
+    background: #f1f4f6;
+
+    border-color: #c5d1da;
+}
+
+
+/* =========================================================
+   SAVE
+========================================================= */
+
+.subject-save-btn {
+    min-width: 145px;
+
+    height: 43px;
+
+    padding: 0 18px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #075985;
+    color: white;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .25s ease;
+}
+
+.subject-save-btn:hover {
+    background: #064e70;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 6px 15px rgba(7, 89, 133, .2);
+}
+
+.subject-save-btn:active {
+    transform: scale(.98);
+}
+
+
+/* =========================================================
+   DISABLED SAVE
+========================================================= */
+
+.subject-save-btn:disabled {
+    background: #9aabb7;
+
+    cursor: not-allowed;
+
+    transform: none;
+
+    box-shadow: none;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .admin-subject-add {
+        padding: 25px;
+    }
+
+    .subject-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .subject-add-card {
+        max-width: 100%;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+    .admin-subject-add {
+        padding: 20px 15px;
+    }
+
+    .subject-add-header h1 {
+        font-size: 25px;
+    }
+
+    .subject-add-header p {
+        margin-left: 0;
+
+        font-size: 12px;
+    }
+
+    .subject-form-section {
+        padding: 22px 18px;
+    }
+
+    .subject-form-section h2 {
+        font-size: 16px;
+
+        margin-bottom: 18px;
+    }
+
+    .subject-form-grid {
+        gap: 17px;
+    }
+
+    .subject-form-actions {
+        padding: 18px;
+
+        flex-direction: column-reverse;
+
+        align-items: stretch;
+    }
+
+    .subject-cancel-btn,
+    .subject-save-btn {
+        width: 100%;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .subject-back-btn {
+        width: 100%;
+
+        justify-content: center;
+    }
+
+    .subject-add-header h1 {
+        font-size: 22px;
+
+        gap: 9px;
+    }
+
+    .subject-field input,
+    .subject-field select {
+        height: 44px;
+    }
+
+    .subject-field textarea {
+        min-height: 110px;
+    }
+}

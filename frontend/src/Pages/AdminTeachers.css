@@ -1,0 +1,700 @@
+/* =====================================================
+   ADMIN TEACHERS PAGE
+===================================================== */
+
+.teachers-page {
+    width: 100%;
+    min-height: 100vh;
+    box-sizing: border-box;
+
+    background: #f4f7fb;
+    padding: 35px 32px 50px;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.teachers-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    margin-bottom: 28px;
+}
+
+.teachers-header h1 {
+    margin: 0;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #102a43;
+
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.teachers-header h1 svg {
+    color: #111;
+    font-size: 29px;
+}
+
+.teachers-header p {
+    margin: 8px 0 0;
+
+    color: #6b85a1;
+
+    font-size: 17px;
+}
+
+
+/* =====================================================
+   TOTAL TEACHERS CARD
+===================================================== */
+
+.teacher-total-card {
+    min-width: 205px;
+
+    padding: 20px 25px;
+
+    background: #fff;
+
+    border-radius: 18px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 16px;
+
+    box-shadow: 0 8px 25px rgba(31, 55, 80, 0.08);
+}
+
+.teacher-total-icon {
+    width: 52px;
+    height: 52px;
+
+    border-radius: 14px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #e9f5fa;
+
+    color: #04547c;
+
+    font-size: 23px;
+}
+
+.teacher-total-card span {
+    display: block;
+
+    color: #6b7f93;
+
+    font-size: 14px;
+
+    margin-bottom: 4px;
+}
+
+.teacher-total-card strong {
+    display: block;
+
+    color: #102a43;
+
+    font-size: 27px;
+}
+
+
+/* =====================================================
+   TOOLBAR / SEARCH CARD
+===================================================== */
+
+.teachers-toolbar {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 23px;
+
+    margin-bottom: 32px;
+
+    background: #fff;
+
+    border-radius: 18px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 16px;
+
+    box-shadow: 0 8px 25px rgba(31, 55, 80, 0.06);
+}
+
+
+/* =====================================================
+   SEARCH
+===================================================== */
+
+.teacher-search {
+    position: relative;
+
+    flex: 1;
+
+    width: auto;
+}
+
+.teacher-search svg {
+    position: absolute;
+
+    left: 18px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #8496a8;
+
+    font-size: 18px;
+
+    pointer-events: none;
+}
+
+.teacher-search input {
+    width: 100%;
+    height: 56px;
+
+    box-sizing: border-box;
+
+    padding: 0 18px 0 50px;
+
+    border: 1px solid #d6e0e8;
+
+    border-radius: 12px;
+
+    outline: none;
+
+    background: #fff;
+
+    color: #243b53;
+
+    font-size: 16px;
+
+    transition: .2s;
+}
+
+.teacher-search input::placeholder {
+    color: #73869a;
+}
+
+.teacher-search input:focus {
+    border-color: #04547c;
+
+    box-shadow:
+        0 0 0 3px rgba(4, 84, 124, .08);
+}
+
+
+/* =====================================================
+   COUNT
+===================================================== */
+
+.teacher-count {
+    margin-bottom: 15px;
+
+    color: #6b85a1;
+
+    font-size: 15px;
+}
+
+.teacher-count strong {
+    color: #04547c;
+
+    font-size: 16px;
+}
+
+
+/* =====================================================
+   TABLE CARD
+===================================================== */
+
+.teachers-table-card {
+    width: 100%;
+
+    background: #fff;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 8px 25px rgba(31, 55, 80, 0.06);
+}
+
+
+/* =====================================================
+   TABLE WRAPPER
+===================================================== */
+
+.table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+
+    -webkit-overflow-scrolling: touch;
+}
+
+
+/* =====================================================
+   TABLE
+===================================================== */
+
+.teachers-table-card table {
+    width: 100%;
+
+    min-width: 1050px;
+
+    border-collapse: collapse;
+}
+
+
+/* =====================================================
+   TABLE HEADER
+===================================================== */
+
+.teachers-table-card th {
+    height: 58px;
+
+    padding: 0 16px;
+
+    background: #f6fafc;
+
+    color: #58728b;
+
+    text-align: left;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    border-bottom: 1px solid #e3ebf0;
+}
+
+
+/* =====================================================
+   TABLE BODY
+===================================================== */
+
+.teachers-table-card td {
+    height: 84px;
+
+    padding: 0 16px;
+
+    color: #38546d;
+
+    font-size: 14px;
+
+    white-space: nowrap;
+
+    border-bottom: 1px solid #edf1f4;
+
+    vertical-align: middle;
+}
+
+.teachers-table-card tbody tr {
+    background: #fff;
+
+    transition: .2s;
+}
+
+.teachers-table-card tbody tr:hover {
+    background: #f8fbfd;
+}
+
+.teachers-table-card tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* =====================================================
+   TEACHER NAME
+===================================================== */
+
+.teacher-name-cell {
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    min-width: 250px;
+}
+
+
+/* =====================================================
+   TEACHER IMAGE
+===================================================== */
+
+.teacher-name-cell img {
+    width: 48px !important;
+    height: 48px !important;
+
+    min-width: 48px !important;
+    max-width: 48px !important;
+
+    min-height: 48px !important;
+    max-height: 48px !important;
+
+    flex-shrink: 0;
+
+    display: block;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: none;
+
+    background: #e9f5fa;
+}
+
+
+/* =====================================================
+   TEACHER NAME TEXT
+===================================================== */
+
+.teacher-name-cell strong {
+    display: block;
+
+    color: #102a43;
+
+    font-size: 15px;
+
+    font-weight: 700;
+}
+
+.teacher-name-cell small {
+    display: block;
+
+    margin-top: 5px;
+
+    color: #7c91a5;
+
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   EMPLOYEE ID
+===================================================== */
+
+.teacher-employee-id {
+    display: inline-block;
+
+    padding: 8px 12px;
+
+    background: #f1f5f8;
+
+    border-radius: 8px;
+
+    color: #35516a;
+
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   DEPARTMENT
+===================================================== */
+
+.teacher-department {
+    color: #38546d;
+}
+
+
+/* =====================================================
+   DESIGNATION
+===================================================== */
+
+.teacher-designation {
+    color: #38546d;
+}
+
+
+/* =====================================================
+   EMAIL
+===================================================== */
+
+.teacher-email {
+    color: #4d6a82;
+}
+
+
+/* =====================================================
+   PHONE
+===================================================== */
+
+.teacher-phone {
+    color: #4d6a82;
+}
+
+
+/* =====================================================
+   ACTIONS
+===================================================== */
+
+.teacher-actions {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+}
+
+
+/* =====================================================
+   ACTION BUTTON
+===================================================== */
+
+.teacher-actions button {
+    width: 40px;
+    height: 40px;
+
+    padding: 0;
+
+    border: none;
+
+    border-radius: 10px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+    transition: .2s;
+}
+
+
+/* =====================================================
+   VIEW
+===================================================== */
+
+.teacher-actions .view-btn {
+    background: #eaf6fb;
+
+    color: #08729c;
+}
+
+.teacher-actions .view-btn:hover {
+    background: #08729c;
+
+    color: #fff;
+
+    transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   EDIT
+===================================================== */
+
+.teacher-actions .edit-btn {
+    background: #fff5df;
+
+    color: #c47a00;
+}
+
+.teacher-actions .edit-btn:hover {
+    background: #c47a00;
+
+    color: #fff;
+
+    transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   DELETE
+===================================================== */
+
+.teacher-actions .delete-btn {
+    background: #ffebed;
+
+    color: #dc3545;
+}
+
+.teacher-actions .delete-btn:hover {
+    background: #dc3545;
+
+    color: #fff;
+
+    transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   EMPTY
+===================================================== */
+
+.teacher-empty {
+    height: 180px;
+
+    text-align: center;
+
+    color: #8a9bab !important;
+
+    vertical-align: middle;
+}
+
+.teacher-empty svg {
+    display: block;
+
+    margin: 0 auto 12px;
+
+    color: #b6c2cc;
+
+    font-size: 32px;
+}
+
+
+/* =====================================================
+   LOADING
+===================================================== */
+
+.teacher-loading {
+    padding: 60px;
+
+    text-align: center;
+
+    color: #71879b;
+
+    font-size: 15px;
+}
+
+
+/* =====================================================
+   TABLE SCROLLBAR
+===================================================== */
+
+.table-wrapper::-webkit-scrollbar {
+    height: 7px;
+}
+
+.table-wrapper::-webkit-scrollbar-track {
+    background: #f1f4f6;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb {
+    background: #b7c5cf;
+
+    border-radius: 10px;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb:hover {
+    background: #04547c;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .teachers-page {
+        padding: 30px 22px 40px;
+    }
+
+    .teachers-header h1 {
+        font-size: 30px;
+    }
+
+    .teacher-total-card {
+        min-width: 180px;
+    }
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .teachers-page {
+        padding: 25px 16px 35px;
+    }
+
+    .teachers-header {
+        flex-direction: column;
+
+        gap: 18px;
+    }
+
+    .teachers-header h1 {
+        font-size: 27px;
+    }
+
+    .teachers-header p {
+        font-size: 14px;
+    }
+
+    .teacher-total-card {
+        width: 100%;
+
+        box-sizing: border-box;
+    }
+
+    .teachers-toolbar {
+        padding: 16px;
+
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+    .teacher-search {
+        width: 100%;
+    }
+
+    .teacher-count {
+        margin-bottom: 12px;
+    }
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 480px) {
+
+    .teachers-page {
+        padding: 20px 12px 30px;
+    }
+
+    .teachers-header h1 {
+        font-size: 24px;
+    }
+
+    .teacher-search input {
+        height: 50px;
+
+        font-size: 14px;
+    }
+
+    .teachers-table-card th {
+        font-size: 12px;
+    }
+
+    .teachers-table-card td {
+        font-size: 13px;
+    }
+}

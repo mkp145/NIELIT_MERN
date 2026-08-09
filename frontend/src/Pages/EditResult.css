@@ -1,0 +1,374 @@
+/* =====================================================
+   EDIT RESULT PAGE
+===================================================== */
+
+.edit-result-page {
+    min-height: 100vh;
+    padding: 28px;
+    background: #f5f8fc;
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.edit-result-header {
+    margin-bottom: 25px;
+}
+
+.edit-result-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: none;
+    background: transparent;
+    color: #04547c;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 0;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.edit-result-back:hover {
+    color: #023d5b;
+    text-decoration: underline;
+}
+
+
+/* =====================================================
+   TITLE
+===================================================== */
+
+.edit-result-title {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.edit-result-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 11px;
+    background: #e8f3f8;
+    color: #04547c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    flex-shrink: 0;
+}
+
+.edit-result-title h1 {
+    margin: 0;
+    color: #12344d;
+    font-size: 29px;
+    font-weight: 700;
+}
+
+.edit-result-title p {
+    margin: 6px 0 0;
+    color: #718096;
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   FORM CARD
+===================================================== */
+
+.edit-result-card {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #e4eaf0;
+    border-radius: 13px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   SECTIONS
+===================================================== */
+
+.edit-result-section {
+    padding: 25px;
+    border-bottom: 1px solid #edf1f4;
+}
+
+.edit-result-section h2 {
+    margin: 0 0 20px;
+    color: #12344d;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   FORM GRID
+===================================================== */
+
+.edit-result-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+
+/* =====================================================
+   FORM GROUP
+===================================================== */
+
+.edit-result-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.edit-result-group label {
+    color: #475569;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.edit-result-group input,
+.edit-result-group select {
+    width: 100%;
+    height: 43px;
+    box-sizing: border-box;
+    border: 1px solid #d8e1e8;
+    border-radius: 7px;
+    padding: 0 12px;
+    background: #ffffff;
+    color: #334155;
+    font-size: 13px;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.edit-result-group input:focus,
+.edit-result-group select:focus {
+    border-color: #04547c;
+    box-shadow: 0 0 0 3px rgba(4, 84, 124, 0.08);
+}
+
+
+/* =====================================================
+   RESULT PREVIEW
+===================================================== */
+
+.edit-result-preview {
+    min-height: 70px;
+    box-sizing: border-box;
+    border: 1px solid #e1e8ee;
+    border-radius: 8px;
+    background: #f8fafc;
+    padding: 13px 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.edit-result-preview span {
+    color: #718096;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.edit-result-preview strong {
+    color: #12344d;
+    font-size: 21px;
+}
+
+.edit-result-preview strong.pass {
+    color: #16834b;
+}
+
+.edit-result-preview strong.fail {
+    color: #d13b3b;
+}
+
+
+/* =====================================================
+   ACTIONS
+===================================================== */
+
+.edit-result-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    padding: 20px 25px;
+    background: #fafcfd;
+}
+
+
+/* =====================================================
+   CANCEL BUTTON
+===================================================== */
+
+.edit-result-cancel {
+    height: 42px;
+    padding: 0 20px;
+    border: 1px solid #d5dee6;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #526170;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.edit-result-cancel:hover {
+    background: #f1f5f8;
+    color: #12344d;
+}
+
+
+/* =====================================================
+   SAVE BUTTON
+===================================================== */
+
+.edit-result-save {
+    height: 42px;
+    padding: 0 20px;
+    border: none;
+    border-radius: 7px;
+    background: #04547c;
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.edit-result-save:hover {
+    background: #03415f;
+    transform: translateY(-1px);
+}
+
+.edit-result-save:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* =====================================================
+   LOADING
+===================================================== */
+
+.edit-result-loading {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: #04547c;
+}
+
+.edit-result-loading svg {
+    font-size: 45px;
+}
+
+.edit-result-loading h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .edit-result-page {
+        padding: 22px;
+    }
+
+    .edit-result-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .edit-result-page {
+        padding: 16px 12px;
+    }
+
+    .edit-result-title {
+        align-items: flex-start;
+    }
+
+    .edit-result-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 19px;
+    }
+
+    .edit-result-title h1 {
+        font-size: 23px;
+    }
+
+    .edit-result-title p {
+        font-size: 12px;
+    }
+
+    .edit-result-section {
+        padding: 18px;
+    }
+
+    .edit-result-section h2 {
+        font-size: 16px;
+    }
+
+    .edit-result-actions {
+        padding: 16px 18px;
+        flex-direction: column-reverse;
+    }
+
+    .edit-result-cancel,
+    .edit-result-save {
+        width: 100%;
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 400px) {
+
+    .edit-result-page {
+        padding: 12px 8px;
+    }
+
+    .edit-result-title h1 {
+        font-size: 21px;
+    }
+
+    .edit-result-section {
+        padding: 15px;
+    }
+
+}

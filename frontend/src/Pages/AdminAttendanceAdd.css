@@ -1,0 +1,636 @@
+/* =====================================================
+   ADMIN ATTENDANCE ADD PAGE
+===================================================== */
+
+.admin-attendance-add-page {
+    min-height: 100vh;
+    background: #f4f7fb;
+    padding: 30px 35px 50px;
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.admin-attendance-add-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 25px;
+}
+
+.admin-attendance-add-header h1 {
+    margin: 0 0 6px;
+
+    color: #153b5d;
+
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.admin-attendance-add-header p {
+    margin: 0;
+
+    color: #7890a5;
+
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   BACK BUTTON
+===================================================== */
+
+.back-attendance-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    height: 43px;
+
+    padding: 0 17px;
+
+    border: 1px solid #d5e1e8;
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    color: #075985;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.back-attendance-btn:hover {
+    background: #eef7fb;
+
+    border-color: #bcd3df;
+
+    transform: translateY(-1px);
+}
+
+
+/* =====================================================
+   MAIN CARD
+===================================================== */
+
+.attendance-add-card {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    background: #ffffff;
+
+    border-radius: 16px;
+
+    padding: 30px;
+
+    box-sizing: border-box;
+
+    box-shadow:
+        0 5px 22px rgba(
+            15,
+            23,
+            42,
+            0.06
+        );
+}
+
+
+/* =====================================================
+   CARD TITLE
+===================================================== */
+
+.attendance-add-title {
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    padding-bottom: 22px;
+
+    margin-bottom: 25px;
+
+    border-bottom: 1px solid #edf1f4;
+}
+
+.attendance-add-icon {
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: #eaf5fa;
+
+    color: #075985;
+
+    font-size: 20px;
+}
+
+.attendance-add-title h2 {
+    margin: 0 0 5px;
+
+    color: #29435c;
+
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.attendance-add-title p {
+    margin: 0;
+
+    color: #8ca0b0;
+
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   FORM
+===================================================== */
+
+.attendance-add-form {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px 24px;
+}
+
+
+/* =====================================================
+   FORM GROUP
+===================================================== */
+
+.form-group {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+.form-group label {
+    color: #405b70;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+.form-group label span {
+    margin-left: 4px;
+
+    color: #dc3545;
+}
+
+
+/* =====================================================
+   INPUTS
+===================================================== */
+
+.form-group input,
+.form-group select {
+    width: 100%;
+
+    height: 45px;
+
+    box-sizing: border-box;
+
+    padding: 0 13px;
+
+    border: 1px solid #d6e1e8;
+
+    border-radius: 9px;
+
+    outline: none;
+
+    background: #ffffff;
+
+    color: #29435c;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.form-group input::placeholder {
+    color: #a2b1bc;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #075985;
+
+    box-shadow:
+        0 0 0 3px rgba(
+            7,
+            89,
+            133,
+            0.08
+        );
+}
+
+.form-group select {
+    cursor: pointer;
+}
+
+
+/* =====================================================
+   NUMBER INPUT
+===================================================== */
+
+.form-group input[type="number"] {
+    appearance: textfield;
+}
+
+.form-group input[type="number"]::-webkit-inner-spin-button,
+.form-group input[type="number"]::-webkit-outer-spin-button {
+    opacity: 1;
+}
+
+
+/* =====================================================
+   DATE INPUT
+===================================================== */
+
+.form-group input[type="date"] {
+    cursor: pointer;
+}
+
+
+/* =====================================================
+   ATTENDANCE SUMMARY
+===================================================== */
+
+.attendance-summary {
+    grid-column: 1 / -1;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 15px;
+
+    margin-top: 5px;
+
+    padding: 20px;
+
+    border: 1px solid #e4edf2;
+
+    border-radius: 12px;
+
+    background: #f8fafc;
+}
+
+
+/* =====================================================
+   SUMMARY ITEM
+===================================================== */
+
+.summary-item {
+    min-height: 72px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    gap: 5px;
+
+    padding: 12px 15px;
+
+    box-sizing: border-box;
+
+    border-radius: 10px;
+
+    background: #ffffff;
+
+    border: 1px solid #edf1f4;
+}
+
+.summary-item span {
+    color: #8ca0b0;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+.summary-item strong {
+    color: #29435c;
+
+    font-size: 20px;
+
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   PRESENT
+===================================================== */
+
+.summary-item.present {
+    border-left: 4px solid #16a36a;
+}
+
+.summary-item.present strong {
+    color: #078447;
+}
+
+
+/* =====================================================
+   ABSENT
+===================================================== */
+
+.summary-item.absent {
+    border-left: 4px solid #dc3545;
+}
+
+.summary-item.absent strong {
+    color: #dc3545;
+}
+
+
+/* =====================================================
+   PERCENTAGE
+===================================================== */
+
+.summary-item.percentage {
+    border-left: 4px solid #075985;
+}
+
+.summary-item.percentage strong {
+    color: #075985;
+}
+
+
+/* =====================================================
+   FORM ACTIONS
+===================================================== */
+
+.attendance-form-actions {
+    grid-column: 1 / -1;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 12px;
+
+    margin-top: 8px;
+
+    padding-top: 22px;
+
+    border-top: 1px solid #edf1f4;
+}
+
+
+/* =====================================================
+   CANCEL BUTTON
+===================================================== */
+
+.attendance-cancel-btn {
+    height: 44px;
+
+    padding: 0 20px;
+
+    border: 1px solid #d6e1e8;
+
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    color: #526b7e;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.attendance-cancel-btn:hover {
+    background: #f7fafc;
+
+    border-color: #c7d5df;
+}
+
+
+/* =====================================================
+   SAVE BUTTON
+===================================================== */
+
+.attendance-save-btn {
+    height: 44px;
+
+    min-width: 155px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 0 20px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background: #075985;
+
+    color: #ffffff;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.attendance-save-btn:hover {
+    background: #064b70;
+
+    transform: translateY(-1px);
+}
+
+.attendance-save-btn:disabled {
+    opacity: 0.65;
+
+    cursor: not-allowed;
+
+    transform: none;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 850px) {
+
+    .admin-attendance-add-page {
+        padding: 25px 20px 40px;
+    }
+
+    .attendance-add-card {
+        padding: 25px;
+    }
+
+    .attendance-summary {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 650px) {
+
+    .admin-attendance-add-page {
+        padding: 20px 15px 35px;
+    }
+
+
+    /* HEADER */
+
+    .admin-attendance-add-header {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+    .admin-attendance-add-header h1 {
+        font-size: 23px;
+    }
+
+    .back-attendance-btn {
+        width: 100%;
+    }
+
+
+    /* CARD */
+
+    .attendance-add-card {
+        padding: 20px;
+
+        border-radius: 13px;
+    }
+
+
+    /* TITLE */
+
+    .attendance-add-title {
+        align-items: flex-start;
+    }
+
+    .attendance-add-icon {
+        width: 42px;
+        height: 42px;
+
+        font-size: 17px;
+    }
+
+    .attendance-add-title h2 {
+        font-size: 17px;
+    }
+
+
+    /* FORM */
+
+    .attendance-add-form {
+        grid-template-columns: 1fr;
+
+        gap: 18px;
+    }
+
+
+    /* SUMMARY */
+
+    .attendance-summary {
+        grid-column: 1;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        padding: 14px;
+
+        gap: 10px;
+    }
+
+
+    /* ACTIONS */
+
+    .attendance-form-actions {
+        grid-column: 1;
+
+        flex-direction: column-reverse;
+
+        align-items: stretch;
+    }
+
+    .attendance-cancel-btn,
+    .attendance-save-btn {
+        width: 100%;
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 400px) {
+
+    .attendance-add-card {
+        padding: 16px;
+    }
+
+    .attendance-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .summary-item {
+        min-height: 65px;
+    }
+
+}

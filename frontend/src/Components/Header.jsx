@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 
 export default function Header() {
     return (
-        <Container fluid >
+        <Container fluid style={{ padding: 0 }} >
             <div className="banner">
                 <div className="logo-section" style={{ paddingLeft: "40px" }}>
                     <Link to='/' style={{ all: "unset" }}>

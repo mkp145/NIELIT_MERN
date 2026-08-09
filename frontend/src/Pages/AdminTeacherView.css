@@ -1,0 +1,350 @@
+/* =====================================
+   BACK BUTTON
+===================================== */
+
+.teacher-back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    border: none;
+    background: transparent;
+
+    color: #04547c;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    margin-bottom: 20px;
+
+    padding: 6px 0;
+}
+
+.teacher-back-btn:hover {
+    color: #0d6efd;
+}
+
+
+/* =====================================
+   PROFILE HEADER
+===================================== */
+
+.teacher-profile-card {
+    background: white;
+
+    border-radius: 16px;
+
+    padding: 25px 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 25px;
+
+    box-shadow:
+        0 8px 28px
+        rgba(0, 0, 0, .07);
+
+    margin-bottom: 22px;
+}
+
+
+.teacher-profile-left {
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    min-width: 0;
+}
+
+
+.teacher-profile-image,
+.teacher-profile-avatar {
+    width: 95px;
+    height: 95px;
+
+    border-radius: 50%;
+
+    flex-shrink: 0;
+}
+
+
+.teacher-profile-image {
+    object-fit: cover;
+
+    border: 4px solid #04547c;
+}
+
+
+.teacher-profile-avatar {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #edf6ff;
+
+    color: #04547c;
+
+    border: 4px solid #04547c;
+
+    font-size: 38px;
+}
+
+
+.teacher-profile-info h1 {
+    margin: 0;
+
+    color: #222;
+
+    font-size: 28px;
+}
+
+
+.teacher-profile-info p {
+    margin: 6px 0;
+
+    color: #666;
+
+    font-size: 15px;
+}
+
+
+.teacher-profile-info span {
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    color: #04547c;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+
+/* =====================================
+   EDIT BUTTON
+===================================== */
+
+.teacher-edit-main-btn {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    border: none;
+
+    padding: 11px 18px;
+
+    border-radius: 9px;
+
+    background: #04547c;
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .2s;
+}
+
+
+.teacher-edit-main-btn:hover {
+    background: #034362;
+
+    transform: translateY(-1px);
+}
+
+
+/* =====================================
+   INFORMATION CARD
+===================================== */
+
+.teacher-info-card {
+    background: white;
+
+    border-radius: 16px;
+
+    padding: 25px 30px;
+
+    margin-bottom: 22px;
+
+    box-shadow:
+        0 8px 28px
+        rgba(0, 0, 0, .07);
+}
+
+
+/* =====================================
+   SECTION TITLE
+===================================== */
+
+.teacher-section-title {
+    border-bottom:
+        1px solid #edf0f2;
+
+    padding-bottom: 14px;
+
+    margin-bottom: 22px;
+}
+
+
+.teacher-section-title h2 {
+    margin: 0;
+
+    color: #222;
+
+    font-size: 19px;
+}
+
+
+/* =====================================
+   INFO GRID
+===================================== */
+
+.teacher-info-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px 35px;
+}
+
+
+.teacher-info-item {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+
+    min-width: 0;
+}
+
+
+.teacher-info-item span {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: #888;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    text-transform: uppercase;
+
+    letter-spacing: .3px;
+}
+
+
+.teacher-info-item span svg {
+    color: #04547c;
+}
+
+
+.teacher-info-item strong {
+    color: #333;
+
+    font-size: 14px;
+
+    word-break: break-word;
+}
+
+
+/* =====================================
+   LOADING
+===================================== */
+
+.teacher-view-loading {
+    background: white;
+
+    border-radius: 16px;
+
+    min-height: 300px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #777;
+
+    box-shadow:
+        0 8px 28px
+        rgba(0, 0, 0, .07);
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .teacher-profile-card {
+        flex-direction: column;
+
+        align-items: stretch;
+
+        padding: 20px;
+    }
+
+
+    .teacher-profile-left {
+        align-items: flex-start;
+    }
+
+
+    .teacher-profile-image,
+    .teacher-profile-avatar {
+        width: 75px;
+        height: 75px;
+    }
+
+
+    .teacher-profile-avatar {
+        font-size: 30px;
+    }
+
+
+    .teacher-profile-info h1 {
+        font-size: 22px;
+    }
+
+
+    .teacher-edit-main-btn {
+        justify-content: center;
+    }
+
+
+    .teacher-info-card {
+        padding: 20px;
+    }
+
+
+    .teacher-info-grid {
+        grid-template-columns: 1fr;
+
+        gap: 18px;
+    }
+
+}

@@ -2,6 +2,7 @@ import './App.css';
 import Navabar from './Components/Navbar';
 import Header from './Components/Header';
 import Footer from './Components/Footer';
+import { Link } from "react-router-dom";
 
 function App() {
   return (<>
@@ -24,61 +25,61 @@ function App() {
       <div className="courses">
         <div className="col1">
           <div className="cards">
-            <a href="/">
+            <Link to="/">
               <img src="Pics/t1.jpg" alt='' />
               <h5 id="ctext">M.Tech. Artificial Intelligence and Machine Learning</h5>
-            </a>
+            </Link>
           </div>
 
           <div className="cards">
-            <a href="/">
+            <Link to="/">
               <img src="Pics/t5.jpg" alt='' />
               <h5 id="ctext">M.Tech. in Automotive Electronics</h5>
-            </a>
+            </Link>
           </div>
 
           <div className="cards">
-            <a href="/">
+            <Link to="/">
               <img src="Pics/t6.jpg" alt='' />
               <h5 id="ctext">M.Tech. Data Engineering</h5>
-            </a>
+            </Link>
           </div>
 
           <div className="cards">
-            <a href="/">
+            <Link to="/">
               <img src="Pics/t77-1.jpg" alt='' />
               <h5 id="ctext">M.Tech. in Cyber Forensics and Information Security</h5>
-            </a>
+            </Link>
           </div>
 
           <div className="cards">
-            <a href="/">
+            <Link to="/">
               <img src="Pics/hh.jpg" alt='' />
               <h5 id="ctext">M.Tech. in IoT and Sensor Systems</h5>
-            </a>
+            </Link>
           </div>
         </div>
 
         <div className="col2">
           <div className="cards">
-            <a href="/">
+            <Link to="/">
               <img src="Pics/ttt3.jpg" alt='' />
               <h5 id="ctext">B. Tech. in Computer Science Engineering with AI & ML</h5>
-            </a>
+            </Link>
           </div>
 
           <div className="cards">
-            <a href="/">
+            <Link to="/">
               <img src="Pics/ttt.jpg" alt='' />
               <h5 id="ctext">Ph. D. in Electronics and Engineering</h5>
-            </a>
+            </Link>
           </div>
 
           <div className="cards">
-            <a href="/">
+            <Link to="/">
               <img src="Pics/t88.jpg" alt='' />
               <h5 id="ctext">Ph. D. in Computer Science and Application</h5>
-            </a>
+            </Link>
           </div>
         </div>
       </div>

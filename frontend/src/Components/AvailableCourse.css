@@ -1,0 +1,121 @@
+/* ==========================
+   AVAILABLE COURSES
+========================== */
+
+.courses-data{
+    width:100%;
+    padding:20px;
+    box-sizing:border-box;
+}
+
+.Course_header{
+    text-align:center;
+    margin:30px 0;
+}
+
+.Course_header h5{
+    font-size:32px;
+}
+
+.head-box{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    margin:35px 0 15px;
+    flex-wrap:wrap;
+    text-align:center;
+}
+
+.head-box h4{
+    font-size:22px;
+}
+
+.table-wrapper{
+    width:100%;
+    overflow-x:auto;
+    margin-bottom:40px;
+}
+
+.table_course{
+    width:100%;
+    min-width:700px;
+    border-collapse:collapse;
+}
+
+.table_course th{
+    background:#F5F5FF;
+    padding:12px;
+    border:1px solid #ddd;
+    font-size:18px;
+}
+
+.table_course td{
+    padding:12px;
+    border:1px solid #ddd;
+    font-size:16px;
+}
+
+.tr-alternate{
+    background:#F5F5FF;
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media(max-width:768px){
+
+    .Course_header h5{
+        font-size:24px;
+    }
+
+    .head-box h4{
+        font-size:18px;
+    }
+
+    .table_course{
+        min-width:600px;
+    }
+
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:480px){
+
+    .courses-data{
+        padding:15px;
+    }
+
+    .Course_header h5{
+        font-size:20px;
+        line-height:1.5;
+    }
+
+    .head-box{
+        flex-direction:column;
+        gap:8px;
+    }
+
+    .head-box img{
+        width:40px;
+    }
+
+    .head-box h4{
+        font-size:16px;
+    }
+
+    .table_course{
+        min-width:550px;
+    }
+
+    .table_course th,
+    .table_course td{
+        font-size:14px;
+        padding:10px;
+    }
+
+}

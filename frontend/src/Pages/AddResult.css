@@ -1,0 +1,574 @@
+/* =====================================================
+   ADD RESULT PAGE
+===================================================== */
+
+.add-result-page {
+    min-height: 100vh;
+    padding: 30px;
+    background: #f5f8fc;
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.add-result-header {
+    margin-bottom: 25px;
+}
+
+.add-result-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    border: none;
+    background: transparent;
+
+    color: #04547c;
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    padding: 0;
+    margin-bottom: 20px;
+
+    transition: 0.2s ease;
+}
+
+.add-result-back:hover {
+    color: #023d5b;
+    transform: translateX(-2px);
+}
+
+
+/* =====================================================
+   PAGE TITLE
+===================================================== */
+
+.add-result-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.add-result-icon {
+    width: 52px;
+    height: 52px;
+
+    border-radius: 11px;
+
+    background: #e8f3f8;
+    color: #04547c;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 23px;
+    flex-shrink: 0;
+}
+
+.add-result-title h1 {
+    margin: 0;
+
+    color: #12344d;
+
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.add-result-title p {
+    margin: 5px 0 0;
+
+    color: #718096;
+
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   MAIN FORM CARD
+===================================================== */
+
+.add-result-card {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    background: #ffffff;
+
+    border: 1px solid #e4eaf0;
+    border-radius: 13px;
+
+    box-shadow:
+        0 4px 18px rgba(0, 0, 0, 0.04);
+
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   FORM SECTIONS
+===================================================== */
+
+.add-result-section {
+    padding: 26px;
+
+    border-bottom: 1px solid #edf1f4;
+}
+
+.add-result-section h2 {
+    margin: 0 0 21px;
+
+    color: #12344d;
+
+    font-size: 17px;
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   FORM GRID
+===================================================== */
+
+.add-result-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+
+/* =====================================================
+   FORM GROUP
+===================================================== */
+
+.add-result-group {
+    display: flex;
+    flex-direction: column;
+
+    gap: 7px;
+}
+
+.add-result-group label {
+    color: #475569;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   INPUTS
+===================================================== */
+
+.add-result-group input,
+.add-result-group select {
+    width: 100%;
+    height: 44px;
+
+    box-sizing: border-box;
+
+    padding: 0 12px;
+
+    border: 1px solid #d8e1e8;
+    border-radius: 7px;
+
+    background: #ffffff;
+
+    color: #334155;
+
+    outline: none;
+
+    font-size: 13px;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+.add-result-group input::placeholder {
+    color: #a0aab5;
+}
+
+.add-result-group input:focus,
+.add-result-group select:focus {
+    border-color: #04547c;
+
+    box-shadow:
+        0 0 0 3px rgba(
+            4,
+            84,
+            124,
+            0.08
+        );
+}
+
+.add-result-group input:hover,
+.add-result-group select:hover {
+    border-color: #b8c8d4;
+}
+
+
+/* =====================================================
+   SELECT
+===================================================== */
+
+.add-result-group select {
+    cursor: pointer;
+}
+
+
+/* =====================================================
+   NUMBER INPUT
+===================================================== */
+
+.add-result-group input[type="number"] {
+    appearance: textfield;
+}
+
+.add-result-group input[type="number"]::-webkit-inner-spin-button,
+.add-result-group input[type="number"]::-webkit-outer-spin-button {
+    opacity: 1;
+}
+
+
+/* =====================================================
+   CALCULATED PREVIEW
+===================================================== */
+
+.add-result-preview {
+    min-height: 44px;
+
+    box-sizing: border-box;
+
+    padding: 7px 12px;
+
+    border: 1px solid #e1e8ee;
+    border-radius: 7px;
+
+    background: #f8fafc;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.add-result-preview span {
+    color: #8995a2;
+
+    font-size: 10px;
+    line-height: 13px;
+}
+
+.add-result-preview strong {
+    margin-top: 2px;
+
+    color: #12344d;
+
+    font-size: 16px;
+    line-height: 18px;
+}
+
+.add-result-preview strong.pass {
+    color: #16834b;
+}
+
+.add-result-preview strong.fail {
+    color: #d13b3b;
+}
+
+
+/* =====================================================
+   ACTION BAR
+===================================================== */
+
+.add-result-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 12px;
+
+    padding: 20px 26px;
+
+    background: #fafcfd;
+}
+
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.add-result-cancel,
+.add-result-save {
+    height: 42px;
+
+    padding: 0 20px;
+
+    border-radius: 7px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    transition: 0.2s ease;
+}
+
+
+/* =====================================================
+   CANCEL BUTTON
+===================================================== */
+
+.add-result-cancel {
+    border: 1px solid #d5dee6;
+
+    background: #ffffff;
+
+    color: #526170;
+}
+
+.add-result-cancel:hover {
+    background: #f1f5f8;
+
+    border-color: #c4d0da;
+}
+
+
+/* =====================================================
+   SAVE BUTTON
+===================================================== */
+
+.add-result-save {
+    min-width: 130px;
+
+    border: none;
+
+    background: #04547c;
+
+    color: #ffffff;
+}
+
+.add-result-save:hover {
+    background: #03415f;
+
+    transform: translateY(-1px);
+}
+
+.add-result-save:active {
+    transform: translateY(0);
+}
+
+.add-result-save:disabled {
+    opacity: 0.65;
+
+    cursor: not-allowed;
+
+    transform: none;
+}
+
+
+/* =====================================================
+   LOADING / DISABLED INPUTS
+===================================================== */
+
+.add-result-group input:disabled,
+.add-result-group select:disabled {
+    background: #f3f6f8;
+
+    color: #8b98a5;
+
+    cursor: not-allowed;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .add-result-page {
+        padding: 24px 20px;
+    }
+
+    .add-result-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .add-result-card {
+        max-width: 100%;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .add-result-page {
+        padding: 18px 12px;
+    }
+
+    .add-result-title {
+        gap: 11px;
+    }
+
+    .add-result-icon {
+        width: 44px;
+        height: 44px;
+
+        font-size: 19px;
+    }
+
+    .add-result-title h1 {
+        font-size: 23px;
+    }
+
+    .add-result-title p {
+        font-size: 12px;
+    }
+
+    .add-result-section {
+        padding: 19px 16px;
+    }
+
+    .add-result-section h2 {
+        font-size: 16px;
+    }
+
+    .add-result-grid {
+        gap: 16px;
+    }
+
+    .add-result-actions {
+        flex-direction: column-reverse;
+
+        padding: 16px;
+    }
+
+    .add-result-cancel,
+    .add-result-save {
+        width: 100%;
+    }
+
+}
+
+
+/* =====================================================
+   VERY SMALL DEVICES
+===================================================== */
+
+@media (max-width: 400px) {
+
+    .add-result-page {
+        padding: 14px 9px;
+    }
+
+    .add-result-title h1 {
+        font-size: 21px;
+    }
+
+    .add-result-section {
+        padding: 16px 13px;
+    }
+
+    .add-result-group input,
+    .add-result-group select {
+        height: 42px;
+        font-size: 12px;
+    }
+
+}
+
+/* =====================================================
+   RESET BUTTON
+===================================================== */
+
+.add-result-reset {
+    height: 42px;
+    min-width: 100px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 0 18px;
+
+    background: #ffffff;
+    color: #526170;
+
+    border: 1px solid #d4dde5;
+    border-radius: 7px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+/* Hover */
+
+.add-result-reset:hover {
+    background: #f3f6f8;
+    border-color: #b8c6d0;
+    color: #12344d;
+
+    transform: translateY(-1px);
+}
+
+
+/* Active */
+
+.add-result-reset:active {
+    transform: translateY(0);
+    background: #e9eef2;
+}
+
+
+/* Focus */
+
+.add-result-reset:focus-visible {
+    outline: 3px solid rgba(4, 84, 124, 0.18);
+    outline-offset: 2px;
+}
+
+
+/* Disabled */
+
+.add-result-reset:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* Icon */
+
+.add-result-reset svg {
+    font-size: 13px;
+}

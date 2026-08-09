@@ -1,0 +1,2135 @@
+.page-container{
+    padding:30px;
+}
+
+.page-title{
+    margin-bottom:30px;
+}
+
+.page-title h1{
+    color:#04547c;
+    margin-bottom:5px;
+}
+
+.page-title p{
+    color:#666;
+}
+
+.profile-card{
+    background:#fff;
+    border-radius:18px;
+    padding:35px;
+    display:flex;
+    gap:40px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.profile-image{
+    min-width:220px;
+}
+
+.profile-image img{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    border:6px solid #0c66ed;
+}
+
+.profile-details{
+    flex:1;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.detail{
+    background:#f8f9fb;
+    padding:18px;
+    border-radius:12px;
+}
+
+.detail span{
+    display:block;
+    color:#777;
+    font-size:14px;
+}
+
+.detail h4{
+    margin-top:8px;
+    color:#222;
+}
+
+@media(max-width:900px){
+
+.profile-card{
+    flex-direction:column;
+    align-items:center;
+}
+
+.profile-details{
+    grid-template-columns:1fr;
+    width:100%;
+}
+
+}
+
+/* Notices Page */
+
+.page-container {
+    min-height: 80vh;
+    padding: 50px 6%;
+    background: #f5f8fc;
+}
+
+
+.page-container h1 {
+    text-align: center;
+    font-size: 36px;
+    color: #04547c;
+    margin-bottom: 35px;
+    font-weight: 700;
+}
+
+
+/* Card */
+
+.page-card {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 35px 45px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    border-left: 5px solid #04547c;
+}
+
+
+/* =====================================================
+   NOTICES PAGE
+===================================================== */
+
+.notices-page {
+    width: 100%;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   PAGE TITLE
+===================================================== */
+
+.notices-page h1 {
+    margin: 0 0 22px;
+
+    font-size: 28px;
+    font-weight: 700;
+
+    color: #123f5f;
+}
+
+
+/* =====================================================
+   MAIN CARD
+===================================================== */
+
+.notices-page .page-card {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    background: #ffffff;
+
+    border: 1px solid #e1e8ee;
+
+    border-radius: 14px;
+
+    padding: 25px;
+
+    box-sizing: border-box;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+
+/* =====================================================
+   NOTICE LIST
+===================================================== */
+
+.notices-list {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 16px;
+}
+
+
+/* =====================================================
+   NOTICE ITEM
+===================================================== */
+
+.notice-item {
+    position: relative;
+
+    padding: 20px 22px;
+
+    background: #f8fbfd;
+
+    border: 1px solid #e1ebf1;
+
+    border-left: 4px solid #04547c;
+
+    border-radius: 10px;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+
+.notice-item:hover {
+    transform: translateY(-2px);
+
+    background: #ffffff;
+
+    box-shadow:
+        0 6px 18px rgba(4, 84, 124, 0.10);
+}
+
+
+/* =====================================================
+   NOTICE TITLE
+===================================================== */
+
+.notice-item h3 {
+    margin: 0 0 10px;
+
+    color: #123f5f;
+
+    font-size: 19px;
+
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   NOTICE CONTENT
+===================================================== */
+
+.notice-item p {
+    margin: 0 0 14px;
+
+    color: #4b6070;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   NOTICE META
+===================================================== */
+
+.notice-item small {
+    display: inline-block;
+
+    margin-top: 3px;
+
+    color: #718394;
+
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   NOTICE DIVIDER
+===================================================== */
+
+.notice-item hr {
+    display: none;
+}
+
+
+/* =====================================================
+   LOADING / EMPTY MESSAGE
+===================================================== */
+
+.notice-message {
+    margin: 0;
+
+    padding: 35px 20px;
+
+    text-align: center;
+
+    color: #64748b;
+
+    font-size: 15px;
+}
+
+
+/* =====================================================
+   ERROR
+===================================================== */
+
+.notice-error {
+    margin: 0;
+
+    padding: 20px;
+
+    text-align: center;
+
+    color: #b42318;
+
+    background: #fff5f5;
+
+    border: 1px solid #f3c7c7;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   EMPTY STATE
+===================================================== */
+
+.notices-page .page-card > p {
+    color: #64748b;
+
+    text-align: center;
+
+    padding: 30px 10px;
+
+    margin: 0;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .notices-page {
+        padding: 20px;
+    }
+
+
+    .notices-page h1 {
+        font-size: 24px;
+
+        margin-bottom: 18px;
+    }
+
+
+    .notices-page .page-card {
+        padding: 18px;
+    }
+
+
+    .notice-item {
+        padding: 17px;
+    }
+
+
+    .notice-item h3 {
+        font-size: 17px;
+    }
+
+
+    .notice-item p {
+        font-size: 14px;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 480px) {
+
+    .notices-page {
+        padding: 15px;
+    }
+
+
+    .notices-page h1 {
+        font-size: 21px;
+    }
+
+
+    .notices-page .page-card {
+        padding: 12px;
+
+        border-radius: 10px;
+    }
+
+
+    .notice-item {
+        padding: 15px;
+
+        border-left-width: 3px;
+    }
+
+
+    .notice-item h3 {
+        font-size: 16px;
+
+        line-height: 1.4;
+    }
+
+
+    .notice-item p {
+        font-size: 14px;
+
+        line-height: 1.6;
+    }
+
+
+    .notice-item small {
+        font-size: 12px;
+    }
+
+}
+/* ==========================================
+   TABLE CARD
+========================================== */
+
+.table-card{
+    background:#fff;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    overflow:hidden;
+}
+
+/* ==========================================
+   TABLE
+========================================== */
+
+.erp-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.erp-table thead{
+    background:linear-gradient(135deg,#04547C,#0C66ED);
+}
+
+.erp-table th{
+    color:#fff;
+    padding:18px;
+    font-size:17px;
+    font-weight:600;
+    text-align:center;
+}
+
+.erp-table td{
+    padding:18px;
+    text-align:center;
+    color:#444;
+    font-size:16px;
+    border-bottom:1px solid #edf1f7;
+}
+
+.erp-table tbody tr{
+    transition:.3s;
+}
+
+.erp-table tbody tr:hover{
+    background:#f7faff;
+}
+
+/* ==========================================
+   ATTENDANCE STATUS
+========================================== */
+
+.good{
+    color:#16a34a;
+    font-weight:700;
+}
+
+.warning{
+    color:#f59e0b;
+    font-weight:700;
+}
+
+.danger{
+    color:#dc2626;
+    font-weight:700;
+}
+
+/* ==========================================
+   RESPONSIVE TABLE
+========================================== */
+
+@media(max-width:992px){
+
+.page-container{
+    padding:25px;
+}
+
+.page-title h1{
+    font-size:32px;
+}
+
+.page-title p{
+    font-size:16px;
+}
+
+.erp-table th,
+.erp-table td{
+    padding:15px;
+    font-size:15px;
+}
+
+}
+
+@media(max-width:768px){
+
+.page-container{
+    padding:18px;
+}
+
+.page-title{
+    text-align:center;
+}
+
+.page-title h1{
+    font-size:28px;
+}
+
+.page-title p{
+    font-size:15px;
+}
+
+.table-card{
+    overflow-x:auto;
+}
+
+.erp-table{
+    min-width:700px;
+}
+
+}
+
+@media(max-width:480px){
+
+.page-container{
+    padding:12px;
+}
+
+.page-title h1{
+    font-size:24px;
+}
+
+.page-title p{
+    font-size:14px;
+}
+
+.erp-table th,
+.erp-table td{
+    padding:12px;
+    font-size:14px;
+}
+
+}
+
+/* ===========================
+   PROFILE IMAGE
+=========================== */
+
+.profile-image{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-start;
+    min-width:280px;
+    gap:18px;
+}
+
+.profile-image img{
+    width:230px;
+    height:230px;
+    border-radius:50%;
+    object-fit:cover;
+    object-position:center top;
+    border:5px solid #04547C;
+    background:#fff;
+    box-shadow:0 12px 35px rgba(4,84,124,.22);
+    transition:.3s ease;
+}
+
+.profile-image img:hover{
+    transform:scale(1.03);
+}
+
+/* ===========================
+   CHOOSE PHOTO BUTTON
+=========================== */
+
+.choose-btn{
+    width:220px;
+    text-align:center;
+    background:#fff;
+    color:#04547C;
+    border:2px solid #04547C;
+    padding:12px 18px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.choose-btn:hover{
+    background:#04547C;
+    color:#fff;
+}
+
+/* ===========================
+   UPLOAD BUTTON
+=========================== */
+
+.upload-btn{
+    width:220px;
+    background:#04547C;
+    color:#fff;
+    border:none;
+    padding:13px 18px;
+    border-radius:10px;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 10px 25px rgba(4,84,124,.25);
+}
+
+.upload-btn:hover{
+    background:#033a56;
+    transform:translateY(-2px);
+}
+
+.upload-btn:active{
+    transform:scale(.98);
+}
+
+.upload-btn:disabled{
+    opacity:.6;
+    cursor:not-allowed;
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+    .profile-image{
+        min-width:100%;
+    }
+
+    .profile-image img{
+        width:180px;
+        height:180px;
+    }
+
+    .choose-btn,
+    .upload-btn{
+        width:180px;
+    }
+
+}
+
+/* =====================================
+   SIDEBAR
+===================================== */
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+
+    width: 260px;
+    height: 100vh;
+
+    box-sizing: border-box;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+
+/* =====================================
+   SIDEBAR SCROLLBAR
+===================================== */
+
+.sidebar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.45);
+}
+
+
+/* =====================================
+   LOGOUT
+===================================== */
+
+.logout {
+    margin-top: auto;
+
+    padding: 20px;
+
+    border-top: 1px solid rgba(255,255,255,0.12);
+
+    flex-shrink: 0;
+}
+
+
+/* =====================================
+   LOGOUT BUTTON
+===================================== */
+
+.logout-btn {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    padding: 12px 16px;
+
+    background: #e53935;
+    color: #fff;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+
+.logout-btn:hover {
+    background: #c62828;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 18px
+        rgba(229,57,53,0.35);
+}
+
+
+.logout-btn:active {
+    transform: scale(0.98);
+}
+
+
+.logout-btn svg {
+    font-size: 18px;
+}
+
+
+/* =====================================
+   SIDEBAR SECTION HEADINGS
+===================================== */
+
+.sidebar-heading {
+    list-style: none;
+
+    margin: 18px 18px 8px;
+
+    padding-top: 12px;
+
+    border-top:
+        1px solid
+        rgba(255,255,255,.12);
+
+    color: #8fb4d9;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+
+    cursor: default;
+
+    pointer-events: none;
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        height: 100vh;
+        overflow-y: auto;
+    }
+
+    .logout {
+        padding: 15px;
+    }
+
+    .logout-btn {
+        font-size: 14px;
+        padding: 11px 14px;
+    }
+}
+
+/* =====================================================
+   TIMETABLE PAGE
+===================================================== */
+
+.timetable-page {
+    width: 100%;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   TITLE
+===================================================== */
+
+.timetable-page h1 {
+    margin: 0 0 22px;
+
+    font-size: 28px;
+    font-weight: 700;
+
+    color: #123f5f;
+}
+
+
+/* =====================================================
+   CARD
+===================================================== */
+
+.timetable-page .page-card {
+    width: 100%;
+
+    background: #ffffff;
+
+    border: 1px solid #e1e8ee;
+
+    border-radius: 14px;
+
+    padding: 25px;
+
+    box-sizing: border-box;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+
+/* =====================================================
+   TABLE WRAPPER
+===================================================== */
+
+.timetable-table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+/* =====================================================
+   TABLE
+===================================================== */
+
+.timetable-table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 700px;
+}
+
+
+/* =====================================================
+   TABLE HEADER
+===================================================== */
+
+.timetable-table thead th {
+    padding: 15px;
+
+    text-align: left;
+
+    background: #04547c;
+
+    color: #ffffff;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+}
+
+
+/* =====================================================
+   TABLE BODY
+===================================================== */
+
+.timetable-table tbody td {
+    padding: 15px;
+
+    border-bottom: 1px solid #e5e7eb;
+
+    color: #475569;
+
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   ROW
+===================================================== */
+
+.timetable-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+
+.timetable-table tbody tr:hover {
+    background: #f5faff;
+}
+
+
+/* =====================================================
+   FIRST COLUMN
+===================================================== */
+
+.timetable-table tbody td:first-child {
+    font-weight: 600;
+
+    color: #123f5f;
+}
+
+
+/* =====================================================
+   MESSAGE
+===================================================== */
+
+.timetable-message {
+    margin: 0;
+
+    padding: 35px 20px;
+
+    text-align: center;
+
+    color: #64748b;
+
+    font-size: 15px;
+}
+
+
+/* =====================================================
+   ERROR
+===================================================== */
+
+.timetable-error {
+    margin: 0;
+
+    padding: 20px;
+
+    text-align: center;
+
+    color: #b42318;
+
+    background: #fff5f5;
+
+    border: 1px solid #f3c7c7;
+
+    border-radius: 8px;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .timetable-page {
+        padding: 20px;
+    }
+
+
+    .timetable-page h1 {
+        font-size: 24px;
+    }
+
+
+    .timetable-page .page-card {
+        padding: 15px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .timetable-page {
+        padding: 15px;
+    }
+
+
+    .timetable-page h1 {
+        font-size: 21px;
+    }
+
+
+    .timetable-page .page-card {
+        padding: 10px;
+    }
+
+}
+
+/* =====================================================
+   LIBRARY PAGE
+===================================================== */
+
+.library-page {
+    width: 100%;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   PAGE TITLE
+===================================================== */
+
+.library-page h1 {
+    margin: 0 0 22px;
+
+    font-size: 28px;
+    font-weight: 700;
+
+    color: #123f5f;
+}
+
+
+/* =====================================================
+   LIBRARY CARD
+===================================================== */
+
+.library-page .page-card {
+    width: 100%;
+
+    background: #ffffff;
+
+    border: 1px solid #e1e8ee;
+
+    border-radius: 14px;
+
+    padding: 25px;
+
+    box-sizing: border-box;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+
+/* =====================================================
+   TABLE WRAPPER
+===================================================== */
+
+.library-table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+/* =====================================================
+   LIBRARY TABLE
+===================================================== */
+
+.library-table {
+    width: 100%;
+
+    min-width: 700px;
+
+    border-collapse: collapse;
+}
+
+
+/* =====================================================
+   TABLE HEADER
+===================================================== */
+
+.library-table thead th {
+    padding: 15px;
+
+    text-align: left;
+
+    background: #04547c;
+
+    color: #ffffff;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+}
+
+
+/* =====================================================
+   TABLE BODY
+===================================================== */
+
+.library-table tbody td {
+    padding: 15px;
+
+    border-bottom: 1px solid #e5e7eb;
+
+    color: #475569;
+
+    font-size: 14px;
+
+    vertical-align: middle;
+}
+
+
+/* =====================================================
+   BOOK TITLE
+===================================================== */
+
+.library-table tbody td strong {
+    color: #123f5f;
+
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   ROW HOVER
+===================================================== */
+
+.library-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.library-table tbody tr:hover {
+    background: #f5faff;
+}
+
+
+/* =====================================================
+   STATUS
+===================================================== */
+
+.library-status {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 5px 12px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    text-transform: capitalize;
+}
+
+
+/* ISSUED */
+
+.library-status.issued {
+    background: #e8f4ff;
+
+    color: #04547c;
+}
+
+
+/* RETURNED */
+
+.library-status.returned {
+    background: #eaf8ef;
+
+    color: #218739;
+}
+
+
+/* OVERDUE */
+
+.library-status.overdue {
+    background: #fff0f0;
+
+    color: #c62828;
+}
+
+
+/* =====================================================
+   EMPTY MESSAGE
+===================================================== */
+
+.library-message {
+    margin: 0;
+
+    padding: 40px 20px;
+
+    text-align: center;
+
+    color: #64748b;
+
+    font-size: 15px;
+}
+
+
+/* =====================================================
+   ERROR MESSAGE
+===================================================== */
+
+.library-error {
+    margin: 0;
+
+    padding: 18px;
+
+    text-align: center;
+
+    color: #b42318;
+
+    background: #fff5f5;
+
+    border: 1px solid #f3c7c7;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .library-page {
+        padding: 20px;
+    }
+
+    .library-page h1 {
+        font-size: 24px;
+    }
+
+    .library-page .page-card {
+        padding: 15px;
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 480px) {
+
+    .library-page {
+        padding: 15px;
+    }
+
+    .library-page h1 {
+        font-size: 21px;
+    }
+
+    .library-page .page-card {
+        padding: 10px;
+    }
+
+    .library-table {
+        min-width: 650px;
+    }
+
+}
+
+/* =====================================================
+   FEES PAGE
+===================================================== */
+
+.fees-page {
+    width: 100%;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   PAGE TITLE
+===================================================== */
+
+.fees-page h1 {
+    margin: 0 0 22px;
+
+    font-size: 28px;
+    font-weight: 700;
+
+    color: #123f5f;
+}
+
+
+/* =====================================================
+   FEE CARD
+===================================================== */
+
+.fees-page .page-card {
+    width: 100%;
+
+    background: #ffffff;
+
+    border: 1px solid #e1e8ee;
+
+    border-radius: 14px;
+
+    padding: 25px;
+
+    box-sizing: border-box;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+
+/* =====================================================
+   TABLE WRAPPER
+===================================================== */
+
+.fee-table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+/* =====================================================
+   FEE TABLE
+===================================================== */
+
+.fee-table {
+    width: 100%;
+
+    min-width: 850px;
+
+    border-collapse: collapse;
+}
+
+
+/* =====================================================
+   TABLE HEADER
+===================================================== */
+
+.fee-table thead th {
+    padding: 15px 14px;
+
+    text-align: left;
+
+    background: #04547c;
+
+    color: #ffffff;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+}
+
+
+/* Rounded top corners */
+
+.fee-table thead th:first-child {
+    border-top-left-radius: 8px;
+}
+
+.fee-table thead th:last-child {
+    border-top-right-radius: 8px;
+}
+
+
+/* =====================================================
+   TABLE BODY
+===================================================== */
+
+.fee-table tbody td {
+    padding: 15px 14px;
+
+    border-bottom: 1px solid #e5e7eb;
+
+    color: #475569;
+
+    font-size: 14px;
+
+    white-space: nowrap;
+}
+
+
+/* =====================================================
+   ROW HOVER
+===================================================== */
+
+.fee-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.fee-table tbody tr:hover {
+    background: #f5faff;
+}
+
+
+/* =====================================================
+   AMOUNTS
+===================================================== */
+
+.fee-table tbody td:nth-child(4),
+.fee-table tbody td:nth-child(5),
+.fee-table tbody td:nth-child(6) {
+    font-weight: 600;
+
+    color: #123f5f;
+}
+
+
+/* =====================================================
+   STATUS
+===================================================== */
+
+.fee-status {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 70px;
+
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    text-transform: capitalize;
+}
+
+
+/* PAID */
+
+.fee-status.paid {
+    background: #e8f7ee;
+
+    color: #16803c;
+}
+
+
+/* PARTIAL */
+
+.fee-status.partial {
+    background: #fff5df;
+
+    color: #b76b00;
+}
+
+
+/* PENDING */
+
+.fee-status.pending {
+    background: #fff0f0;
+
+    color: #c62828;
+}
+
+
+/* =====================================================
+   EMPTY MESSAGE
+===================================================== */
+
+.fee-message {
+    margin: 0;
+
+    padding: 45px 20px;
+
+    text-align: center;
+
+    color: #64748b;
+
+    font-size: 15px;
+}
+
+
+/* =====================================================
+   ERROR
+===================================================== */
+
+.fee-error {
+    margin: 0;
+
+    padding: 18px;
+
+    text-align: center;
+
+    color: #b42318;
+
+    background: #fff5f5;
+
+    border: 1px solid #f3c7c7;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   MOBILE / TABLET
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .fees-page {
+        padding: 20px;
+    }
+
+    .fees-page h1 {
+        font-size: 24px;
+    }
+
+    .fees-page .page-card {
+        padding: 15px;
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 480px) {
+
+    .fees-page {
+        padding: 15px;
+    }
+
+    .fees-page h1 {
+        font-size: 21px;
+    }
+
+    .fees-page .page-card {
+        padding: 10px;
+    }
+
+    .fee-table {
+        min-width: 850px;
+    }
+
+}
+
+/* =====================================================
+   TEACHER TIMETABLE PAGE
+===================================================== */
+
+.teacher-timetable-page {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   PAGE HEADER
+===================================================== */
+
+.teacher-timetable-page .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+
+.teacher-timetable-page .page-header h1 {
+    margin: 0 0 6px;
+    color: #12344d;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+
+.teacher-timetable-page .page-header p {
+    margin: 0;
+    color: #667085;
+    font-size: 15px;
+}
+
+
+/* =====================================================
+   CARD
+===================================================== */
+
+.teacher-timetable-page .page-card {
+    background: #ffffff;
+    border: 1px solid #e4eaf0;
+    border-radius: 15px;
+    margin-bottom: 22px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.teacher-timetable-page .primary-btn {
+    border: none;
+    background: #04547c;
+    color: #ffffff;
+    padding: 12px 21px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+
+.teacher-timetable-page .primary-btn:hover {
+    background: #033f5d;
+    transform: translateY(-1px);
+}
+
+
+.teacher-timetable-page .secondary-btn {
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #344054;
+    padding: 12px 21px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+
+.teacher-timetable-page .secondary-btn:hover {
+    background: #f5f7f9;
+}
+
+
+/* =====================================================
+   SUCCESS MESSAGE
+===================================================== */
+
+.teacher-timetable-page .success-message {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 17px;
+    margin-bottom: 20px;
+    border-radius: 9px;
+    background: #ecfdf3;
+    border: 1px solid #abefc6;
+    color: #067647;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+/* =====================================================
+   ERROR MESSAGE
+===================================================== */
+
+.teacher-timetable-page .error-message {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 17px;
+    margin-bottom: 20px;
+    border-radius: 9px;
+    background: #fff1f1;
+    border: 1px solid #ffcaca;
+    color: #c62828;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+/* =====================================================
+   FORM CARD
+===================================================== */
+
+.teacher-timetable-page .timetable-form-card {
+    padding: 30px;
+}
+
+
+/* =====================================================
+   FORM HEADER
+===================================================== */
+
+.teacher-timetable-page .form-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+
+.teacher-timetable-page .form-header h2 {
+    margin: 0;
+    color: #12344d;
+    font-size: 25px;
+}
+
+
+/* =====================================================
+   CLOSE BUTTON
+===================================================== */
+
+.teacher-timetable-page .close-btn {
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: #f1f5f8;
+    color: #344054;
+    font-size: 27px;
+    line-height: 1;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+
+.teacher-timetable-page .close-btn:hover {
+    background: #e4eaf0;
+    transform: rotate(90deg);
+}
+
+
+/* =====================================================
+   FORM GRID
+===================================================== */
+
+.teacher-timetable-page .timetable-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 24px;
+}
+
+
+/* =====================================================
+   FORM GROUP
+===================================================== */
+
+.teacher-timetable-page .form-group {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+
+.teacher-timetable-page .form-group label {
+    margin-bottom: 8px;
+    color: #344054;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   INPUTS
+===================================================== */
+
+.teacher-timetable-page .form-group input,
+.teacher-timetable-page .form-group select {
+    width: 100%;
+    height: 54px;
+    box-sizing: border-box;
+    padding: 0 17px;
+    border: 1px solid #cfd8e3;
+    border-radius: 9px;
+    outline: none;
+    background: #ffffff;
+    color: #12344d;
+    font-size: 16px;
+    font-family: inherit;
+    transition: 0.2s ease;
+}
+
+
+.teacher-timetable-page .form-group select {
+    cursor: pointer;
+}
+
+
+.teacher-timetable-page .form-group input::placeholder {
+    color: #98a2b3;
+}
+
+
+.teacher-timetable-page .form-group input:focus,
+.teacher-timetable-page .form-group select:focus {
+    border-color: #04547c;
+    box-shadow: 0 0 0 3px rgba(4, 84, 124, 0.12);
+}
+
+
+/* =====================================================
+   FORM BUTTONS
+===================================================== */
+
+.teacher-timetable-page .form-buttons {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 2px;
+}
+
+
+/* =====================================================
+   EMPTY STATE
+===================================================== */
+
+.teacher-timetable-page .empty-state {
+    padding: 50px 25px;
+    text-align: center;
+}
+
+
+.teacher-timetable-page .empty-state h2 {
+    margin: 0 0 10px;
+    color: #12344d;
+    font-size: 22px;
+}
+
+
+.teacher-timetable-page .empty-state p {
+    margin: 0;
+    color: #667085;
+}
+
+
+/* =====================================================
+   TIMETABLE DAY CARD
+===================================================== */
+
+.teacher-timetable-page .timetable-day-card {
+    padding: 0;
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   DAY HEADER
+===================================================== */
+
+.teacher-timetable-page .timetable-day-title {
+    padding: 17px 22px;
+    background: #045f87;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   TABLE WRAPPER
+===================================================== */
+
+.teacher-timetable-page .timetable-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+
+/* =====================================================
+   TABLE
+===================================================== */
+
+.teacher-timetable-page .timetable-table {
+    width: 100%;
+    min-width: 780px;
+    border-collapse: collapse;
+}
+
+
+/* =====================================================
+   TABLE HEADER
+===================================================== */
+
+.teacher-timetable-page .timetable-table th {
+    padding: 15px 17px;
+    background: #f4f7f9;
+    color: #344054;
+    border-bottom: 1px solid #e4e7ec;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+
+/* =====================================================
+   TABLE BODY
+===================================================== */
+
+.teacher-timetable-page .timetable-table td {
+    padding: 16px 17px;
+    color: #475467;
+    border-bottom: 1px solid #eaecf0;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+
+.teacher-timetable-page .timetable-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+.teacher-timetable-page .timetable-table tbody tr:hover {
+    background: #f9fbfc;
+}
+
+
+/* =====================================================
+   SUBJECT
+===================================================== */
+
+.teacher-timetable-page .timetable-table td strong {
+    color: #12344d;
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   ROOM BADGE
+===================================================== */
+
+.teacher-timetable-page .room-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 11px;
+    border-radius: 7px;
+    background: #eef6fa;
+    color: #04547c;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+
+/* =====================================================
+   ACTIONS
+===================================================== */
+
+.teacher-timetable-page .timetable-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+/* =====================================================
+   EDIT BUTTON
+===================================================== */
+
+.teacher-timetable-page .edit-btn {
+    border: none;
+    padding: 8px 13px;
+    border-radius: 7px;
+    background: #e8f3f8;
+    color: #04547c;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+
+.teacher-timetable-page .edit-btn:hover {
+    background: #d6eaf3;
+}
+
+
+/* =====================================================
+   DELETE BUTTON
+===================================================== */
+
+.teacher-timetable-page .delete-btn {
+    border: none;
+    padding: 8px 13px;
+    border-radius: 7px;
+    background: #fff0f0;
+    color: #d92d20;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+
+.teacher-timetable-page .delete-btn:hover {
+    background: #ffe0e0;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .teacher-timetable-page {
+        padding: 15px;
+    }
+
+
+    .teacher-timetable-page .page-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+
+    .teacher-timetable-page .page-header .primary-btn {
+        width: 100%;
+    }
+
+
+    .teacher-timetable-page .timetable-form {
+        grid-template-columns: 1fr;
+    }
+
+
+    .teacher-timetable-page .form-buttons {
+        grid-column: auto;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+
+    .teacher-timetable-page .form-buttons button {
+        width: 100%;
+    }
+
+
+    .teacher-timetable-page .timetable-form-card {
+        padding: 20px;
+    }
+
+
+    .teacher-timetable-page .page-header h1 {
+        font-size: 26px;
+    }
+
+
+    .teacher-timetable-page .timetable-day-title {
+        padding: 15px 17px;
+        font-size: 18px;
+    }
+
+
+    .teacher-timetable-page .timetable-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+
+    .teacher-timetable-page .edit-btn,
+    .teacher-timetable-page .delete-btn {
+        width: 100%;
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 480px) {
+
+    .teacher-timetable-page {
+        padding: 10px;
+    }
+
+
+    .teacher-timetable-page .page-header h1 {
+        font-size: 23px;
+    }
+
+
+    .teacher-timetable-page .page-header p {
+        font-size: 13px;
+    }
+
+
+    .teacher-timetable-page .timetable-form-card {
+        padding: 17px;
+    }
+
+
+    .teacher-timetable-page .form-header h2 {
+        font-size: 21px;
+    }
+
+
+    .teacher-timetable-page .form-group input,
+    .teacher-timetable-page .form-group select {
+        height: 50px;
+        font-size: 15px;
+    }
+
+
+    .teacher-timetable-page .close-btn {
+        width: 37px;
+        height: 37px;
+        font-size: 23px;
+    }
+
+}

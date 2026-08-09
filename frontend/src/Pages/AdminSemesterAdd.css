@@ -1,0 +1,316 @@
+/* =====================================================
+   ADMIN SEMESTER ADD
+===================================================== */
+
+.admin-semester-add-page {
+    min-height: 100vh;
+    background: #f4f7fb;
+    padding: 25px 35px 60px;
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   BACK BUTTON
+===================================================== */
+
+.semester-add-back {
+    border: none;
+    background: transparent;
+
+    color: #075985;
+
+    font-size: 17px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    padding: 0;
+    margin-bottom: 20px;
+
+    transition: 0.2s ease;
+}
+
+
+.semester-add-back:hover {
+    color: #0d6efd;
+}
+
+
+/* =====================================================
+   CARD
+===================================================== */
+
+.semester-add-card {
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 8px 30px rgba(15, 23, 42, 0.07);
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.semester-add-header {
+    display: flex;
+    align-items: center;
+
+    gap: 16px;
+
+    padding: 35px 40px;
+
+    border-bottom: 1px solid #edf1f4;
+}
+
+
+.semester-add-icon {
+    width: 46px;
+    height: 46px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: #075985;
+    color: #ffffff;
+
+    font-size: 21px;
+}
+
+
+.semester-add-header h1 {
+    margin: 0 0 5px;
+
+    color: #153b5d;
+
+    font-size: 27px;
+}
+
+
+.semester-add-header p {
+    margin: 0;
+
+    color: #7890a5;
+
+    font-size: 15px;
+}
+
+
+/* =====================================================
+   FORM
+===================================================== */
+
+.semester-add-card form {
+    padding: 35px 40px;
+}
+
+
+.semester-form-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 25px 28px;
+}
+
+
+.semester-form-group {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 9px;
+}
+
+
+.semester-form-group label {
+    color: #234663;
+
+    font-size: 15px;
+
+    font-weight: 600;
+}
+
+
+.semester-form-group label span {
+    color: #e33446;
+
+    margin-left: 4px;
+}
+
+
+.semester-form-group input,
+.semester-form-group select {
+    width: 100%;
+
+    height: 54px;
+
+    box-sizing: border-box;
+
+    padding: 0 16px;
+
+    border: 1px solid #d4e0e8;
+
+    border-radius: 11px;
+
+    outline: none;
+
+    background: #ffffff;
+
+    color: #29435c;
+
+    font-size: 15px;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+.semester-form-group input:focus,
+.semester-form-group select:focus {
+    border-color: #075985;
+
+    box-shadow:
+        0 0 0 3px rgba(
+            7,
+            89,
+            133,
+            0.10
+        );
+}
+
+
+.semester-form-group input::placeholder {
+    color: #9aaab8;
+}
+
+
+/* =====================================================
+   ACTIONS
+===================================================== */
+
+.semester-form-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 12px;
+
+    margin-top: 35px;
+
+    padding-top: 25px;
+
+    border-top: 1px solid #edf1f4;
+}
+
+
+.semester-cancel-btn,
+.semester-save-btn {
+    height: 48px;
+
+    padding: 0 22px;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+}
+
+
+.semester-cancel-btn {
+    border: 1px solid #d5e0e8;
+
+    background: #ffffff;
+
+    color: #536b7e;
+}
+
+
+.semester-cancel-btn:hover {
+    background: #f5f8fa;
+}
+
+
+.semester-save-btn {
+    border: none;
+
+    background: #075985;
+
+    color: #ffffff;
+}
+
+
+.semester-save-btn:hover {
+    background: #064b70;
+}
+
+
+.semester-save-btn:disabled {
+    opacity: 0.65;
+
+    cursor: not-allowed;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .admin-semester-add-page {
+        padding: 20px 15px 40px;
+    }
+
+
+    .semester-add-header {
+        padding: 25px 20px;
+    }
+
+
+    .semester-add-card form {
+        padding: 25px 20px;
+    }
+
+
+    .semester-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .semester-form-actions {
+        flex-direction: column-reverse;
+    }
+
+
+    .semester-cancel-btn,
+    .semester-save-btn {
+        width: 100%;
+    }
+
+}

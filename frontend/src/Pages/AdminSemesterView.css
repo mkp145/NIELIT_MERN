@@ -1,0 +1,355 @@
+/* =====================================================
+   ADMIN SEMESTER VIEW
+===================================================== */
+
+.admin-semester-view-page {
+    min-height: 100vh;
+    background: #f4f7fb;
+    padding: 25px 35px 60px;
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   BACK
+===================================================== */
+
+.semester-view-back {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    border: none;
+    background: transparent;
+
+    color: #075985;
+
+    font-size: 17px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    padding: 0;
+    margin-bottom: 22px;
+}
+
+
+.semester-view-back:hover {
+    color: #0d6efd;
+}
+
+
+/* =====================================================
+   CARD
+===================================================== */
+
+.semester-view-card {
+    max-width: 1050px;
+
+    margin: 0 auto;
+
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 30px rgba(
+            15,
+            23,
+            42,
+            0.07
+        );
+
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.semester-view-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 30px 38px;
+
+    border-bottom: 1px solid #edf1f4;
+}
+
+
+.semester-view-title {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+.semester-view-icon {
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: #e8f4fa;
+
+    color: #075985;
+
+    font-size: 22px;
+}
+
+
+.semester-view-title h1 {
+    margin: 0 0 5px;
+
+    color: #153b5d;
+
+    font-size: 27px;
+}
+
+
+.semester-view-title p {
+    margin: 0;
+
+    color: #7890a5;
+
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   STATUS
+===================================================== */
+
+.semester-view-status {
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    padding: 9px 15px;
+
+    border-radius: 20px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+.semester-view-status.active {
+    background: #e9f8ef;
+
+    color: #087a3e;
+}
+
+
+.semester-view-status.inactive {
+    background: #fff0f1;
+
+    color: #dc3545;
+}
+
+
+/* =====================================================
+   INFORMATION
+===================================================== */
+
+.semester-information {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 0;
+
+    padding: 10px 38px;
+}
+
+
+.semester-info-item {
+    padding: 25px 15px;
+
+    border-bottom: 1px solid #edf1f4;
+}
+
+
+.semester-info-item:nth-child(odd) {
+    border-right: 1px solid #edf1f4;
+}
+
+
+.semester-info-item span {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #8193a3;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.4px;
+}
+
+
+.semester-info-item strong {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: #29435c;
+
+    font-size: 16px;
+}
+
+
+.semester-info-item strong svg {
+    color: #075985;
+}
+
+
+/* =====================================================
+   ACTIONS
+===================================================== */
+
+.semester-view-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 12px;
+
+    padding: 25px 38px;
+}
+
+
+.semester-view-edit,
+.semester-view-cancel {
+    height: 46px;
+
+    padding: 0 20px;
+
+    border-radius: 10px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+.semester-view-edit {
+    border: none;
+
+    background: #075985;
+
+    color: #ffffff;
+}
+
+
+.semester-view-edit:hover {
+    background: #064b70;
+}
+
+
+.semester-view-cancel {
+    border: 1px solid #d6e0e7;
+
+    background: #ffffff;
+
+    color: #526b7e;
+}
+
+
+.semester-view-cancel:hover {
+    background: #f5f8fa;
+}
+
+
+/* =====================================================
+   LOADING
+===================================================== */
+
+.semester-view-loading {
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #f4f7fb;
+
+    color: #075985;
+
+    font-size: 18px;
+
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .admin-semester-view-page {
+        padding: 20px 15px 40px;
+    }
+
+
+    .semester-view-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 18px;
+
+        padding: 25px 20px;
+    }
+
+
+    .semester-information {
+        grid-template-columns: 1fr;
+
+        padding: 5px 20px;
+    }
+
+
+    .semester-info-item:nth-child(odd) {
+        border-right: none;
+    }
+
+
+    .semester-view-actions {
+        flex-direction: column;
+
+        padding: 20px;
+    }
+
+
+    .semester-view-edit,
+    .semester-view-cancel {
+        width: 100%;
+    }
+
+}

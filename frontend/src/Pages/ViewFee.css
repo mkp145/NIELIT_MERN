@@ -1,0 +1,643 @@
+/* =====================================================
+   VIEW FEE PAGE
+===================================================== */
+
+.view-fee-page {
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 28px 18px 50px;
+
+    background: #f4f7fb;
+    color: #12344d;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.view-fee-header {
+    max-width: 1100px;
+    margin: 0 auto 25px;
+}
+
+
+.view-fee-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-bottom: 18px;
+    padding: 0;
+
+    border: none;
+    background: transparent;
+
+    color: #045f88;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+
+.view-fee-back:hover {
+    color: #033f5d;
+    transform: translateX(-3px);
+}
+
+
+/* =====================================================
+   TITLE
+===================================================== */
+
+.view-fee-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.view-fee-icon {
+    width: 62px;
+    height: 62px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 14px;
+
+    background: #e7f3f8;
+    color: #045f88;
+
+    font-size: 26px;
+}
+
+
+.view-fee-title h1 {
+    margin: 0;
+
+    color: #103b5b;
+
+    font-size: 34px;
+    font-weight: 700;
+}
+
+
+.view-fee-title p {
+    margin: 5px 0 0;
+
+    color: #718096;
+
+    font-size: 15px;
+}
+
+
+/* =====================================================
+   MAIN CARD
+===================================================== */
+
+.view-fee-card {
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    padding: 28px;
+
+    box-sizing: border-box;
+
+    background: #ffffff;
+
+    border: 1px solid #dce5ec;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 3px 12px
+        rgba(25, 55, 80, 0.035);
+}
+
+
+/* =====================================================
+   STUDENT HEADER
+===================================================== */
+
+.view-fee-student-header {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    padding-bottom: 25px;
+
+    border-bottom: 1px solid #edf1f4;
+}
+
+
+.view-fee-student-icon {
+    width: 58px;
+    height: 58px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #e7f3f8;
+
+    color: #045f88;
+
+    font-size: 22px;
+}
+
+
+.view-fee-student-header h2 {
+    margin: 0;
+
+    color: #173f5b;
+
+    font-size: 22px;
+}
+
+
+.view-fee-student-header p {
+    margin: 5px 0 0;
+
+    color: #7b8c99;
+
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   STATUS
+===================================================== */
+
+.view-fee-status {
+    margin-left: auto;
+
+    padding: 7px 14px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.3px;
+}
+
+
+.view-fee-status.paid {
+    background: #e7f7ee;
+    color: #198754;
+}
+
+
+.view-fee-status.partial {
+    background: #fff4d6;
+    color: #a36b00;
+}
+
+
+.view-fee-status.pending {
+    background: #fdeaea;
+    color: #d33b3b;
+}
+
+
+/* =====================================================
+   SECTION
+===================================================== */
+
+.view-fee-section {
+    padding: 25px 0;
+
+    border-bottom: 1px solid #edf1f4;
+}
+
+
+.view-fee-section:last-of-type {
+    border-bottom: none;
+}
+
+
+/* =====================================================
+   SECTION TITLE
+===================================================== */
+
+.view-fee-section-title {
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    margin-bottom: 20px;
+
+    color: #17425e;
+
+    font-size: 16px;
+    font-weight: 700;
+}
+
+
+.view-fee-section-title svg {
+    color: #045f88;
+}
+
+
+/* =====================================================
+   DETAILS GRID
+===================================================== */
+
+.view-fee-details-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px 35px;
+}
+
+
+.view-fee-details-grid > div {
+    display: flex;
+    flex-direction: column;
+
+    gap: 6px;
+}
+
+
+.view-fee-details-grid span {
+    color: #81919d;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.3px;
+}
+
+
+.view-fee-details-grid strong {
+    color: #28485e;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    word-break: break-word;
+}
+
+
+/* =====================================================
+   AMOUNT SUMMARY
+===================================================== */
+
+.view-fee-amounts {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 15px;
+}
+
+
+.view-fee-amount {
+    padding: 20px;
+
+    border-radius: 10px;
+
+    border: 1px solid #e1e8ed;
+
+    background: #f9fbfc;
+}
+
+
+.view-fee-amount span {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #738492;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+
+.view-fee-amount strong {
+    display: block;
+
+    font-size: 22px;
+
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   TOTAL
+===================================================== */
+
+.view-fee-amount.total {
+    background: #f1f7fa;
+
+    border-color: #d9e9ef;
+}
+
+
+.view-fee-amount.total strong {
+    color: #045f88;
+}
+
+
+/* =====================================================
+   PAID
+===================================================== */
+
+.view-fee-amount.paid {
+    background: #f1faf5;
+
+    border-color: #d9eee1;
+}
+
+
+.view-fee-amount.paid strong {
+    color: #198754;
+}
+
+
+/* =====================================================
+   DUE
+===================================================== */
+
+.view-fee-amount.due {
+    background: #fff8ed;
+
+    border-color: #f2e3c8;
+}
+
+
+.view-fee-amount.due strong {
+    color: #b87516;
+}
+
+
+/* =====================================================
+   REMARKS
+===================================================== */
+
+.view-fee-remarks {
+    padding: 15px 17px;
+
+    border-radius: 8px;
+
+    background: #f7f9fb;
+
+    border: 1px solid #e4ebef;
+
+    color: #526b7d;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    white-space: pre-wrap;
+}
+
+
+/* =====================================================
+   ACTIONS
+===================================================== */
+
+.view-fee-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding-top: 25px;
+}
+
+
+.view-fee-actions button {
+    min-height: 44px;
+
+    padding: 0 18px;
+
+    border-radius: 7px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+
+/* =====================================================
+   EDIT
+===================================================== */
+
+.view-fee-edit {
+    border: none;
+
+    background: #045f88;
+
+    color: #ffffff;
+
+    box-shadow:
+        0 4px 10px
+        rgba(4, 95, 136, 0.12);
+}
+
+
+.view-fee-edit:hover {
+    background: #034d70;
+
+    transform: translateY(-1px);
+}
+
+
+/* =====================================================
+   CLOSE
+===================================================== */
+
+.view-fee-close {
+    border: 1px solid #d5e0e8;
+
+    background: #ffffff;
+
+    color: #526b7d;
+}
+
+
+.view-fee-close:hover {
+    background: #f5f7f9;
+
+    border-color: #c0ced7;
+}
+
+
+/* =====================================================
+   LOADING
+===================================================== */
+
+.view-fee-loading {
+    max-width: 1100px;
+
+    margin: 100px auto;
+
+    padding: 50px;
+
+    box-sizing: border-box;
+
+    text-align: center;
+
+    background: #ffffff;
+
+    border: 1px solid #dce5ec;
+
+    border-radius: 12px;
+
+    color: #607789;
+
+    font-size: 16px;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 750px) {
+
+    .view-fee-card {
+        padding: 22px;
+    }
+
+
+    .view-fee-amounts {
+        grid-template-columns: 1fr;
+    }
+
+
+    .view-fee-details-grid {
+        gap: 18px;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 550px) {
+
+    .view-fee-page {
+        padding: 18px 10px 35px;
+    }
+
+
+    .view-fee-icon {
+        width: 52px;
+        height: 52px;
+
+        font-size: 22px;
+    }
+
+
+    .view-fee-title {
+        gap: 11px;
+    }
+
+
+    .view-fee-title h1 {
+        font-size: 25px;
+    }
+
+
+    .view-fee-title p {
+        font-size: 13px;
+    }
+
+
+    .view-fee-card {
+        padding: 18px;
+    }
+
+
+    .view-fee-student-header {
+        align-items: flex-start;
+
+        flex-wrap: wrap;
+    }
+
+
+    .view-fee-student-header h2 {
+        font-size: 19px;
+    }
+
+
+    .view-fee-status {
+        margin-left: 0;
+
+        width: fit-content;
+    }
+
+
+    .view-fee-details-grid {
+        grid-template-columns: 1fr;
+
+        gap: 16px;
+    }
+
+
+    .view-fee-amount {
+        padding: 17px;
+    }
+
+
+    .view-fee-amount strong {
+        font-size: 20px;
+    }
+
+
+    .view-fee-actions {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+
+    .view-fee-actions button {
+        width: 100%;
+    }
+
+}

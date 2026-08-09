@@ -1,0 +1,708 @@
+/* ==========================================
+   ADMIN STUDENTS PAGE
+========================================== */
+
+.students-page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.students-page-header h1 {
+    margin: 12px 0 5px;
+    font-size: 30px;
+    color: #1d2939;
+}
+
+.students-page-header p {
+    margin: 0;
+    color: #7b8794;
+    font-size: 14px;
+}
+
+
+/* ==========================================
+   BACK BUTTON
+========================================== */
+
+.students-back-btn {
+    border: none;
+    background: transparent;
+    color: #04547c;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    padding: 0;
+}
+
+.students-back-btn:hover {
+    color: #023b58;
+}
+
+
+/* ==========================================
+   TOTAL STUDENTS
+========================================== */
+
+.student-total {
+    min-width: 190px;
+
+    background: #ffffff;
+
+    border-radius: 16px;
+
+    padding: 15px 20px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.07);
+
+    border: 1px solid #edf1f5;
+}
+
+.student-total > svg {
+    width: 42px;
+    height: 42px;
+
+    padding: 11px;
+
+    border-radius: 12px;
+
+    background: #eaf5fa;
+
+    color: #04547c;
+}
+
+.student-total div {
+    display: flex;
+    flex-direction: column;
+}
+
+.student-total span {
+    color: #7b8794;
+    font-size: 12px;
+}
+
+.student-total strong {
+    color: #1d2939;
+    font-size: 24px;
+    margin-top: 2px;
+}
+
+
+/* ==========================================
+   FILTER CARD
+========================================== */
+
+.student-filter-card {
+    background: #ffffff;
+
+    border-radius: 16px;
+
+    padding: 18px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    margin-bottom: 15px;
+
+    box-shadow:
+        0 7px 25px rgba(0, 0, 0, 0.06);
+
+    border: 1px solid #edf1f5;
+}
+
+
+/* SEARCH */
+
+.student-search {
+    flex: 1;
+
+    min-width: 250px;
+
+    height: 45px;
+
+    border: 1px solid #dce3e8;
+
+    border-radius: 10px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 0 14px;
+
+    transition: 0.2s;
+}
+
+.student-search:focus-within {
+    border-color: #04547c;
+
+    box-shadow:
+        0 0 0 3px rgba(4, 84, 124, 0.08);
+}
+
+.student-search svg {
+    color: #82909c;
+}
+
+.student-search input {
+    width: 100%;
+
+    border: none;
+
+    outline: none;
+
+    font-size: 14px;
+
+    color: #333;
+
+    background: transparent;
+}
+
+
+/* FILTER SELECTS */
+
+.student-filter-card select {
+    height: 45px;
+
+    min-width: 180px;
+
+    border: 1px solid #dce3e8;
+
+    border-radius: 10px;
+
+    padding: 0 12px;
+
+    background: #fff;
+
+    color: #445;
+
+    font-size: 14px;
+
+    outline: none;
+
+    cursor: pointer;
+}
+
+.student-filter-card select:focus {
+    border-color: #04547c;
+}
+
+
+/* ==========================================
+   RESULT BAR
+========================================== */
+
+.students-result-bar {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin: 10px 3px 12px;
+
+    color: #7b8794;
+
+    font-size: 13px;
+}
+
+.students-result-bar strong {
+    color: #04547c;
+}
+
+.students-result-bar button {
+    border: none;
+
+    background: transparent;
+
+    color: #04547c;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.students-result-bar button:hover {
+    text-decoration: underline;
+}
+
+
+/* ==========================================
+   TABLE CARD
+========================================== */
+
+.students-table-card {
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    border: 1px solid #edf1f5;
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+
+/* ==========================================
+   TABLE
+========================================== */
+
+.students-table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+.students-table-wrapper table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 1050px;
+}
+
+.students-table-wrapper thead {
+    background: #f5f9fb;
+}
+
+.students-table-wrapper th {
+    padding: 15px 14px;
+
+    text-align: left;
+
+    color: #65727e;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.3px;
+
+    border-bottom: 1px solid #e7edf1;
+}
+
+.students-table-wrapper td {
+    padding: 14px;
+
+    color: #4b5563;
+
+    font-size: 13px;
+
+    border-bottom: 1px solid #eef1f3;
+
+    vertical-align: middle;
+}
+
+.students-table-wrapper tbody tr {
+    transition: 0.2s;
+}
+
+.students-table-wrapper tbody tr:hover {
+    background: #f8fbfd;
+}
+
+.students-table-wrapper tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* ==========================================
+   NUMBER
+========================================== */
+
+.student-number {
+    color: #98a2b3 !important;
+
+    width: 40px;
+}
+
+
+/* ==========================================
+   STUDENT NAME
+========================================== */
+
+.student-name-cell {
+    display: flex;
+
+    align-items: center;
+
+    gap: 11px;
+
+    min-width: 190px;
+}
+
+.student-avatar {
+    width: 38px;
+    height: 38px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #e6f3f8;
+
+    color: #04547c;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    flex-shrink: 0;
+}
+
+.student-name-cell div:last-child {
+    display: flex;
+    flex-direction: column;
+}
+
+.student-name-cell strong {
+    color: #263238;
+
+    font-size: 13px;
+
+    white-space: nowrap;
+}
+
+.student-name-cell small {
+    color: #98a2b3;
+
+    font-size: 11px;
+
+    margin-top: 2px;
+}
+
+
+/* ==========================================
+   ROLL NUMBER
+========================================== */
+
+.roll-badge {
+    display: inline-block;
+
+    background: #f2f6f8;
+
+    color: #46545e;
+
+    padding: 5px 9px;
+
+    border-radius: 7px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+
+/* ==========================================
+   SEMESTER
+========================================== */
+
+.semester-badge {
+    display: inline-block;
+
+    background: #edf7f2;
+
+    color: #247a51;
+
+    padding: 5px 9px;
+
+    border-radius: 7px;
+
+    font-size: 11px;
+
+    font-weight: 700;
+}
+
+
+/* ==========================================
+   EMAIL
+========================================== */
+
+.student-email {
+    color: #66727d;
+
+    white-space: nowrap;
+}
+
+
+/* ==========================================
+   ACTIONS
+========================================== */
+
+.student-actions {
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+}
+
+.student-action {
+    width: 32px;
+    height: 32px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+    font-size: 13px;
+}
+
+
+/* VIEW */
+
+.student-action.view {
+    background: #edf7fb;
+
+    color: #04547c;
+}
+
+.student-action.view:hover {
+    background: #04547c;
+
+    color: white;
+
+    transform: translateY(-1px);
+}
+
+
+/* EDIT */
+
+.student-action.edit {
+    background: #fff7e8;
+
+    color: #b7791f;
+}
+
+.student-action.edit:hover {
+    background: #d69e2e;
+
+    color: white;
+
+    transform: translateY(-1px);
+}
+
+
+/* DELETE */
+
+.student-action.delete {
+    background: #fff0f0;
+
+    color: #d64545;
+}
+
+.student-action.delete:hover {
+    background: #d64545;
+
+    color: white;
+
+    transform: translateY(-1px);
+}
+
+
+/* ==========================================
+   LOADING
+========================================== */
+
+.students-loading {
+    min-height: 300px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #04547c;
+}
+
+.students-loading svg {
+    font-size: 38px;
+
+    margin-bottom: 12px;
+}
+
+.students-loading h2 {
+    margin: 0;
+
+    color: #66727d;
+
+    font-size: 18px;
+}
+
+
+/* ==========================================
+   EMPTY
+========================================== */
+
+.students-empty {
+    min-height: 300px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+.students-empty svg {
+    font-size: 45px;
+
+    color: #cbd5dc;
+
+    margin-bottom: 12px;
+}
+
+.students-empty h2 {
+    margin: 0;
+
+    color: #4b5563;
+
+    font-size: 19px;
+}
+
+.students-empty p {
+    margin-top: 7px;
+
+    color: #98a2b3;
+
+    font-size: 13px;
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 900px) {
+
+    .students-page-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .student-total {
+        width: 100%;
+    }
+
+    .student-filter-card {
+        flex-wrap: wrap;
+    }
+
+    .student-search {
+        flex-basis: 100%;
+    }
+
+    .student-filter-card select {
+        flex: 1;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+
+    .students-page-header h1 {
+        font-size: 24px;
+    }
+
+    .students-page-header p {
+        font-size: 13px;
+    }
+
+    .student-filter-card {
+        padding: 12px;
+
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+    .student-search {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .student-filter-card select {
+        width: 100%;
+    }
+
+    .students-result-bar {
+        font-size: 12px;
+    }
+
+}
+
+.student-avatar {
+    width: 48px;
+    height: 48px;
+
+    border-radius: 50%;
+
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #e8f4fa;
+    color: #075985;
+
+    font-size: 18px;
+    font-weight: 700;
+
+    flex-shrink: 0;
+}
+
+.student-profile-image {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}

@@ -1,0 +1,853 @@
+/* =====================================================
+   COMMON NOTICE SYSTEM
+   AddNotice + NoticeList
+===================================================== */
+
+
+/* =====================================================
+   ADD NOTICE CARD
+===================================================== */
+
+.notice-box {
+    width: 100%;
+    box-sizing: border-box;
+
+    background: #ffffff;
+
+    padding: 24px;
+
+    border-radius: 18px;
+
+    border: 1px solid #e6edf1;
+
+    box-shadow:
+        0 8px 25px rgba(4, 84, 124, 0.08);
+
+    transition: 0.3s ease;
+}
+
+.notice-box:hover {
+    box-shadow:
+        0 12px 32px rgba(4, 84, 124, 0.12);
+}
+
+
+/* =====================================================
+   ADD NOTICE TITLE
+===================================================== */
+
+.notice-box h2 {
+    margin: 0 0 20px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    color: #04547c;
+
+    font-size: 20px;
+
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   INPUTS
+===================================================== */
+
+.notice-box input,
+.notice-box textarea {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    border: 1px solid #dce5ea;
+
+    background: #f9fbfc;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-family: inherit;
+
+    color: #222;
+
+    transition: 0.25s ease;
+}
+
+
+/* INPUT */
+
+.notice-box input {
+    height: 45px;
+
+    padding: 0 14px;
+
+    margin-bottom: 14px;
+
+    font-size: 14px;
+}
+
+
+/* TEXTAREA */
+
+.notice-box textarea {
+    min-height: 135px;
+
+    padding: 13px 14px;
+
+    margin-bottom: 16px;
+
+    resize: vertical;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+}
+
+
+/* PLACEHOLDER */
+
+.notice-box input::placeholder,
+.notice-box textarea::placeholder {
+    color: #9aa6ad;
+}
+
+
+/* FOCUS */
+
+.notice-box input:focus,
+.notice-box textarea:focus {
+    background: #ffffff;
+
+    border-color: #04547c;
+
+    box-shadow:
+        0 0 0 3px rgba(4, 84, 124, 0.08);
+}
+
+
+/* =====================================================
+   PUBLISH BUTTON
+===================================================== */
+
+.notice-box button {
+    width: 100%;
+
+    height: 44px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #04547c,
+            #087eae
+        );
+
+    color: #ffffff;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+}
+
+.notice-box button:hover {
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 7px 18px rgba(4, 84, 124, 0.25);
+}
+
+.notice-box button:active {
+    transform: translateY(0);
+}
+
+.notice-box button:disabled {
+    opacity: 0.6;
+
+    cursor: not-allowed;
+
+    transform: none;
+
+    box-shadow: none;
+}
+
+
+/* =====================================================
+   NOTICE LIST CARD
+===================================================== */
+
+.notice-list-card {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    border: 1px solid #e6edf1;
+
+    box-shadow:
+        0 8px 25px rgba(4, 84, 124, 0.08);
+
+    overflow: hidden;
+
+    transition: 0.3s ease;
+}
+
+.notice-list-card:hover {
+    box-shadow:
+        0 12px 32px rgba(4, 84, 124, 0.11);
+}
+
+
+/* =====================================================
+   NOTICE LIST HEADER
+===================================================== */
+
+.notice-list-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 20px 24px;
+
+    border-bottom: 1px solid #edf1f3;
+
+    background: #ffffff;
+}
+
+.notice-list-header h2 {
+    margin: 0;
+
+    color: #04547c;
+
+    font-size: 20px;
+
+    font-weight: 700;
+}
+
+.notice-list-header p {
+    margin: 5px 0 0;
+
+    color: #888;
+
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   NOTICE COUNT
+===================================================== */
+
+.notice-count {
+    min-width: 30px;
+
+    height: 30px;
+
+    padding: 0 9px;
+
+    box-sizing: border-box;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50px;
+
+    background: #eaf5fa;
+
+    color: #04547c;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   NOTICE LIST
+===================================================== */
+
+.notice-list {
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+/* =====================================================
+   INDIVIDUAL NOTICE
+===================================================== */
+
+.notice-list-item {
+    position: relative;
+
+    display: flex;
+
+    gap: 15px;
+
+    padding: 19px 24px;
+
+    border-bottom: 1px solid #edf1f3;
+
+    transition: 0.25s ease;
+
+    background: #ffffff;
+}
+
+.notice-list-item:last-child {
+    border-bottom: none;
+}
+
+.notice-list-item:hover {
+    background: #f8fbfd;
+}
+
+
+/* =====================================================
+   NOTICE ICON
+===================================================== */
+
+.notice-list-icon {
+    width: 42px;
+
+    height: 42px;
+
+    min-width: 42px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: #eaf5fa;
+
+    font-size: 18px;
+
+    box-shadow:
+        0 4px 10px rgba(4, 84, 124, 0.08);
+}
+
+
+/* =====================================================
+   NOTICE CONTENT
+===================================================== */
+
+.notice-list-content {
+    flex: 1;
+
+    min-width: 0;
+
+    padding-right: 35px;
+}
+
+.notice-list-content h3 {
+    margin: 0 0 6px;
+
+    color: #222;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    line-height: 1.4;
+}
+
+.notice-list-content p {
+    margin: 0 0 10px;
+
+    color: #666;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    word-break: break-word;
+}
+
+
+/* =====================================================
+   NOTICE META
+===================================================== */
+
+.notice-meta {
+    display: flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 14px;
+
+    color: #888;
+
+    font-size: 11px;
+}
+
+.notice-meta span {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 4px;
+}
+
+
+/* =====================================================
+   PRIORITY
+===================================================== */
+
+.notice-priority {
+    padding: 3px 8px;
+
+    border-radius: 20px;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    text-transform: capitalize;
+}
+
+.notice-priority.urgent {
+    background: #fff0f0;
+
+    color: #dc3545;
+}
+
+.notice-priority.important {
+    background: #fff7e6;
+
+    color: #d88900;
+}
+
+
+/* =====================================================
+   URGENT NOTICE
+===================================================== */
+
+.notice-list-item.urgent {
+    border-left: 4px solid #dc3545;
+}
+
+
+/* =====================================================
+   IMPORTANT NOTICE
+===================================================== */
+
+.notice-list-item.important {
+    border-left: 4px solid #e0a000;
+}
+
+
+/* =====================================================
+   DELETE BUTTON
+===================================================== */
+
+.notice-delete-btn {
+    position: absolute;
+
+    right: 20px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 32px;
+
+    height: 32px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #fff1f1;
+
+    color: #dc3545;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.notice-delete-btn:hover {
+    background: #dc3545;
+
+    color: #ffffff;
+
+    transform:
+        translateY(-50%)
+        scale(1.05);
+
+    box-shadow:
+        0 5px 12px rgba(220, 53, 69, 0.2);
+}
+
+
+/* =====================================================
+   EMPTY NOTICE
+===================================================== */
+
+.notice-empty {
+    padding: 50px 20px;
+
+    text-align: center;
+
+    color: #888;
+}
+
+.notice-empty-icon {
+    width: 65px;
+
+    height: 65px;
+
+    margin: 0 auto 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #f2f7f9;
+
+    font-size: 28px;
+}
+
+.notice-empty h3 {
+    margin: 0 0 5px;
+
+    color: #555;
+
+    font-size: 16px;
+}
+
+.notice-empty p {
+    margin: 0;
+
+    color: #999;
+
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .notice-box {
+        padding: 20px;
+
+        border-radius: 15px;
+    }
+
+    .notice-list-header {
+        padding: 18px 20px;
+    }
+
+    .notice-list-header h2 {
+        font-size: 18px;
+    }
+
+    .notice-list-item {
+        padding: 17px 20px;
+    }
+
+    .notice-list-content h3 {
+        font-size: 14px;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 480px) {
+
+    .notice-box {
+        padding: 16px;
+
+        border-radius: 13px;
+    }
+
+    .notice-box h2 {
+        font-size: 17px;
+
+        margin-bottom: 16px;
+    }
+
+    .notice-box input {
+        height: 42px;
+
+        font-size: 13px;
+    }
+
+    .notice-box textarea {
+        min-height: 110px;
+
+        font-size: 13px;
+    }
+
+    .notice-box button {
+        height: 42px;
+
+        font-size: 13px;
+    }
+
+
+    .notice-list-header {
+        padding: 16px;
+    }
+
+    .notice-list-header h2 {
+        font-size: 17px;
+    }
+
+    .notice-list-header p {
+        font-size: 11px;
+    }
+
+
+    .notice-list-item {
+        gap: 10px;
+
+        padding: 15px 16px;
+    }
+
+
+    .notice-list-icon {
+        width: 36px;
+
+        height: 36px;
+
+        min-width: 36px;
+
+        border-radius: 10px;
+
+        font-size: 15px;
+    }
+
+
+    .notice-list-content {
+        padding-right: 25px;
+    }
+
+
+    .notice-list-content h3 {
+        font-size: 13px;
+    }
+
+    .notice-list-content p {
+        font-size: 12px;
+
+        line-height: 1.5;
+    }
+
+
+    .notice-meta {
+        gap: 8px;
+
+        font-size: 10px;
+    }
+
+
+    .notice-delete-btn {
+        right: 12px;
+
+        width: 28px;
+
+        height: 28px;
+
+        font-size: 12px;
+    }
+
+}
+
+/* =========================================
+   NOTICE FORM HEADER
+========================================= */
+
+.notice-form-header {
+    margin-bottom: 20px;
+}
+
+.notice-form-header h2 {
+    margin: 0;
+    color: #04547c;
+    font-size: 20px;
+}
+
+.notice-form-header p {
+    margin: 5px 0 0;
+    color: #888;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   FORM GROUP
+========================================= */
+
+.notice-form-group {
+    margin-bottom: 16px;
+}
+
+.notice-form-group label {
+    display: block;
+    margin-bottom: 7px;
+
+    color: #444;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   SELECT
+========================================= */
+
+.notice-form-group select {
+    width: 100%;
+    height: 44px;
+
+    padding: 0 12px;
+
+    border: 1px solid #dce5ea;
+    border-radius: 9px;
+
+    background: #f9fbfc;
+
+    color: #333;
+
+    font-family: inherit;
+    font-size: 13px;
+
+    outline: none;
+
+    cursor: pointer;
+
+    transition: .25s ease;
+}
+
+.notice-form-group select:focus {
+    background: #fff;
+
+    border-color: #04547c;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(4, 84, 124, .08);
+}
+
+
+/* =========================================
+   TWO OPTIONS SIDE BY SIDE
+========================================= */
+
+.notice-options {
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 14px;
+}
+
+
+/* =========================================
+   PUBLISH BUTTON
+========================================= */
+
+.publish-notice-btn {
+    width: 100%;
+
+    height: 44px;
+
+    margin-top: 2px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #04547c,
+            #087eae
+        );
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .25s ease;
+}
+
+.publish-notice-btn:hover {
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 7px 18px
+        rgba(4, 84, 124, .25);
+}
+
+.publish-notice-btn:disabled {
+    opacity: .6;
+
+    cursor: not-allowed;
+
+    transform: none;
+
+    box-shadow: none;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .notice-options {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+}

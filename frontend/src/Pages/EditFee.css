@@ -1,0 +1,560 @@
+/* =====================================================
+   EDIT FEE PAGE
+===================================================== */
+
+.edit-fee-page {
+    min-height: 100vh;
+    padding: 28px 18px 50px;
+    box-sizing: border-box;
+
+    background: #f4f7fb;
+    color: #12344d;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.edit-fee-header {
+    max-width: 1100px;
+    margin: 0 auto 25px;
+}
+
+
+.edit-fee-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-bottom: 18px;
+    padding: 0;
+
+    border: none;
+    background: transparent;
+
+    color: #045f88;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+
+.edit-fee-back:hover {
+    color: #033f5d;
+    transform: translateX(-3px);
+}
+
+
+/* =====================================================
+   TITLE
+===================================================== */
+
+.edit-fee-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.edit-fee-icon {
+    width: 62px;
+    height: 62px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 14px;
+
+    background: #e7f3f8;
+    color: #045f88;
+
+    font-size: 26px;
+}
+
+
+.edit-fee-title h1 {
+    margin: 0;
+
+    color: #103b5b;
+
+    font-size: 34px;
+    font-weight: 700;
+}
+
+
+.edit-fee-title p {
+    margin: 5px 0 0;
+
+    color: #718290;
+
+    font-size: 15px;
+}
+
+
+/* =====================================================
+   FORM CARD
+===================================================== */
+
+.edit-fee-card {
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    padding: 28px;
+
+    box-sizing: border-box;
+
+    background: #ffffff;
+
+    border: 1px solid #dce5ec;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 3px 12px
+        rgba(25, 55, 80, 0.035);
+}
+
+
+/* =====================================================
+   SECTION
+===================================================== */
+
+.edit-fee-section {
+    padding: 5px 0 28px;
+
+    margin-bottom: 25px;
+
+    border-bottom: 1px solid #edf1f4;
+}
+
+
+.edit-fee-section:last-of-type {
+    margin-bottom: 0;
+}
+
+
+/* =====================================================
+   SECTION TITLE
+===================================================== */
+
+.edit-fee-section-title {
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    margin-bottom: 21px;
+
+    color: #17425e;
+
+    font-size: 16px;
+    font-weight: 700;
+}
+
+
+.edit-fee-section-title svg {
+    color: #045f88;
+}
+
+
+/* =====================================================
+   FORM GRID
+===================================================== */
+
+.edit-fee-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px 25px;
+}
+
+
+/* =====================================================
+   FORM GROUP
+===================================================== */
+
+.edit-fee-group {
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+}
+
+
+.edit-fee-group label {
+    margin-bottom: 8px;
+
+    color: #415d70;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+
+.edit-fee-group label span {
+    margin-left: 3px;
+
+    color: #dc3545;
+}
+
+
+/* =====================================================
+   INPUT / SELECT / TEXTAREA
+===================================================== */
+
+.edit-fee-group input,
+.edit-fee-group select,
+.edit-fee-group textarea {
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 12px 13px;
+
+    border: 1px solid #d6e0e7;
+
+    border-radius: 7px;
+
+    background: #ffffff;
+
+    color: #29485d;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+
+.edit-fee-group input {
+    height: 45px;
+}
+
+
+.edit-fee-group select {
+    height: 45px;
+
+    cursor: pointer;
+}
+
+
+.edit-fee-group textarea {
+    resize: vertical;
+
+    min-height: 105px;
+
+    line-height: 1.5;
+}
+
+
+.edit-fee-group input::placeholder,
+.edit-fee-group textarea::placeholder {
+    color: #a0adb6;
+}
+
+
+/* =====================================================
+   FOCUS
+===================================================== */
+
+.edit-fee-group input:focus,
+.edit-fee-group select:focus,
+.edit-fee-group textarea:focus {
+
+    border-color: #4b91b5;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(4, 95, 136, 0.08);
+
+    background: #fcfeff;
+}
+
+
+/* =====================================================
+   FULL WIDTH
+===================================================== */
+
+.edit-fee-full {
+    grid-column: 1 / -1;
+}
+
+
+/* =====================================================
+   NUMBER INPUT
+===================================================== */
+
+.edit-fee-group input[type="number"] {
+    appearance: textfield;
+    -moz-appearance: textfield;
+}
+
+
+.edit-fee-group input[type="number"]::-webkit-inner-spin-button,
+.edit-fee-group input[type="number"]::-webkit-outer-spin-button {
+    opacity: 1;
+}
+
+
+/* =====================================================
+   DATE INPUT
+===================================================== */
+
+.edit-fee-group input[type="date"] {
+    cursor: pointer;
+}
+
+
+/* =====================================================
+   ACTIONS
+===================================================== */
+
+.edit-fee-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    gap: 11px;
+
+    padding-top: 25px;
+}
+
+
+/* =====================================================
+   BUTTON BASE
+===================================================== */
+
+.edit-fee-actions button {
+
+    min-height: 44px;
+
+    padding: 0 19px;
+
+    border-radius: 7px;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* =====================================================
+   CANCEL
+===================================================== */
+
+.edit-fee-cancel {
+
+    border: 1px solid #d4dfe6;
+
+    background: #ffffff;
+
+    color: #526b7d;
+}
+
+
+.edit-fee-cancel:hover:not(:disabled) {
+
+    background: #f5f7f9;
+
+    border-color: #c1ced7;
+
+}
+
+
+/* =====================================================
+   SUBMIT
+===================================================== */
+
+.edit-fee-submit {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    border: none;
+
+    background: #045f88;
+
+    color: #ffffff;
+
+    box-shadow:
+        0 4px 10px
+        rgba(4, 95, 136, 0.12);
+}
+
+
+.edit-fee-submit:hover:not(:disabled) {
+
+    background: #034d70;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 5px 12px
+        rgba(4, 95, 136, 0.18);
+
+}
+
+
+/* =====================================================
+   DISABLED
+===================================================== */
+
+.edit-fee-actions button:disabled {
+
+    opacity: 0.6;
+
+    cursor: not-allowed;
+
+    transform: none;
+}
+
+
+/* =====================================================
+   LOADING
+===================================================== */
+
+.edit-fee-loading {
+
+    max-width: 1100px;
+
+    margin: 100px auto;
+
+    padding: 50px;
+
+    box-sizing: border-box;
+
+    text-align: center;
+
+    background: #ffffff;
+
+    border: 1px solid #dce5ec;
+
+    border-radius: 12px;
+
+    color: #607789;
+
+    font-size: 16px;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 750px) {
+
+    .edit-fee-card {
+        padding: 22px;
+    }
+
+
+    .edit-fee-grid {
+        gap: 18px;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 550px) {
+
+    .edit-fee-page {
+        padding: 18px 10px 35px;
+    }
+
+
+    .edit-fee-icon {
+        width: 52px;
+        height: 52px;
+
+        font-size: 22px;
+    }
+
+
+    .edit-fee-title {
+        gap: 11px;
+    }
+
+
+    .edit-fee-title h1 {
+        font-size: 25px;
+    }
+
+
+    .edit-fee-title p {
+        font-size: 13px;
+    }
+
+
+    .edit-fee-card {
+        padding: 18px;
+    }
+
+
+    .edit-fee-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .edit-fee-full {
+        grid-column: auto;
+    }
+
+
+    .edit-fee-actions {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+
+    .edit-fee-actions button {
+        width: 100%;
+    }
+
+}

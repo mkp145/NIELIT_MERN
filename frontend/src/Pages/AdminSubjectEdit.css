@@ -1,0 +1,495 @@
+/* =========================================================
+   ADMIN SUBJECT EDIT
+========================================================= */
+
+.admin-subject-edit {
+    min-height: 100vh;
+    background: #f4f7fb;
+    padding: 30px 40px;
+    box-sizing: border-box;
+    color: #123b63;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.subject-edit-header {
+    margin-bottom: 25px;
+}
+
+.subject-edit-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 9px 14px;
+
+    background: #fff;
+    color: #075985;
+
+    border: 1px solid #dce6ed;
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.subject-edit-back:hover {
+    background: #075985;
+    color: #fff;
+    border-color: #075985;
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.subject-edit-title {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    margin-top: 18px;
+}
+
+.subject-edit-icon {
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #e5f2f9;
+    color: #075985;
+
+    border-radius: 13px;
+
+    font-size: 22px;
+}
+
+.subject-edit-title h1 {
+    margin: 0;
+
+    color: #123b63;
+
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.subject-edit-title p {
+    margin: 5px 0 0;
+
+    color: #8293a1;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   FORM CARD
+========================================================= */
+
+.subject-edit-card {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    background: #fff;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 6px 25px rgba(20, 50, 80, .07);
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   FORM SECTION
+========================================================= */
+
+.subject-edit-section {
+    padding: 28px 32px;
+
+    border-bottom: 1px solid #edf1f4;
+}
+
+.subject-edit-section h2 {
+    margin: 0 0 22px;
+
+    color: #234766;
+
+    font-size: 17px;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   GRID
+========================================================= */
+
+.subject-edit-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px 25px;
+}
+
+
+/* =========================================================
+   FIELD
+========================================================= */
+
+.subject-edit-field {
+    display: flex;
+    flex-direction: column;
+}
+
+.subject-edit-field label {
+    margin-bottom: 8px;
+
+    color: #456176;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.subject-edit-field label span {
+    margin-left: 4px;
+
+    color: #e53935;
+}
+
+
+/* =========================================================
+   INPUT / SELECT / TEXTAREA
+========================================================= */
+
+.subject-edit-field input,
+.subject-edit-field select,
+.subject-edit-field textarea {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    background: #fff;
+
+    color: #29465f;
+
+    border: 1px solid #d7e1e8;
+    border-radius: 9px;
+
+    outline: none;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    transition:
+        border-color .2s ease,
+        box-shadow .2s ease;
+}
+
+
+/* INPUT */
+
+.subject-edit-field input {
+    height: 46px;
+
+    padding: 0 13px;
+}
+
+
+/* SELECT */
+
+.subject-edit-field select {
+    height: 46px;
+
+    padding: 0 13px;
+
+    cursor: pointer;
+}
+
+
+/* TEXTAREA */
+
+.subject-edit-field textarea {
+    min-height: 130px;
+
+    padding: 13px;
+
+    resize: vertical;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   PLACEHOLDER
+========================================================= */
+
+.subject-edit-field input::placeholder,
+.subject-edit-field textarea::placeholder {
+    color: #a5b1bb;
+}
+
+
+/* =========================================================
+   FOCUS
+========================================================= */
+
+.subject-edit-field input:focus,
+.subject-edit-field select:focus,
+.subject-edit-field textarea:focus {
+    border-color: #075985;
+
+    box-shadow:
+        0 0 0 3px rgba(7, 89, 133, .08);
+}
+
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+
+.subject-edit-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 12px;
+
+    padding: 22px 32px;
+
+    background: #fafcfd;
+
+    border-top: 1px solid #edf1f4;
+}
+
+
+/* =========================================================
+   CANCEL
+========================================================= */
+
+.subject-edit-cancel {
+    min-width: 105px;
+    height: 43px;
+
+    padding: 0 18px;
+
+    background: #fff;
+    color: #657989;
+
+    border: 1px solid #d6e0e7;
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+.subject-edit-cancel:hover {
+    background: #f1f4f6;
+    border-color: #c5d1da;
+}
+
+
+/* =========================================================
+   SAVE
+========================================================= */
+
+.subject-edit-save {
+    min-width: 140px;
+    height: 43px;
+
+    padding: 0 18px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    background: #075985;
+    color: #fff;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .25s ease;
+}
+
+.subject-edit-save:hover {
+    background: #064e70;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 6px 15px rgba(7, 89, 133, .2);
+}
+
+.subject-edit-save:active {
+    transform: scale(.98);
+}
+
+
+/* =========================================================
+   DISABLED SAVE
+========================================================= */
+
+.subject-edit-save:disabled {
+    background: #9aabb7;
+
+    cursor: not-allowed;
+
+    transform: none;
+
+    box-shadow: none;
+}
+
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.subject-edit-loading {
+    min-height: 500px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    color: #075985;
+}
+
+.subject-edit-loading svg {
+    font-size: 40px;
+
+    margin-bottom: 15px;
+}
+
+.subject-edit-loading p {
+    margin: 0;
+
+    color: #718594;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .admin-subject-edit {
+        padding: 25px;
+    }
+
+    .subject-edit-card {
+        max-width: 100%;
+    }
+
+    .subject-edit-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+    .admin-subject-edit {
+        padding: 20px 15px;
+    }
+
+    .subject-edit-title h1 {
+        font-size: 24px;
+    }
+
+    .subject-edit-section {
+        padding: 22px 18px;
+    }
+
+    .subject-edit-section h2 {
+        font-size: 16px;
+    }
+
+    .subject-edit-actions {
+        padding: 18px;
+
+        flex-direction: column-reverse;
+
+        align-items: stretch;
+    }
+
+    .subject-edit-cancel,
+    .subject-edit-save {
+        width: 100%;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .subject-edit-back {
+        width: 100%;
+
+        justify-content: center;
+    }
+
+    .subject-edit-title {
+        gap: 10px;
+    }
+
+    .subject-edit-icon {
+        width: 45px;
+        height: 45px;
+
+        font-size: 19px;
+    }
+
+    .subject-edit-title h1 {
+        font-size: 21px;
+    }
+
+    .subject-edit-title p {
+        font-size: 12px;
+    }
+
+    .subject-edit-field input,
+    .subject-edit-field select {
+        height: 44px;
+    }
+
+    .subject-edit-field textarea {
+        min-height: 110px;
+    }
+}

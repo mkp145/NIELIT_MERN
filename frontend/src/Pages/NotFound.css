@@ -1,0 +1,579 @@
+/* =====================================================
+   404 PAGE
+===================================================== */
+
+.not-found-page {
+    min-height: 100vh;
+    width: 100%;
+
+    position: relative;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    padding: 40px 20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f7fafc 0%,
+            #eef5f9 100%
+        );
+
+    color: #12344d;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+}
+
+
+/* =====================================================
+   BACKGROUND GRID
+===================================================== */
+
+.nf-bg-grid {
+    position: absolute;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    opacity: 0.45;
+
+    background-image:
+        linear-gradient(
+            rgba(4, 84, 124, 0.045) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(4, 84, 124, 0.045) 1px,
+            transparent 1px
+        );
+
+    background-size: 45px 45px;
+
+    mask-image:
+        linear-gradient(
+            to bottom,
+            black,
+            transparent 85%
+        );
+}
+
+
+/* =====================================================
+   DECORATIVE CIRCLES
+===================================================== */
+
+.nf-bg-circle {
+    position: absolute;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    border: 1px solid
+        rgba(4, 84, 124, 0.08);
+}
+
+
+/* Top right */
+
+.nf-circle-one {
+    width: 420px;
+    height: 420px;
+
+    right: -180px;
+    top: -170px;
+
+    background:
+        rgba(4, 84, 124, 0.025);
+}
+
+
+/* Bottom left */
+
+.nf-circle-two {
+    width: 320px;
+    height: 320px;
+
+    left: -150px;
+    bottom: -150px;
+
+    background:
+        rgba(4, 84, 124, 0.025);
+}
+
+
+/* =====================================================
+   MAIN CONTENT
+===================================================== */
+
+.not-found-content {
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+    max-width: 700px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+}
+
+
+/* =====================================================
+   ICON
+===================================================== */
+
+.nf-icon-box {
+    width: 76px;
+    height: 76px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 18px;
+
+    border-radius: 20px;
+
+    background: #e6f3f8;
+
+    color: #045f88;
+
+    font-size: 34px;
+
+    box-shadow:
+        0 10px 30px
+        rgba(4, 84, 124, 0.08);
+
+    animation:
+        nf-float 3s ease-in-out infinite;
+}
+
+
+/* =====================================================
+   404 NUMBER
+===================================================== */
+
+.nf-number {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    color: #0b4567;
+
+    font-size: clamp(
+        120px,
+        20vw,
+        190px
+    );
+
+    font-weight: 800;
+
+    line-height: 0.9;
+
+    letter-spacing: -10px;
+
+    margin-bottom: 22px;
+
+    user-select: none;
+}
+
+
+/* =====================================================
+   ZERO
+===================================================== */
+
+.nf-zero {
+    width: 0.85em;
+    height: 0.85em;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+
+    border-radius: 50%;
+
+    background:
+        #045f88;
+
+    color: white;
+
+    font-size: 0.27em;
+
+    letter-spacing: 0;
+
+    box-shadow:
+        0 12px 35px
+        rgba(4, 95, 136, 0.20);
+
+    animation:
+        nf-pulse 2.5s ease-in-out infinite;
+}
+
+
+/* =====================================================
+   HEADING
+===================================================== */
+
+.not-found-content h1 {
+    margin: 0;
+
+    color: #103b5b;
+
+    font-size: 32px;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+}
+
+
+/* =====================================================
+   DESCRIPTION
+===================================================== */
+
+.nf-description {
+    max-width: 500px;
+
+    margin: 12px auto 0;
+
+    color: #718096;
+
+    font-size: 16px;
+
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.nf-buttons {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    margin-top: 28px;
+}
+
+
+/* =====================================================
+   PRIMARY BUTTON
+===================================================== */
+
+.nf-primary-btn {
+    height: 48px;
+
+    padding: 0 22px;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #045f88;
+
+    color: #ffffff;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 6px 16px
+        rgba(4, 95, 136, 0.15);
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.nf-primary-btn:hover {
+    background: #034d70;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 9px 20px
+        rgba(4, 95, 136, 0.20);
+}
+
+
+/* =====================================================
+   SECONDARY BUTTON
+===================================================== */
+
+.nf-secondary-btn {
+    height: 48px;
+
+    padding: 0 22px;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    border: 1px solid #d2dee6;
+
+    border-radius: 8px;
+
+    background: #ffffff;
+
+    color: #526779;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.nf-secondary-btn:hover {
+    background: #f3f7f9;
+
+    border-color: #b9cbd6;
+
+    color: #045f88;
+
+    transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   HELP TEXT
+===================================================== */
+
+.nf-help {
+    margin: 24px 0 0;
+
+    color: #9aa8b4;
+
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.nf-footer {
+    position: absolute;
+
+    bottom: 25px;
+
+    left: 0;
+    right: 0;
+
+    z-index: 2;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    color: #8b9aa7;
+
+    font-size: 12px;
+}
+
+.nf-footer span:first-child {
+    color: #527184;
+
+    font-weight: 600;
+}
+
+.nf-footer-dot {
+    color: #b6c2ca;
+}
+
+
+/* =====================================================
+   ANIMATIONS
+===================================================== */
+
+@keyframes nf-float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+
+}
+
+
+@keyframes nf-pulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+
+}
+
+
+/* =====================================================
+   FOCUS
+===================================================== */
+
+.nf-primary-btn:focus-visible,
+.nf-secondary-btn:focus-visible {
+    outline: 3px solid
+        rgba(4, 95, 136, 0.18);
+
+    outline-offset: 3px;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .not-found-page {
+        padding: 30px 18px 80px;
+    }
+
+
+    .nf-icon-box {
+        width: 65px;
+        height: 65px;
+
+        font-size: 29px;
+
+        border-radius: 17px;
+    }
+
+
+    .nf-number {
+        font-size: 115px;
+
+        letter-spacing: -7px;
+
+        gap: 5px;
+
+        margin-bottom: 18px;
+    }
+
+
+    .not-found-content h1 {
+        font-size: 27px;
+    }
+
+
+    .nf-description {
+        font-size: 14px;
+
+        line-height: 1.6;
+    }
+
+
+    .nf-buttons {
+        width: 100%;
+
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+
+    .nf-primary-btn,
+    .nf-secondary-btn {
+        width: 100%;
+
+        max-width: 300px;
+    }
+
+
+    .nf-help {
+        max-width: 300px;
+
+        line-height: 1.5;
+    }
+
+
+    .nf-footer {
+        flex-wrap: wrap;
+
+        padding: 0 15px;
+
+        bottom: 18px;
+    }
+
+}
+
+
+/* =====================================================
+   VERY SMALL DEVICES
+===================================================== */
+
+@media (max-width: 380px) {
+
+    .nf-number {
+        font-size: 95px;
+    }
+
+    .not-found-content h1 {
+        font-size: 24px;
+    }
+
+    .nf-description {
+        font-size: 13px;
+    }
+
+}

@@ -1,0 +1,755 @@
+.back-subject-wrapper {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.back-subject-btn {
+    background: transparent;
+    border: none;
+    padding: 0;
+
+    color: #075985;
+    font-size: 18px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    transition: color 0.2s ease;
+}
+
+.back-subject-btn:hover {
+    color: #0d6efd;
+}
+
+.back-arrow {
+    font-size: 14px;
+    line-height: 1;
+}
+
+/* =========================================================
+   ADMIN SUBJECTS
+========================================================= */
+
+.admin-subjects {
+    min-height: 100vh;
+    background: #f4f7fb;
+    padding: 30px 40px;
+    box-sizing: border-box;
+    color: #123b63;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.admin-subjects-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.admin-subjects-header h1 {
+    margin: 0;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: #123b63;
+
+    font-size: 30px;
+}
+
+.admin-subjects-header h1 svg {
+    color: #075985;
+}
+
+.admin-subjects-header p {
+    margin: 6px 0 0;
+
+    color: #74889a;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   ADD BUTTON
+========================================================= */
+
+.add-subject-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 12px 18px;
+
+    background: #075985;
+    color: white;
+
+    border-radius: 9px;
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: .25s ease;
+}
+
+.add-subject-btn:hover {
+    background: #064e70;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 7px 16px rgba(7, 89, 133, .2);
+}
+
+
+/* =========================================================
+   STAT CARD
+========================================================= */
+
+.subject-stat-card {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    width: fit-content;
+
+    min-width: 210px;
+
+    padding: 18px 22px;
+
+    margin-bottom: 22px;
+
+    background: white;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 20px rgba(20, 50, 80, .06);
+}
+
+.subject-stat-icon {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: #e8f4fa;
+    color: #075985;
+
+    font-size: 20px;
+}
+
+.subject-stat-card span {
+    display: block;
+
+    color: #7b8ea0;
+
+    font-size: 13px;
+}
+
+.subject-stat-card strong {
+    display: block;
+
+    margin-top: 3px;
+
+    color: #123b63;
+
+    font-size: 24px;
+}
+
+
+/* =========================================================
+   FILTER CARD
+========================================================= */
+
+.subject-filter-card {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 18px;
+
+    margin-bottom: 14px;
+
+    background: white;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 20px rgba(20, 50, 80, .06);
+}
+
+
+/* SEARCH */
+
+.subject-search {
+    position: relative;
+
+    flex: 1;
+}
+
+.subject-search svg {
+    position: absolute;
+
+    left: 14px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #8999a8;
+
+    font-size: 14px;
+}
+
+.subject-search input {
+    width: 100%;
+    height: 45px;
+
+    box-sizing: border-box;
+
+    padding: 0 15px 0 40px;
+
+    border: 1px solid #d7e1e8;
+
+    border-radius: 9px;
+
+    outline: none;
+
+    color: #29465f;
+
+    font-size: 14px;
+}
+
+.subject-search input:focus {
+    border-color: #075985;
+
+    box-shadow:
+        0 0 0 3px rgba(7, 89, 133, .07);
+}
+
+
+/* SELECTS */
+
+.subject-filter-card select {
+    height: 45px;
+
+    min-width: 145px;
+
+    padding: 0 12px;
+
+    border: 1px solid #d7e1e8;
+
+    border-radius: 9px;
+
+    background: white;
+
+    color: #29465f;
+
+    font-size: 13px;
+
+    outline: none;
+
+    cursor: pointer;
+}
+
+.subject-filter-card select:focus {
+    border-color: #075985;
+}
+
+
+/* RESET */
+
+.subject-reset-btn {
+    width: 43px;
+    height: 43px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background: #edf5f9;
+
+    color: #075985;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+.subject-reset-btn:hover {
+    background: #075985;
+    color: white;
+}
+
+
+/* =========================================================
+   RESULTS INFO
+========================================================= */
+
+.subject-results-info {
+    margin: 12px 3px;
+
+    color: #7a8b9b;
+
+    font-size: 13px;
+}
+
+.subject-results-info span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.subject-results-info svg {
+    color: #075985;
+}
+
+.subject-results-info strong {
+    color: #075985;
+}
+
+
+/* =========================================================
+   TABLE CARD
+========================================================= */
+
+.subject-table-card {
+    background: white;
+
+    border-radius: 17px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 6px 25px rgba(20, 50, 80, .07);
+}
+
+.subject-table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.subject-table {
+    width: 100%;
+
+    min-width: 1150px;
+
+    border-collapse: collapse;
+}
+
+
+/* HEADER */
+
+.subject-table th {
+    padding: 15px;
+
+    background: #f6f9fb;
+
+    border-bottom: 1px solid #e6edf2;
+
+    text-align: left;
+
+    color: #60778c;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    letter-spacing: .5px;
+
+    white-space: nowrap;
+}
+
+
+/* BODY */
+
+.subject-table td {
+    padding: 15px;
+
+    border-bottom: 1px solid #edf1f4;
+
+    color: #526b80;
+
+    font-size: 13px;
+
+    white-space: nowrap;
+}
+
+.subject-table tbody tr {
+    transition: .2s ease;
+}
+
+.subject-table tbody tr:hover {
+    background: #f9fbfd;
+}
+
+.subject-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* =========================================================
+   SUBJECT CODE
+========================================================= */
+
+.subject-code {
+    display: inline-block;
+
+    padding: 6px 10px;
+
+    border-radius: 7px;
+
+    background: #edf5f9;
+
+    color: #075985;
+
+    font-size: 12px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   SUBJECT NAME
+========================================================= */
+
+.subject-name-cell strong {
+    display: block;
+
+    color: #203f5b;
+
+    font-size: 14px;
+}
+
+.subject-name-cell small {
+    display: block;
+
+    max-width: 240px;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    margin-top: 4px;
+
+    color: #98a5b1;
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   SEMESTER
+========================================================= */
+
+.subject-semester {
+    display: inline-block;
+
+    padding: 6px 9px;
+
+    border-radius: 7px;
+
+    background: #f0f7f2;
+
+    color: #23834b;
+
+    font-size: 11px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   CREDITS
+========================================================= */
+
+.subject-credits {
+    color: #075985;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   TYPE
+========================================================= */
+
+.subject-type {
+    color: #60788e;
+
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.subject-status {
+    display: inline-block;
+
+    padding: 6px 10px;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+
+    font-weight: 700;
+}
+
+.subject-status.active {
+    background: #eaf8f0;
+
+    color: #21853d;
+}
+
+.subject-status.inactive {
+    background: #fff0f0;
+
+    color: #dc3545;
+}
+
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+
+.subject-actions {
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+}
+
+.subject-actions button {
+    width: 32px;
+    height: 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+
+/* VIEW */
+
+.subject-view-btn {
+    background: #edf6ff;
+    color: #1671b8;
+}
+
+.subject-view-btn:hover {
+    background: #1671b8;
+    color: white;
+}
+
+
+/* EDIT */
+
+.subject-edit-btn {
+    background: #eef8f1;
+    color: #21853d;
+}
+
+.subject-edit-btn:hover {
+    background: #21853d;
+    color: white;
+}
+
+
+/* DELETE */
+
+.subject-delete-btn {
+    background: #fff0f0;
+    color: #dc3545;
+}
+
+.subject-delete-btn:hover {
+    background: #dc3545;
+    color: white;
+}
+
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.subject-loading {
+    height: 180px;
+
+    text-align: center !important;
+
+    color: #8798a7 !important;
+}
+
+
+/* =========================================================
+   EMPTY
+========================================================= */
+
+.subject-empty {
+    height: 220px;
+
+    text-align: center !important;
+
+    color: #9aa8b4 !important;
+}
+
+.subject-empty svg {
+    display: block;
+
+    margin: 0 auto 12px;
+
+    color: #b9c5ce;
+
+    font-size: 32px;
+}
+
+.subject-empty strong {
+    display: block;
+
+    color: #6f8191;
+
+    font-size: 15px;
+}
+
+.subject-empty span {
+    display: block;
+
+    margin-top: 5px;
+
+    color: #a2adb7;
+
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .admin-subjects {
+        padding: 25px;
+    }
+
+    .subject-filter-card {
+        flex-wrap: wrap;
+    }
+
+    .subject-search {
+        flex-basis: 100%;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+    .admin-subjects {
+        padding: 20px 15px;
+    }
+
+    .admin-subjects-header {
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+    .admin-subjects-header h1 {
+        font-size: 24px;
+    }
+
+    .admin-subjects-header p {
+        font-size: 12px;
+    }
+
+    .add-subject-btn {
+        padding: 10px 13px;
+
+        font-size: 12px;
+    }
+
+    .subject-filter-card {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+    .subject-filter-card select {
+        width: 100%;
+    }
+
+    .subject-reset-btn {
+        width: 100%;
+    }
+
+    .subject-stat-card {
+        width: 100%;
+
+        box-sizing: border-box;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .admin-subjects-header {
+        flex-direction: column;
+    }
+
+    .add-subject-btn {
+        align-self: flex-start;
+    }
+
+    .admin-subjects-header h1 {
+        font-size: 22px;
+    }
+}

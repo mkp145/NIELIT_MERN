@@ -1,0 +1,435 @@
+/* =====================================================
+   ADMIN COURSE ADD PAGE
+===================================================== */
+
+.admin-course-add-page {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 20px 28px 50px;
+
+    color: #17324d;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.course-add-header {
+    margin-bottom: 25px;
+}
+
+.course-add-header h1 {
+    margin: 12px 0 5px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    font-size: 32px;
+
+    color: #102f4d;
+}
+
+.course-add-header h1 svg {
+    color: #07547c;
+}
+
+.course-add-header p {
+    margin: 0;
+
+    color: #70859a;
+
+    font-size: 16px;
+}
+
+
+/* =====================================================
+   BACK BUTTON
+===================================================== */
+
+.course-add-back {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 0;
+
+    border: none;
+
+    background: transparent;
+
+    color: #07547c;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+.course-add-back:hover {
+    color: #0d6efd;
+
+    transform: translateX(-2px);
+}
+
+
+/* =====================================================
+   FORM CARD
+===================================================== */
+
+.course-form-card {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 8px 28px rgba(31, 55, 75, .07);
+
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   FORM SECTION
+===================================================== */
+
+.course-form-section {
+    padding: 30px;
+
+    border-bottom: 1px solid #edf1f4;
+}
+
+
+/* =====================================================
+   SECTION TITLE
+===================================================== */
+
+.course-section-title {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 14px;
+
+    margin-bottom: 25px;
+}
+
+.course-section-title > svg {
+    margin-top: 3px;
+
+    color: #07547c;
+
+    font-size: 22px;
+}
+
+.course-section-title h2 {
+    margin: 0 0 5px;
+
+    color: #17324d;
+
+    font-size: 20px;
+}
+
+.course-section-title p {
+    margin: 0;
+
+    color: #8797a5;
+
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   FORM GRID
+===================================================== */
+
+.course-form-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 22px;
+}
+
+
+/* =====================================================
+   FORM GROUP
+===================================================== */
+
+.course-form-group {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+.course-form-group label {
+    color: #344f66;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+.course-form-group label span {
+    margin-left: 4px;
+
+    color: #dc3545;
+}
+
+
+/* =====================================================
+   INPUTS
+===================================================== */
+
+.course-form-group input,
+.course-form-group select,
+.course-form-group textarea {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    border: 1px solid #d8e2e9;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    background: #ffffff;
+
+    color: #243b53;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    transition: .2s ease;
+}
+
+.course-form-group input,
+.course-form-group select {
+    height: 48px;
+
+    padding: 0 14px;
+}
+
+.course-form-group textarea {
+    padding: 14px;
+
+    resize: vertical;
+
+    min-height: 130px;
+
+    line-height: 1.6;
+}
+
+
+/* =====================================================
+   PLACEHOLDER
+===================================================== */
+
+.course-form-group input::placeholder,
+.course-form-group textarea::placeholder {
+    color: #9aa8b4;
+}
+
+
+/* =====================================================
+   FOCUS
+===================================================== */
+
+.course-form-group input:focus,
+.course-form-group select:focus,
+.course-form-group textarea:focus {
+    border-color: #07547c;
+
+    box-shadow:
+        0 0 0 3px rgba(7, 84, 124, .08);
+}
+
+
+/* =====================================================
+   DESCRIPTION
+===================================================== */
+
+.course-form-section:last-of-type {
+    padding-top: 28px;
+}
+
+
+/* =====================================================
+   FORM ACTIONS
+===================================================== */
+
+.course-form-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 22px 30px;
+
+    background: #fafcfd;
+}
+
+
+/* =====================================================
+   CANCEL
+===================================================== */
+
+.course-cancel-btn {
+    height: 46px;
+
+    padding: 0 22px;
+
+    border: 1px solid #d7e0e6;
+
+    border-radius: 10px;
+
+    background: #ffffff;
+
+    color: #526b7e;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+.course-cancel-btn:hover {
+    background: #f1f5f7;
+
+    border-color: #c5d1d9;
+}
+
+
+/* =====================================================
+   SAVE
+===================================================== */
+
+.course-save-btn {
+    height: 46px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 9px;
+
+    padding: 0 24px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #07547c;
+
+    color: #ffffff;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+.course-save-btn:hover {
+    background: #064666;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 7px 18px rgba(7, 84, 124, .22);
+}
+
+.course-save-btn:active {
+    transform: scale(.98);
+}
+
+.course-save-btn:disabled {
+    opacity: .65;
+
+    cursor: not-allowed;
+
+    transform: none;
+
+    box-shadow: none;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 850px) {
+
+    .admin-course-add-page {
+        padding: 20px;
+    }
+
+    .course-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .admin-course-add-page {
+        padding: 18px 14px 35px;
+    }
+
+    .course-add-header h1 {
+        font-size: 25px;
+    }
+
+    .course-add-header p {
+        font-size: 14px;
+    }
+
+    .course-form-section {
+        padding: 22px 18px;
+    }
+
+    .course-form-actions {
+        padding: 18px;
+
+        flex-direction: column-reverse;
+
+        align-items: stretch;
+    }
+
+    .course-cancel-btn,
+    .course-save-btn {
+        width: 100%;
+    }
+
+}
