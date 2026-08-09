@@ -7,7 +7,7 @@ export default function UploadedAssignments({ assignments }) {
         try {
 
             const res = await fetch(
-                `http://localhost:5000/api/assignment/${id}`,
+                `${process.env.REACT_APP_API_URL}/api/assignment/${id}`,
                 {
                     method: "DELETE"
                 }
@@ -79,7 +79,7 @@ export default function UploadedAssignments({ assignments }) {
                         <div className="assignment-actions">
 
                             <a
-                                href={`http://localhost:5000/api/assignment/download/${item._id}`}
+                                href={`${process.env.REACT_APP_API_URL}/api/assignment/download/${item._id}`}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="download-btn"

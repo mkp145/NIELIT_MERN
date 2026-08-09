@@ -26,7 +26,7 @@ export default function Timetable() {
 
 
                 const response = await fetch(
-                    "http://localhost:5000/api/timetable"
+                    `${process.env.REACT_APP_API_URL}/api/timetable`
                 );
 
 

@@ -49,7 +49,7 @@ export default function EditFee() {
             try {
 
                 const res = await fetch(
-                    `http://localhost:5000/api/fees/${id}`
+                    `${process.env.REACT_APP_API_URL}/api/fees/${id}`
                 );
 
                 const data =
@@ -253,7 +253,7 @@ export default function EditFee() {
 
 
             const res = await fetch(
-                `http://localhost:5000/api/fees/${id}`,
+                `${process.env.REACT_APP_API_URL}/api/fees/${id}`,
                 {
                     method: "PUT",
 

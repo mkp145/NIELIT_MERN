@@ -61,7 +61,7 @@ export default function AddFee() {
             try {
 
                 const res = await fetch(
-                    "http://localhost:5000/api/courses"
+                    `${process.env.REACT_APP_API_URL}/api/courses`
                 );
 
                 const data = await res.json();
@@ -112,7 +112,7 @@ export default function AddFee() {
             try {
 
                 const res = await fetch(
-                    "http://localhost:5000/api/semesters"
+                    `${process.env.REACT_APP_API_URL}/api/semesters`
                 );
 
                 const data = await res.json();
@@ -619,7 +619,7 @@ export default function AddFee() {
 
 
             const res = await fetch(
-                "http://localhost:5000/api/fees",
+                `${process.env.REACT_APP_API_URL}/api/fees`,
                 {
                     method: "POST",
 

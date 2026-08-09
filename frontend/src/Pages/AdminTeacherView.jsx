@@ -70,7 +70,7 @@ export default function AdminTeacherView() {
                 setLoading(true);
 
                 const res = await fetch(
-                    `http://localhost:5000/api/admin/teachers/${userId}`
+                    `${process.env.REACT_APP_API_URL}/api/admin/teachers/${userId}`
                 );
 
                 const data = await res.json();

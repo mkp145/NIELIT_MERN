@@ -50,7 +50,7 @@ export default function AdminFees() {
             setLoading(true);
 
             const res = await fetch(
-                "http://localhost:5000/api/fees"
+                `${process.env.REACT_APP_API_URL}/api/fees`
             );
 
             const data = await res.json();
@@ -266,7 +266,7 @@ export default function AdminFees() {
         try {
 
             const res = await fetch(
-                `http://localhost:5000/api/fees/${id}`,
+                `${process.env.REACT_APP_API_URL}/api/fees/${id}`,
                 {
                     method: "DELETE"
                 }

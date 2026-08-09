@@ -23,7 +23,7 @@ export default function Forgot_pass() {
             setLoading(true);
 
             const res = await axios.post(
-                "http://localhost:5000/api/auth/forgot-password",
+                `${process.env.REACT_APP_API_URL}/api/auth/forgot-password`,
                 { email }
             );
 

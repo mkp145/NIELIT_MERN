@@ -204,7 +204,7 @@ export default function AdminAttendanceAdd() {
         try {
 
             const res = await fetch(
-                "http://localhost:5000/api/attendance",
+                `${process.env.REACT_APP_API_URL}/api/attendance`,
                 {
 
                     method: "POST",

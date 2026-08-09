@@ -99,7 +99,7 @@ export default function AddNotice({ teacher, admin }) {
             // =====================================
 
             const res = await fetch(
-                "http://localhost:5000/api/notice",
+                `${process.env.REACT_APP_API_URL}/api/notice`,
                 {
                     method: "POST",
 

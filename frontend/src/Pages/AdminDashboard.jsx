@@ -45,7 +45,7 @@ export default function AdminDashboard() {
 
     useEffect(() => {
 
-        fetch("http://localhost:5000/api/admin/stats")
+        fetch(`${process.env.REACT_APP_API_URL}/api/admin/stats`)
             .then(res => res.json())
             .then(data => {
 
@@ -71,7 +71,7 @@ export default function AdminDashboard() {
 
     useEffect(() => {
 
-        fetch("http://localhost:5000/api/admin/students")
+        fetch(`${process.env.REACT_APP_API_URL}/api/admin/students`)
             .then(res => res.json())
             .then(data => {
 

@@ -8,7 +8,7 @@ export default function TeacherTimetable() {
     // =====================================================
 
     const API_URL =
-        "http://localhost:5000/api/timetable";
+        `${process.env.REACT_APP_API_URL}/api/timetable`;
 
 
     // =====================================================

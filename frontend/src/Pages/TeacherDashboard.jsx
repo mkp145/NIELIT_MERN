@@ -48,7 +48,7 @@ export default function TeacherDashboard() {
 
         try {
             const res = await fetch(
-                `http://localhost:5000/api/assignment/teacher/${teacherId}`
+                `${process.env.REACT_APP_API_URL}/api/assignment/teacher/${teacherId}`
             );
 
             const data = await res.json();
@@ -65,7 +65,7 @@ export default function TeacherDashboard() {
     const loadStats = async (teacherId) => {
         try {
             const res = await fetch(
-                `http://localhost:5000/api/teacher/stats/${teacherId}`
+                `${process.env.REACT_APP_API_URL}/api/teacher/stats/${teacherId}`
             );
 
             const data = await res.json();
@@ -91,7 +91,7 @@ export default function TeacherDashboard() {
 
         if (!userId) return;
 
-        fetch(`http://localhost:5000/api/teacher/${userId}`)
+        fetch(`${process.env.REACT_APP_API_URL}/api/teacher/${userId}`)
             .then((res) => res.json())
             .then((data) => {
                 setTeacher(data);

@@ -46,7 +46,7 @@ export default function AdminSemesterEdit() {
             try {
 
                 const res = await fetch(
-                    `http://localhost:5000/api/semesters/${semesterId}`
+                    `${process.env.REACT_APP_API_URL}/api/semesters/${semesterId}`
                 );
 
                 const data = await res.json();
@@ -188,7 +188,7 @@ export default function AdminSemesterEdit() {
         try {
 
             const res = await fetch(
-                `http://localhost:5000/api/semesters/${semesterId}`,
+                `${process.env.REACT_APP_API_URL}/api/semesters/${semesterId}`,
                 {
                     method: "PUT",
 

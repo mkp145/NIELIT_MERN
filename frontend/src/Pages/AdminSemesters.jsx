@@ -27,7 +27,7 @@ export default function AdminSemesters() {
 
     useEffect(() => {
 
-        fetch("http://localhost:5000/api/semesters")
+        fetch(`${process.env.REACT_APP_API_URL}/api/semesters`)
             .then((res) => res.json())
             .then((data) => {
 
@@ -83,7 +83,7 @@ export default function AdminSemesters() {
         try {
 
             const res = await fetch(
-                `http://localhost:5000/api/semesters/${id}`,
+                `${process.env.REACT_APP_API_URL}/api/semesters/${id}`,
                 {
                     method: "DELETE"
                 }

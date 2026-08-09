@@ -25,7 +25,7 @@ export default function AdminSemesterView() {
     useEffect(() => {
 
         fetch(
-            `http://localhost:5000/api/semesters/${semesterId}`
+            `${process.env.REACT_APP_API_URL}/api/semesters/${semesterId}`
         )
             .then((res) => res.json())
             .then((data) => {

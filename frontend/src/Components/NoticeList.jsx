@@ -18,7 +18,7 @@ export default function NoticeList({ teacher, loadStats }) {
             setLoading(true);
 
             const res = await fetch(
-                "http://localhost:5000/api/notice"
+                `${process.env.REACT_APP_API_URL}/api/notice`
             );
 
             const data = await res.json();
@@ -80,7 +80,7 @@ export default function NoticeList({ teacher, loadStats }) {
         try {
 
             const res = await fetch(
-                `http://localhost:5000/api/notice/${id}`,
+                `${process.env.REACT_APP_API_URL}/api/notice/${id}`,
                 {
                     method: "DELETE"
                 }

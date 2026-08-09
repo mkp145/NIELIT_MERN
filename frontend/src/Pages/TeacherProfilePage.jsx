@@ -29,7 +29,7 @@ export default function TeacherProfilePage() {
             return;
         }
 
-        fetch(`http://localhost:5000/api/teacher/${userId}`)
+        fetch(`${process.env.REACT_APP_API_URL}/api/teacher/${userId}`)
             .then((res) => res.json())
             .then((data) => {
                 if (data.success === false) {
@@ -84,7 +84,7 @@ export default function TeacherProfilePage() {
             formData.append("photo", file);
 
             const res = await fetch(
-                `http://localhost:5000/api/teacher/upload/${userId}`,
+                `${process.env.REACT_APP_API_URL}/api/teacher/upload/${userId}`,
                 {
                     method: "PUT",
                     body: formData

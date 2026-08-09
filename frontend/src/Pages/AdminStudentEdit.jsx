@@ -63,7 +63,7 @@ export default function AdminStudentEdit() {
             try {
 
                 const res = await fetch(
-                    `http://localhost:5000/api/admin/students/${userId}`
+                    `${process.env.REACT_APP_API_URL}/api/admin/students/${userId}`
                 );
 
                 const data = await res.json();
@@ -149,7 +149,7 @@ export default function AdminStudentEdit() {
             setSaving(true);
 
             const res = await fetch(
-                `http://localhost:5000/api/admin/students/${userId}`,
+                `${process.env.REACT_APP_API_URL}/api/admin/students/${userId}`,
                 {
                     method: "PUT",
                     headers: {

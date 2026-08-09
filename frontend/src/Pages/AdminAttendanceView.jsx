@@ -44,7 +44,7 @@ export default function AdminAttendanceView() {
             try {
 
                 const res = await fetch(
-                    `http://localhost:5000/api/attendance/${attendanceId}`
+                    `${process.env.REACT_APP_API_URL}/api/attendance/${attendanceId}`
                 );
 
                 const data = await res.json();
@@ -115,7 +115,7 @@ export default function AdminAttendanceView() {
         try {
 
             const res = await fetch(
-                `http://localhost:5000/api/attendance/${attendanceId}`,
+                `${process.env.REACT_APP_API_URL}/api/attendance/${attendanceId}`,
                 {
                     method: "DELETE"
                 }

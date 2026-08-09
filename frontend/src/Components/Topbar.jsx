@@ -21,7 +21,7 @@ import {
 // API URL
 // =====================================================
 
-const API_URL = "http://localhost:5000";
+const API_URL = "https://nielit-mern.onrender.com";
 
 
 // =====================================================

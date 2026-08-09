@@ -42,7 +42,7 @@ export default function AdminReports() {
             setLoading(true);
 
             const res = await fetch(
-                "http://localhost:5000/api/admin/reports"
+                `${process.env.REACT_APP_API_URL}/api/admin/reports`
             );
 
             const data = await res.json();

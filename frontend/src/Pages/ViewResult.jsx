@@ -27,7 +27,7 @@ export default function ViewResult() {
             try {
 
                 const response = await fetch(
-                    `http://localhost:5000/api/results/${id}`
+                    `${process.env.REACT_APP_API_URL}/api/results/${id}`
                 );
 
                 const data = await response.json();

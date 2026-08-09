@@ -499,7 +499,7 @@ export default function AddResult() {
         try {
 
             const res = await fetch(
-                "http://localhost:5000/api/results",
+                `${process.env.REACT_APP_API_URL}/api/results`,
                 {
                     method: "POST",
 

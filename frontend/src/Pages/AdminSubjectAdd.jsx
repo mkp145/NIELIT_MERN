@@ -110,7 +110,7 @@ export default function AdminSubjectAdd() {
             try {
 
                 const res = await fetch(
-                    "http://localhost:5000/api/courses"
+                    `${process.env.REACT_APP_API_URL}/api/courses`
                 );
 
                 const data = await res.json();
@@ -317,7 +317,7 @@ export default function AdminSubjectAdd() {
         try {
 
             const res = await fetch(
-                "http://localhost:5000/api/subjects",
+                `${process.env.REACT_APP_API_URL}/api/subjects`,
                 {
                     method: "POST",
 

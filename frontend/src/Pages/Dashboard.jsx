@@ -46,7 +46,14 @@ export default function Dashboard() {
   }, [navigate]);
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/student/NDU202400019")
+    const userId = localStorage.getItem("userId");
+
+    if (!userId) {
+      console.error("User ID not found");
+      return;
+    }
+
+    fetch(`${process.env.REACT_APP_API_URL}/api/student/${userId}`)
       .then((res) => res.json())
       .then((data) => setStudent(data))
       .catch((err) => console.log(err));

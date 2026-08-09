@@ -19,7 +19,7 @@ export default function Profile() {
     try {
 
       const res = await axios.get(
-        `http://localhost:5000/api/student/${userId}`
+        `${process.env.REACT_APP_API_URL}/api/student/${userId}`
       );
 
       setStudent(res.data);
@@ -45,7 +45,7 @@ export default function Profile() {
     try {
 
       await axios.post(
-        `http://localhost:5000/api/student/upload-profile/${userId}`,
+        `${process.env.REACT_APP_API_URL}/api/student/upload-profile/${userId}`,
         formData,
         {
           headers: {

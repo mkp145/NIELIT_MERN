@@ -59,7 +59,7 @@ export default function AdminStudents() {
             setLoading(true);
 
             const res = await fetch(
-                "http://localhost:5000/api/admin/students"
+                `${process.env.REACT_APP_API_URL}/api/admin/students`
             );
 
             const data = await res.json();
@@ -192,7 +192,7 @@ export default function AdminStudents() {
         try {
 
             const res = await fetch(
-                `http://localhost:5000/api/admin/students/${student._id}`,
+                `${process.env.REACT_APP_API_URL}/api/admin/students/${student._id}`,
                 {
                     method: "DELETE"
                 }

@@ -36,7 +36,7 @@ export default function AdminSubjects() {
         try {
 
             const res = await fetch(
-                "http://localhost:5000/api/subjects"
+                `${process.env.REACT_APP_API_URL}/api/subjects`
             );
 
             const data = await res.json();
@@ -105,7 +105,7 @@ export default function AdminSubjects() {
         try {
 
             const res = await fetch(
-                `http://localhost:5000/api/subjects/${id}`,
+                `${process.env.REACT_APP_API_URL}/api/subjects/${id}`,
                 {
                     method: "DELETE"
                 }

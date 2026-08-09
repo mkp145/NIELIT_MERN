@@ -29,7 +29,7 @@ export default function AdminSubjectView() {
         try {
 
             const res = await fetch(
-                `http://localhost:5000/api/subjects/${subjectId}`
+                `${process.env.REACT_APP_API_URL}/api/subjects/${subjectId}`
             );
 
             const data = await res.json();
