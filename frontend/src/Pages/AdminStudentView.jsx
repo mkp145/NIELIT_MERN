@@ -10,7 +10,7 @@ import {
     FaIdCard,
     FaBook
 } from "react-icons/fa";
-// import "./AdminStudentView.css";
+import "./AdminStudentView.css";
 
 export default function AdminStudentView() {
 
