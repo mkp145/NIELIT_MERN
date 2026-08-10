@@ -820,35 +820,6 @@ Never expose:
 - `CLOUDINARY_API_SECRET`
 - `SUPABASE_ANON_KEY`
 
-## 🎥 Project Demonstration
-
-🚀 Live Demo / Project Demonstration:
-
-▶️ Watch NIELIT_MERN Demo
-
-## 📸 Screenshots
-
-Recommended screenshot directory:
-
-```
-screenshots/
-├── student-dashboard.png
-├── teacher-dashboard.png
-├── admin-dashboard.png
-├── timetable.png
-├── fees.png
-└── profile.png
-```
-
-Example:
-
-```markdown
-![Student Dashboard](screenshots/student-dashboard.png)
-
-![Teacher Dashboard](screenshots/teacher-dashboard.png)
-
-![Admin Dashboard](screenshots/admin-dashboard.png)
-```
 
 ## 🚀 Future Enhancements
 
