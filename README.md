@@ -1,4 +1,4 @@
-🎓 NIELIT_MERN
+# 🎓 NIELIT_MERN
 
 <p align="center">
   <img src="https://img.shields.io/badge/MERN-Stack-3DDC84?style=for-the-badge" />
@@ -24,7 +24,7 @@
   A full-stack university management and ERP platform built using the MERN Stack.
 </p>
 
-📖 Overview
+## 📖 Overview
 
 NIELIT_MERN is a full-stack university management and ERP platform developed using the MERN Stack.
 
@@ -32,178 +32,110 @@ The project is designed to digitize important university workflows and provide a
 
 The system follows a role-based architecture with dedicated functionality for:
 
-👨‍🎓 Students
-
-👨‍🏫 Teachers
-
-👨‍💼 Administrators
+- 👨‍🎓 Students
+- 👨‍🏫 Teachers
+- 👨‍💼 Administrators
 
 The platform includes academic management, timetable management, fee management, library information, notices, profile management, file uploads, and role-based dashboards.
 
-🎯 Objectives
+## 🎯 Objectives
 
-🎓 Digitize university operations
+- 🎓 Digitize university operations
+- 📄 Reduce manual paperwork
+- 📚 Improve access to academic services
+- 👨‍🏫 Improve communication between students and teachers
+- 🔐 Provide centralized data management
+- ⚡ Improve administrative efficiency
+- 📊 Provide role-based dashboards
+- 🗓️ Digitize timetable management
+- 💰 Manage student fee records
+- 📖 Manage library information
+- 📢 Centralize university notices
+- ☁️ Provide cloud-based profile image storage
+- 🚀 Build a scalable university ERP ecosystem
 
-📄 Reduce manual paperwork
+## ✨ Features
 
-📚 Improve access to academic services
-
-👨‍🏫 Improve communication between students and teachers
-
-🔐 Provide centralized data management
-
-⚡ Improve administrative efficiency
-
-📊 Provide role-based dashboards
-
-🗓️ Digitize timetable management
-
-💰 Manage student fee records
-
-📖 Manage library information
-
-📢 Centralize university notices
-
-☁️ Provide cloud-based profile image storage
-
-🚀 Build a scalable university ERP ecosystem
-
-✨ Features
-
-👨‍🎓 Student Portal
+### 👨‍🎓 Student Portal
 
 Students can access a dedicated dashboard containing:
 
-🏠 Dashboard
+- 🏠 Dashboard
+- 👤 My Profile
+- 📚 Courses
+- 📊 Attendance
+- 📝 Results
+- 💰 Fees
+- 📖 Library
+- 🕐 Timetable
+- 📢 Notices
+- 🔔 Notifications
 
-👤 My Profile
-
-📚 Courses
-
-📊 Attendance
-
-📝 Results
-
-💰 Fees
-
-📖 Library
-
-🕐 Timetable
-
-📢 Notices
-
-🔔 Notifications
-
-👨‍🏫 Teacher Portal
+### 👨‍🏫 Teacher Portal
 
 Teachers receive a dedicated dashboard for academic management.
 
-Features
+**Features**
 
-🏠 Teacher Dashboard
+- 🏠 Teacher Dashboard
+- 👤 Teacher Profile
+- 📤 Upload Assignment
+- 📚 Uploaded Assignments
+- 📢 Publish Notice
+- 📋 Notice List
+- ⏰ Reminders
 
-👤 Teacher Profile
-
-📤 Upload Assignment
-
-📚 Uploaded Assignments
-
-📢 Publish Notice
-
-📋 Notice List
-
-⏰ Reminders
-
-🗓️ Timetable Management
-
-Teacher Timetable Management
+**Teacher Timetable Management**
 
 Teachers can:
 
-➕ Add timetable entries
+- ➕ Add timetable entries
+- ✏️ Edit timetable entries
+- 🗑️ Delete timetable entries
+- 📅 Select class day
+- ⏰ Set class time
+- 📚 Add subject
+- 👨‍🏫 Add teacher information
+- 🎓 Select course
+- 📖 Select semester
 
-✏️ Edit timetable entries
-
-🗑️ Delete timetable entries
-
-📅 Select class day
-
-⏰ Set class time
-
-📚 Add subject
-
-👨‍🏫 Add teacher information
-
-🎓 Select course
-
-📖 Select semester
-
-👨‍💼 Admin Portal
+### 👨‍💼 Admin Portal
 
 Administrators have centralized access to university management.
 
-Features
+**Features**
 
-📊 Admin Dashboard
+- 📊 Admin Dashboard
+- 👤 Admin Profile
+- 👨‍🎓 Student Management
+- 👨‍🏫 Teacher Management
+- 🗓️ Timetable Management
+- 💰 Fee Management
+- 📖 Library Management
+- 📢 Notice Management
+- ⚙️ Administrative Operations
 
-👤 Admin Profile
-
-👨‍🎓 Student Management
-
-👨‍🏫 Teacher Management
-
-🗓️ Timetable Management
-
-💰 Fee Management
-
-📖 Library Management
-
-📢 Notice Management
-
-⚙️ Administrative Operations
-
-🗓️ Timetable Management
+## 🗓️ Timetable Management
 
 The timetable module provides a structured way to manage university schedules.
 
 Each timetable entry can contain:
 
-Field
+| Field | Description |
+|---|---|
+| 📅 Day | Day of the class |
+| ⏰ Time | Class timing |
+| 📚 Subject | Subject being taught |
+| 👨‍🏫 Teacher | Teacher name |
+| 🏫 Room | Classroom or laboratory |
+| 🎓 Course | Course information |
+| 📖 Semester | Semester information |
 
-Description
-
-📅 Day
-
-Day of the class
-
-⏰ Time
-
-Class timing
-
-📚 Subject
-
-Subject being taught
-
-👨‍🏫 Teacher
-
-Teacher name
-
-🏫 Room
-
-Classroom or laboratory
-
-🎓 Course
-
-Course information
-
-📖 Semester
-
-Semester information
-
-Day Ordering
+**Day Ordering**
 
 Timetable entries are sorted:
 
+```
 Monday
 Tuesday
 Wednesday
@@ -211,11 +143,13 @@ Thursday
 Friday
 Saturday
 Sunday
+```
 
 Entries within the same day are also sorted by time.
 
-Example
+**Example**
 
+```json
 {
   "day": "Monday",
   "time": "09:00 AM - 10:00 AM",
@@ -225,38 +159,42 @@ Example
   "course": "B.Tech CSE",
   "semester": "4"
 }
+```
 
-💰 Fee Management
+## 💰 Fee Management
 
 The fee module maintains student payment information.
 
-Fee Fields
+**Fee Fields**
 
-Student ID
-Student Name
-Course
-Semester
-Fee Type
-Total Amount
-Paid Amount
-Due Amount
-Status
-Payment Date
-Transaction ID
-Remarks
+- Student ID
+- Student Name
+- Course
+- Semester
+- Fee Type
+- Total Amount
+- Paid Amount
+- Due Amount
+- Status
+- Payment Date
+- Transaction ID
+- Remarks
 
-Automatic Calculation
+**Automatic Calculation**
 
+```
 Due Amount = Total Amount - Paid Amount
+```
 
-Payment Status
+**Payment Status**
 
-🟢 Paid
-🟡 Partial
-🔴 Pending
+- 🟢 Paid
+- 🟡 Partial
+- 🔴 Pending
 
-Example
+**Example**
 
+```json
 {
   "studentId": "S001",
   "studentName": "Rahul Sharma",
@@ -271,39 +209,33 @@ Example
   "transactionId": "TXN20260001",
   "remarks": "First installment paid"
 }
+```
 
-Validation
+**Validation**
 
 The backend validates:
 
-Total amount must be greater than zero
+- Total amount must be greater than zero
+- Paid amount cannot be negative
+- Paid amount cannot exceed total amount
+- Required student information must be provided
 
-Paid amount cannot be negative
-
-Paid amount cannot exceed total amount
-
-Required student information must be provided
-
-📖 Library Management
+## 📖 Library Management
 
 The library module stores information about books issued to students.
 
-Library Fields
+**Library Fields**
 
-📚 Book Name
+- 📚 Book Name
+- ✍️ Author
+- 🔢 ISBN
+- 📅 Issue Date
+- 📅 Return Date
+- 📌 Status
 
-✍️ Author
+**Example**
 
-🔢 ISBN
-
-📅 Issue Date
-
-📅 Return Date
-
-📌 Status
-
-Example
-
+```json
 {
   "bookName": "An Introduction to Programming",
   "author": "John Doe",
@@ -311,45 +243,43 @@ Example
   "issueDate": "2026-08-07",
   "status": "Issued"
 }
+```
 
-📢 Notice Management
+## 📢 Notice Management
 
 The notice module provides centralized university announcements.
 
-Notice Fields
+**Notice Fields**
 
-📌 Notice Title
+- 📌 Notice Title
+- 📝 Notice Description
+- 👨‍🏫 Teacher Name
+- 📅 Creation Date
 
-📝 Notice Description
+**Example**
 
-👨‍🏫 Teacher Name
-
-📅 Creation Date
-
-Example
-
+```json
 {
   "title": "Internal Examination Schedule",
   "notice": "The internal examinations will begin from Monday.",
   "teacherName": "Prof. Anjali Verma"
 }
+```
 
-🖼️ Profile Image Upload
+## 🖼️ Profile Image Upload
 
 Profile image uploads use Multer + Cloudinary.
 
-Technologies
+**Technologies**
 
-☁️ Cloudinary
+- ☁️ Cloudinary
+- 📦 Multer
+- 📦 multer-storage-cloudinary
+- 🗄️ MongoDB
 
-📦 Multer
+**Upload Flow**
 
-📦 multer-storage-cloudinary
-
-🗄️ MongoDB
-
-Upload Flow
-
+```
 React Frontend
       │
       ▼
@@ -366,132 +296,108 @@ Image URL
       │
       ▼
 MongoDB
+```
 
-Supported Formats
+**Supported Formats**
 
-JPG
-JPEG
-PNG
-WEBP
+- JPG
+- JPEG
+- PNG
+- WEBP
 
-🔐 Security
+## 🔐 Security
 
 The project uses:
 
-🔐 Authentication
+- 🔐 Authentication
+- 🛡️ Role-based access
+- 🔒 Protected routes
+- 🔑 Environment variables
+- ☁️ Secure cloud image storage
+- 🗄️ Centralized MongoDB database
+- ✅ Backend validation
+- 🚫 Sensitive credentials excluded from Git
 
-🛡️ Role-based access
+Sensitive credentials should be stored in `.env` files and never committed to GitHub.
 
-🔒 Protected routes
+## 🛠️ Tech Stack
 
-🔑 Environment variables
-
-☁️ Secure cloud image storage
-
-🗄️ Centralized MongoDB database
-
-✅ Backend validation
-
-🚫 Sensitive credentials excluded from Git
-
-Sensitive credentials should be stored in .env files and never committed to GitHub.
-
-🛠️ Tech Stack
-
-Frontend
+### Frontend
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,js,html,css" height="60" />
 </p>
 
-React.js
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- React Router
+- React Icons
+- Fetch API
 
-JavaScript
-
-HTML5
-
-CSS3
-
-React Router
-
-React Icons
-
-Fetch API
-
-Backend
+### Backend
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express" height="60" />
 </p>
 
-Node.js
+- Node.js
+- Express.js
+- REST APIs
+- JavaScript
+- Mongoose
+- Multer
+- CRUD operations
 
-Express.js
-
-REST APIs
-
-JavaScript
-
-Mongoose
-
-Multer
-
-CRUD operations
-
-Database
+### Database
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mongodb" height="60" />
 </p>
 
-MongoDB
-
-Mongoose ODM
+- MongoDB
+- Mongoose ODM
 
 MongoDB stores application data including:
 
-Users
-Students
-Teachers
-Admins
-Timetable
-Fees
-Notices
-Library
-Profiles
+- Users
+- Students
+- Teachers
+- Admins
+- Timetable
+- Fees
+- Notices
+- Library
+- Profiles
 
-Cloud & Storage
+### Cloud & Storage
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cloudinary" height="60" />
 </p>
 
-Cloudinary
-
-Multer
-
-multer-storage-cloudinary
+- Cloudinary
+- Multer
+- multer-storage-cloudinary
 
 Cloudinary is used for profile image and media storage.
 
-Development Tools
+### Development Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=vscode,git,github,postman,npm" height="60" />
 </p>
 
-Visual Studio Code
+- Visual Studio Code
+- Git
+- GitHub
+- Postman
+- npm
 
-Git
+## 🏗️ System Architecture
 
-GitHub
-
-Postman
-
-npm
-
-🏗️ System Architecture
-
+```
                  ┌──────────────────────┐
                  │      NIELIT ERP      │
                  └──────────┬───────────┘
@@ -532,9 +438,11 @@ npm
                  ┌──────────────────────┐
                  │      Cloudinary      │
                  └──────────────────────┘
+```
 
-👥 Role-Based Architecture
+## 👥 Role-Based Architecture
 
+```
                     NIELIT_MERN
                          │
           ┌──────────────┼──────────────┐
@@ -545,9 +453,11 @@ npm
           ▼              ▼              ▼
       Academic        Academic       University
       Services        Management     Management
+```
 
-📂 Project Structure
+## 📂 Project Structure
 
+```
 NIELIT_MERN/
 │
 ├── frontend/
@@ -602,51 +512,27 @@ NIELIT_MERN/
 │
 ├── .gitignore
 └── README.md
+```
 
-🔗 API Endpoints
+## 🔗 API Endpoints
 
-Timetable API
+### Timetable API
 
-Method
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/timetable` | Get all timetable entries |
+| GET | `/api/timetable/:id` | Get one timetable entry |
+| POST | `/api/timetable` | Add timetable entry |
+| PUT | `/api/timetable/:id` | Update timetable entry |
+| DELETE | `/api/timetable/:id` | Delete timetable entry |
 
-Endpoint
+**Add Timetable Example**
 
-Description
-
-GET
-
-/api/timetable
-
-Get all timetable entries
-
-GET
-
-/api/timetable/:id
-
-Get one timetable entry
-
-POST
-
-/api/timetable
-
-Add timetable entry
-
-PUT
-
-/api/timetable/:id
-
-Update timetable entry
-
-DELETE
-
-/api/timetable/:id
-
-Delete timetable entry
-
-Add Timetable Example
-
+```
 POST /api/timetable
+```
 
+```json
 {
   "day": "Monday",
   "time": "09:00 AM - 10:00 AM",
@@ -656,59 +542,35 @@ POST /api/timetable
   "course": "B.Tech CSE",
   "semester": "4"
 }
+```
 
-💰 Fee API
+### 💰 Fee API
 
-Method
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/fees` | Get all fee records |
+| GET | `/api/fees/:id` | Get one fee record |
+| POST | `/api/fees` | Add fee record |
+| PUT | `/api/fees/:id` | Update fee record |
+| DELETE | `/api/fees/:id` | Delete fee record |
 
-Endpoint
+### 🖼️ Profile Upload API
 
-Description
-
-GET
-
-/api/fees
-
-Get all fee records
-
-GET
-
-/api/fees/:id
-
-Get one fee record
-
-POST
-
-/api/fees
-
-Add fee record
-
-PUT
-
-/api/fees/:id
-
-Update fee record
-
-DELETE
-
-/api/fees/:id
-
-Delete fee record
-
-🖼️ Profile Upload API
-
+```
 POST /api/upload-profile/:id
+```
 
 The request uses:
 
-multipart/form-data
+- `multipart/form-data`
 
 Field:
 
-image
+- `image`
 
 Upload flow:
 
+```
 Frontend
    ↓
 Multer
@@ -718,76 +580,73 @@ Cloudinary
 Image URL
    ↓
 MongoDB
+```
 
-🧪 Validation
+## 🧪 Validation
 
-Timetable Validation
+### Timetable Validation
 
 Required:
 
-Day
-Time
-Subject
-Teacher
+- Day
+- Time
+- Subject
+- Teacher
 
 Optional:
 
-Room
-Course
-Semester
+- Room
+- Course
+- Semester
 
-Fee Validation
+### Fee Validation
 
 Required:
 
-Student ID
-Student Name
-Course
-Semester
-Fee Type
-Total Amount
+- Student ID
+- Student Name
+- Course
+- Semester
+- Fee Type
+- Total Amount
 
 Invalid records are rejected when:
 
-Total amount <= 0
-Paid amount < 0
-Paid amount > Total amount
-Required fields are missing
+- Total amount <= 0
+- Paid amount < 0
+- Paid amount > Total amount
+- Required fields are missing
 
-📱 Responsive Design
+## 📱 Responsive Design
 
 The frontend is designed for:
 
-🖥️ Desktop
-
-💻 Laptop
-
-📱 Mobile
-
-📟 Tablet
+- 🖥️ Desktop
+- 💻 Laptop
+- 📱 Mobile
+- 📟 Tablet
 
 Responsive functionality includes:
 
-Collapsible sidebar
+- Collapsible sidebar
+- Responsive navigation
+- Mobile-friendly forms
+- Responsive cards
+- Adaptive layouts
 
-Responsive navigation
-
-Mobile-friendly forms
-
-Responsive cards
-
-Adaptive layouts
-
-🧪 API Testing
+## 🧪 API Testing
 
 APIs can be tested using Postman.
 
 Example:
 
+```
 POST http://localhost:5000/api/timetable
+```
 
 Request body:
 
+```json
 {
   "day": "Monday",
   "time": "10:00 AM - 11:00 AM",
@@ -797,24 +656,32 @@ Request body:
   "course": "B.Tech CSE",
   "semester": "4"
 }
+```
 
-⚙️ Installation
+## ⚙️ Installation
 
-1. Clone Repository
+### 1. Clone Repository
 
+```bash
 git clone https://github.com/Prateek-Dhar-Dwivedi/NIELIT_MERN.git
+```
 
-2. Enter Project
+### 2. Enter Project
 
+```bash
 cd NIELIT_MERN
+```
 
-🔧 Backend Setup
+### 🔧 Backend Setup
 
+```bash
 cd backend
 npm install
+```
 
-Create .env:
+Create `.env`:
 
+```
 PORT=5000
 
 MONGO_URI=your_mongodb_connection_string
@@ -822,59 +689,73 @@ MONGO_URI=your_mongodb_connection_string
 CLOUDINARY_CLOUD_NAME=your_cloudinary_cloud_name
 CLOUDINARY_API_KEY=your_cloudinary_api_key
 CLOUDINARY_API_SECRET=your_cloudinary_api_secret
+```
 
 Start backend:
 
+```bash
 npm start
+```
 
 For development:
 
+```bash
 npm run dev
+```
 
 Backend:
 
+```
 http://localhost:5000
+```
 
-💻 Frontend Setup
+### 💻 Frontend Setup
 
 Open another terminal:
 
+```bash
 cd frontend
 npm install
 npm start
+```
 
 Frontend:
 
+```
 http://localhost:3000
+```
 
-🔐 Environment Variables
+## 🔐 Environment Variables
 
 Never commit secrets to GitHub.
 
-Recommended .gitignore:
+Recommended `.gitignore`:
 
+```
 node_modules/
 .env
 .env.local
 build/
 dist/
+```
 
 Never expose:
 
-MONGO_URI
-CLOUDINARY_API_KEY
-CLOUDINARY_API_SECRET
+- `MONGO_URI`
+- `CLOUDINARY_API_KEY`
+- `CLOUDINARY_API_SECRET`
 
-🎥 Project Demonstration
+## 🎥 Project Demonstration
 
 🚀 Live Demo / Project Demonstration:
 
 ▶️ Watch NIELIT_MERN Demo
 
-📸 Screenshots
+## 📸 Screenshots
 
 Recommended screenshot directory:
 
+```
 screenshots/
 ├── student-dashboard.png
 ├── teacher-dashboard.png
@@ -882,102 +763,77 @@ screenshots/
 ├── timetable.png
 ├── fees.png
 └── profile.png
+```
 
 Example:
 
+```markdown
 ![Student Dashboard](screenshots/student-dashboard.png)
 
 ![Teacher Dashboard](screenshots/teacher-dashboard.png)
 
 ![Admin Dashboard](screenshots/admin-dashboard.png)
+```
 
-🚀 Future Enhancements
+## 🚀 Future Enhancements
 
 Possible future improvements:
 
-📝 Online Examination System
+- 📝 Online Examination System
+- 📊 Advanced Attendance Management
+- 💳 Online Fee Payment
+- 🎯 Placement Cell Dashboard
+- 🤖 AI-Powered Student Assistant
+- 📚 Learning Management System
+- 🔔 Real-Time Notifications
+- 📱 Mobile Application
+- 📧 Email Notifications
+- 📄 PDF Report Generation
+- 🔍 Advanced Search and Filtering
+- ⚠️ Timetable Conflict Detection
+- 📈 Academic Analytics
+- 🧑‍💻 Assignment Submission System
+- 📊 Student Performance Analytics
 
-📊 Advanced Attendance Management
-
-💳 Online Fee Payment
-
-🎯 Placement Cell Dashboard
-
-🤖 AI-Powered Student Assistant
-
-📚 Learning Management System
-
-🔔 Real-Time Notifications
-
-📱 Mobile Application
-
-📧 Email Notifications
-
-📄 PDF Report Generation
-
-🔍 Advanced Search and Filtering
-
-⚠️ Timetable Conflict Detection
-
-📈 Academic Analytics
-
-🧑‍💻 Assignment Submission System
-
-📊 Student Performance Analytics
-
-📌 Development Highlights
+## 📌 Development Highlights
 
 This project demonstrates practical experience with:
 
-Full-stack MERN development
+- Full-stack MERN development
+- React component architecture
+- React Router
+- REST API development
+- Express.js backend
+- MongoDB integration
+- Mongoose schemas
+- CRUD operations
+- Backend validation
+- Frontend validation
+- Role-based dashboards
+- File upload handling
+- Cloudinary integration
+- Multer middleware
+- Responsive UI design
+- Git and GitHub
+- Postman API testing
 
-React component architecture
-
-React Router
-
-REST API development
-
-Express.js backend
-
-MongoDB integration
-
-Mongoose schemas
-
-CRUD operations
-
-Backend validation
-
-Frontend validation
-
-Role-based dashboards
-
-File upload handling
-
-Cloudinary integration
-
-Multer middleware
-
-Responsive UI design
-
-Git and GitHub
-
-Postman API testing
-
-🌟 Why NIELIT_MERN?
+## 🌟 Why NIELIT_MERN?
 
 Traditional university management can involve multiple disconnected systems and manual processes.
 
 NIELIT_MERN aims to bring important services together into one centralized digital platform.
 
-BEFORE
+**BEFORE**
 
+```
 Students  → Multiple Systems
 Teachers  → Manual Processes
 Admin     → Separate Records
+```
 
+**AFTER**
 
-AFTER
-
+```
                     NIELIT_MERN
                          │
           ┌──────────────┼──────────────┐
@@ -987,11 +843,13 @@ AFTER
           └──────────────┼──────────────┘
                          │
                   Centralized ERP
+```
 
-🎯 Project Goals
+## 🎯 Project Goals
 
 The long-term goal of NIELIT_MERN is to create a modern digital university ecosystem that connects:
 
+```
 Students
    │
    ├── Academic Services
@@ -1014,67 +872,72 @@ Admins
    ├── Fees
    ├── Library
    └── System Administration
+```
 
-👨‍💻 Developer
+## 👨‍💻 Developer
 
-Prateek Dhar Dwivedi
+**Prateek Dhar Dwivedi**
 
 B.Tech CSE — Artificial Intelligence & Machine Learning
 
-Interests
+**Interests**
 
-🤖 Artificial Intelligence
+- 🤖 Artificial Intelligence
+- 🧠 Machine Learning
+- 💻 Full-Stack Development
+- 🌐 Web Development
+- 🎨 UI/UX
+- ⚙️ Software Engineering
 
-🧠 Machine Learning
+## 🔗 Live Link
 
-💻 Full-Stack Development
+[View NIELIT_MERN](https://nielit-mern-rho.vercel.app/)
 
-🌐 Web Development
+**GitHub**
 
-🎨 UI/UX
+[github.com/Prateek-Dhar-Dwivedi](https://github.com/Prateek-Dhar-Dwivedi)
 
-⚙️ Software Engineering
+## 🔗 Repository
 
-GitHub
+[View NIELIT_MERN on GitHub](https://github.com/Prateek-Dhar-Dwivedi/NIELIT_MERN)
 
-github.com/Prateek-Dhar-Dwivedi
 
-🔗 Repository
-
-View NIELIT_MERN on GitHub
-
-🤝 Contributing
+## 🤝 Contributing
 
 Contributions are welcome.
 
 1. Fork the repository
-
 2. Create a feature branch
 
+```bash
 git checkout -b feature/your-feature
+```
 
 3. Make your changes
-
 4. Commit
 
+```bash
 git add .
 git commit -m "Add new feature"
+```
 
 5. Push
 
+```bash
 git push origin feature/your-feature
+```
 
 6. Open a Pull Request
 
 Describe your changes and submit the Pull Request.
 
-⭐ Support
+## ⭐ Support
 
 If you like this project, consider giving the repository a Star ⭐ on GitHub.
 
 Your support helps motivate continued development.
 
-📄 License
+## 📄 License
 
 This project is developed for educational and academic purposes.
 
