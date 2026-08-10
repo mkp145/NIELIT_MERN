@@ -203,10 +203,16 @@ export default function AdminStudentView() {
                     <div className="student-profile-header">
 
                         <div className="student-big-avatar">
-
-                            {student.fullName
-                                ?.charAt(0)
-                                ?.toUpperCase()}
+{student.profileImage ? (
+    <img
+        src={student.profileImage}
+        alt={student.fullName || "Student"}
+    />
+) : (
+    student.fullName
+        ?.charAt(0)
+        ?.toUpperCase()
+)}
 
                         </div>
 
