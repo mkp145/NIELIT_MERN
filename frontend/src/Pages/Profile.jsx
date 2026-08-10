@@ -5,7 +5,7 @@ import axios from "axios";
 export default function Profile() {
 
   // Replace with logged-in user's ID later
-  const userId = "NDU202400019";
+  const userId = localStorage.getItem("userId");
 
   const [student, setStudent] = useState(null);
   const [image, setImage] = useState(null);
