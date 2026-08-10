@@ -1,9 +1,23 @@
 /* =========================================
-   ADMIN STUDENT EDIT
+   ADMIN STUDENT EDIT PAGE
 ========================================= */
 
-.student-edit-page {
+.admin-edit-page {
     width: 100%;
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.admin-edit-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    margin-bottom: 25px;
 }
 
 
@@ -11,14 +25,13 @@
    BACK BUTTON
 ========================================= */
 
-.student-edit-back {
-    display: flex;
+.admin-back-btn {
+    display: inline-flex;
     align-items: center;
     gap: 8px;
 
-    margin-bottom: 20px;
-
-    padding: 9px 14px;
+    margin-bottom: 14px;
+    padding: 8px 12px;
 
     border: none;
     border-radius: 8px;
@@ -34,41 +47,17 @@
     transition: 0.2s ease;
 }
 
-.student-edit-back:hover {
+.admin-back-btn:hover {
     background: #edf6fa;
     color: #033f5d;
 }
 
 
 /* =========================================
-   HEADER
+   HEADER TITLE
 ========================================= */
 
-.student-edit-header {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-
-    margin-bottom: 25px;
-}
-
-.student-edit-icon {
-    width: 52px;
-    height: 52px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    border-radius: 12px;
-
-    background: #edf6ff;
-    color: #04547c;
-
-    font-size: 22px;
-}
-
-.student-edit-header h1 {
+.admin-edit-header h1 {
     margin: 0;
 
     color: #222;
@@ -77,7 +66,7 @@
     font-weight: 700;
 }
 
-.student-edit-header p {
+.admin-edit-header p {
     margin: 5px 0 0;
 
     color: #777;
@@ -87,18 +76,18 @@
 
 
 /* =========================================
-   MAIN CARD
+   MAIN FORM CARD
 ========================================= */
 
-.student-edit-card {
+.admin-student-form {
     width: 100%;
     box-sizing: border-box;
 
-    background: #fff;
+    padding: 28px 30px;
+
+    background: #ffffff;
 
     border-radius: 16px;
-
-    padding: 28px 30px;
 
     box-shadow:
         0 8px 28px rgba(0, 0, 0, 0.07);
@@ -109,20 +98,41 @@
    FORM SECTION
 ========================================= */
 
-.student-edit-section {
+.edit-section {
     margin-bottom: 30px;
 }
 
-.student-edit-section:last-of-type {
-    margin-bottom: 10px;
+.edit-section:last-of-type {
+    margin-bottom: 5px;
 }
 
-.student-edit-section h2 {
-    margin: 0 0 20px;
 
-    padding-bottom: 12px;
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.edit-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 20px;
+    padding-bottom: 13px;
 
     border-bottom: 1px solid #e9eef1;
+
+    color: #04547c;
+}
+
+.edit-section-heading > svg {
+    flex-shrink: 0;
+
+    width: 20px;
+    height: 20px;
+}
+
+.edit-section-heading h2 {
+    margin: 0;
 
     color: #222;
 
@@ -130,12 +140,20 @@
     font-weight: 700;
 }
 
+.edit-section-heading p {
+    margin: 4px 0 0;
+
+    color: #888;
+
+    font-size: 13px;
+}
+
 
 /* =========================================
    FORM GRID
 ========================================= */
 
-.student-edit-grid {
+.edit-grid {
     display: grid;
 
     grid-template-columns:
@@ -146,17 +164,19 @@
 
 
 /* =========================================
-   FORM FIELD
+   FORM GROUP
 ========================================= */
 
-.student-edit-field {
+.form-group {
     display: flex;
     flex-direction: column;
 
     gap: 7px;
+
+    min-width: 0;
 }
 
-.student-edit-field label {
+.form-group label {
     color: #555;
 
     font-size: 13px;
@@ -168,40 +188,47 @@
    INPUTS
 ========================================= */
 
-.student-edit-field input,
-.student-edit-field select,
-.student-edit-field textarea {
+.form-group input,
+.form-group select,
+.form-group textarea {
     width: 100%;
-
     box-sizing: border-box;
 
     border: 1px solid #d9dfe3;
-
     border-radius: 9px;
 
     outline: none;
 
-    background: #fff;
-
+    background: #ffffff;
     color: #333;
 
     font-family: inherit;
-
     font-size: 14px;
 
     transition:
         border-color 0.2s ease,
-        box-shadow 0.2s ease;
+        box-shadow 0.2s ease,
+        background 0.2s ease;
 }
 
-.student-edit-field input,
-.student-edit-field select {
+
+/* =========================================
+   INPUT + SELECT HEIGHT
+========================================= */
+
+.form-group input,
+.form-group select {
     height: 44px;
 
     padding: 0 13px;
 }
 
-.student-edit-field textarea {
+
+/* =========================================
+   TEXTAREA
+========================================= */
+
+.form-group textarea {
     min-height: 100px;
 
     padding: 12px 13px;
@@ -214,9 +241,9 @@
    FOCUS
 ========================================= */
 
-.student-edit-field input:focus,
-.student-edit-field select:focus,
-.student-edit-field textarea:focus {
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
     border-color: #04547c;
 
     box-shadow:
@@ -228,8 +255,9 @@
    DISABLED / READONLY
 ========================================= */
 
-.student-edit-field input:disabled,
-.student-edit-field select:disabled {
+.form-group input:disabled,
+.form-group select:disabled,
+.form-group textarea:disabled {
     background: #f5f6f7;
 
     color: #888;
@@ -239,11 +267,17 @@
 
 
 /* =========================================
-   FULL WIDTH FIELD
+   HELP TEXT
 ========================================= */
 
-.student-edit-full {
-    grid-column: 1 / -1;
+.form-group small {
+    margin-top: 1px;
+
+    color: #999;
+
+    font-size: 11px;
+
+    line-height: 1.4;
 }
 
 
@@ -251,16 +285,15 @@
    ACTION BUTTONS
 ========================================= */
 
-.student-edit-actions {
+.edit-actions {
     display: flex;
 
-    justify-content: flex-end;
     align-items: center;
+    justify-content: flex-end;
 
     gap: 12px;
 
     margin-top: 25px;
-
     padding-top: 20px;
 
     border-top: 1px solid #e9eef1;
@@ -271,7 +304,7 @@
    CANCEL BUTTON
 ========================================= */
 
-.student-edit-cancel {
+.cancel-edit-btn {
     min-width: 105px;
 
     padding: 11px 18px;
@@ -290,7 +323,7 @@
     transition: 0.2s ease;
 }
 
-.student-edit-cancel:hover {
+.cancel-edit-btn:hover {
     background: #e2e6e9;
 
     color: #333;
@@ -301,10 +334,11 @@
    SAVE BUTTON
 ========================================= */
 
-.student-edit-save {
-    min-width: 140px;
+.save-student-btn {
+    min-width: 145px;
 
-    display: flex;
+    display: inline-flex;
+
     align-items: center;
     justify-content: center;
 
@@ -316,7 +350,7 @@
     border-radius: 9px;
 
     background: #04547c;
-    color: #fff;
+    color: #ffffff;
 
     font-size: 14px;
     font-weight: 600;
@@ -326,7 +360,7 @@
     transition: 0.2s ease;
 }
 
-.student-edit-save:hover {
+.save-student-btn:hover {
     background: #034362;
 
     transform: translateY(-1px);
@@ -335,11 +369,11 @@
         0 5px 14px rgba(4, 84, 124, 0.2);
 }
 
-.student-edit-save:active {
+.save-student-btn:active {
     transform: scale(0.98);
 }
 
-.student-edit-save:disabled {
+.save-student-btn:disabled {
     opacity: 0.6;
 
     cursor: not-allowed;
@@ -354,14 +388,15 @@
    LOADING
 ========================================= */
 
-.student-edit-loading {
+.admin-edit-loading {
     min-height: 300px;
 
     display: flex;
+
     align-items: center;
     justify-content: center;
 
-    background: #fff;
+    background: #ffffff;
 
     border-radius: 16px;
 
@@ -373,23 +408,11 @@
         0 8px 28px rgba(0, 0, 0, 0.07);
 }
 
+.admin-edit-loading h2 {
+    margin: 0;
 
-/* =========================================
-   ERROR
-========================================= */
-
-.student-edit-error {
-    padding: 20px;
-
-    border-radius: 12px;
-
-    background: #fff1f1;
-
-    color: #dc3545;
-
-    font-size: 14px;
-
-    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
 }
 
 
@@ -399,15 +422,11 @@
 
 @media (max-width: 900px) {
 
-    .student-edit-grid {
+    .edit-grid {
         grid-template-columns: 1fr;
     }
 
-    .student-edit-full {
-        grid-column: auto;
-    }
-
-    .student-edit-card {
+    .admin-student-form {
         padding: 24px;
     }
 }
@@ -419,39 +438,36 @@
 
 @media (max-width: 768px) {
 
-    .student-edit-header h1 {
+    .admin-edit-header h1 {
         font-size: 23px;
     }
 
-    .student-edit-header p {
+    .admin-edit-header p {
         font-size: 13px;
     }
 
-    .student-edit-icon {
-        width: 46px;
-        height: 46px;
-
-        font-size: 19px;
-    }
-
-    .student-edit-card {
+    .admin-student-form {
         padding: 20px 16px;
 
         border-radius: 13px;
     }
 
-    .student-edit-section h2 {
+    .edit-section-heading h2 {
         font-size: 17px;
     }
 
-    .student-edit-actions {
+    .edit-section-heading p {
+        font-size: 12px;
+    }
+
+    .edit-actions {
         flex-direction: column-reverse;
 
         align-items: stretch;
     }
 
-    .student-edit-cancel,
-    .student-edit-save {
+    .cancel-edit-btn,
+    .save-student-btn {
         width: 100%;
     }
 }
@@ -463,19 +479,32 @@
 
 @media (max-width: 480px) {
 
-    .student-edit-header {
-        gap: 10px;
+    .admin-edit-header {
+        margin-bottom: 18px;
     }
 
-    .student-edit-header h1 {
+    .admin-edit-header h1 {
         font-size: 20px;
     }
 
-    .student-edit-card {
+    .admin-student-form {
         padding: 18px 13px;
     }
 
-    .student-edit-back {
+    .admin-back-btn {
         font-size: 13px;
+    }
+
+    .edit-grid {
+        gap: 16px;
+    }
+
+    .edit-section {
+        margin-bottom: 25px;
+    }
+
+    .form-group input,
+    .form-group select {
+        height: 42px;
     }
 }
