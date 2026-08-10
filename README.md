@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Supabase-PDF%20Storage-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
   <img src="https://img.shields.io/badge/Cloudinary-Media%20Storage-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" />
   <img src="https://img.shields.io/badge/Multer-File%20Upload-FF6B35?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Mongoose-ODM-880000?style=for-the-badge&logo=mongoose&logoColor=white" />
@@ -305,6 +306,46 @@ MongoDB
 - PNG
 - WEBP
 
+## 📄 Document (PDF) Storage
+
+PDF documents (such as assignments, results, and reports) are stored using **Supabase Storage**.
+
+**Technologies**
+
+- 🗄️ Supabase Storage
+- 📦 Multer
+- 🗄️ MongoDB
+
+**Upload Flow**
+
+```
+React Frontend
+      │
+      ▼
+Document Upload Form
+      │
+      ▼
+Multer
+      │
+      ▼
+Supabase Storage Bucket
+      │
+      ▼
+File URL
+      │
+      ▼
+MongoDB
+```
+
+**Supported Format**
+
+- PDF
+
+**Notes**
+
+- Cloudinary is used for profile/media images, while Supabase is used specifically for storing and retrieving PDF documents.
+- Uploaded PDFs are referenced in MongoDB by their Supabase file URL.
+
 ## 🔐 Security
 
 The project uses:
@@ -374,14 +415,15 @@ MongoDB stores application data including:
 ### Cloud & Storage
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cloudinary" height="60" />
+  <img src="https://skillicons.dev/icons?i=cloudinary,supabase" height="60" />
 </p>
 
 - Cloudinary
+- Supabase Storage
 - Multer
 - multer-storage-cloudinary
 
-Cloudinary is used for profile image and media storage.
+Cloudinary is used for profile image and media storage, while Supabase is used for storing PDF documents.
 
 ### Development Tools
 
@@ -582,6 +624,34 @@ Image URL
 MongoDB
 ```
 
+### 📄 PDF Upload API
+
+```
+POST /api/upload-document
+```
+
+The request uses:
+
+- `multipart/form-data`
+
+Field:
+
+- `document`
+
+Upload flow:
+
+```
+Frontend
+   ↓
+Multer
+   ↓
+Supabase Storage
+   ↓
+File URL
+   ↓
+MongoDB
+```
+
 ## 🧪 Validation
 
 ### Timetable Validation
@@ -689,6 +759,10 @@ MONGO_URI=your_mongodb_connection_string
 CLOUDINARY_CLOUD_NAME=your_cloudinary_cloud_name
 CLOUDINARY_API_KEY=your_cloudinary_api_key
 CLOUDINARY_API_SECRET=your_cloudinary_api_secret
+
+SUPABASE_URL=your_supabase_project_url
+SUPABASE_ANON_KEY=your_supabase_anon_key
+SUPABASE_BUCKET=your_supabase_bucket_name
 ```
 
 Start backend:
@@ -744,6 +818,7 @@ Never expose:
 - `MONGO_URI`
 - `CLOUDINARY_API_KEY`
 - `CLOUDINARY_API_SECRET`
+- `SUPABASE_ANON_KEY`
 
 ## 🎥 Project Demonstration
 
@@ -812,6 +887,7 @@ This project demonstrates practical experience with:
 - Role-based dashboards
 - File upload handling
 - Cloudinary integration
+- Supabase Storage integration
 - Multer middleware
 - Responsive UI design
 - Git and GitHub
@@ -900,7 +976,6 @@ B.Tech CSE — Artificial Intelligence & Machine Learning
 ## 🔗 Repository
 
 [View NIELIT_MERN on GitHub](https://github.com/Prateek-Dhar-Dwivedi/NIELIT_MERN)
-
 
 ## 🤝 Contributing
 
