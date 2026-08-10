@@ -1,5 +1,5 @@
 /* =========================================
-   ADMIN STUDENT VIEW
+   ADMIN STUDENT VIEW PAGE
 ========================================= */
 
 .student-view-page {
@@ -8,15 +8,29 @@
 
 
 /* =========================================
+   PAGE HEADER
+========================================= */
+
+.student-view-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    margin-bottom: 22px;
+}
+
+
+/* =========================================
    BACK BUTTON
 ========================================= */
 
-.student-view-back {
-    display: flex;
+.back-btn {
+    display: inline-flex;
     align-items: center;
-    gap: 8px;
 
-    margin-bottom: 20px;
+    gap: 8px;
 
     padding: 9px 14px;
 
@@ -34,122 +48,32 @@
     transition: 0.2s ease;
 }
 
-.student-view-back:hover {
+.back-btn:hover {
     background: #edf6fa;
     color: #033f5d;
 }
 
 
 /* =========================================
-   PROFILE HEADER
+   EDIT BUTTON
 ========================================= */
 
-.student-view-profile {
-    display: flex;
-    align-items: center;
-    gap: 18px;
-
-    margin-bottom: 25px;
-
-    padding: 25px;
-
-    background: #fff;
-
-    border-radius: 16px;
-
-    box-shadow:
-        0 8px 28px rgba(0, 0, 0, 0.07);
-}
-
-
-/* =========================================
-   PROFILE IMAGE
-========================================= */
-
-.student-view-avatar {
-    width: 80px;
-    height: 80px;
-
-    flex-shrink: 0;
-
-    display: flex;
+.edit-student-btn {
+    display: inline-flex;
     align-items: center;
     justify-content: center;
 
-    overflow: hidden;
+    gap: 8px;
 
-    border-radius: 50%;
-
-    background: #edf6ff;
-
-    color: #04547c;
-
-    font-size: 32px;
-
-    border: 3px solid #e5eef3;
-}
-
-.student-view-avatar img {
-    width: 100%;
-    height: 100%;
-
-    object-fit: cover;
-}
-
-
-/* =========================================
-   PROFILE NAME
-========================================= */
-
-.student-view-profile-info {
-    flex: 1;
-}
-
-.student-view-profile-info h1 {
-    margin: 0;
-
-    color: #222;
-
-    font-size: 27px;
-    font-weight: 700;
-}
-
-.student-view-profile-info p {
-    margin: 6px 0 0;
-
-    color: #777;
-
-    font-size: 14px;
-}
-
-
-/* =========================================
-   ACTION BUTTONS
-========================================= */
-
-.student-view-actions {
-    display: flex;
-
-    align-items: center;
-
-    gap: 9px;
-}
-
-.student-view-edit-btn,
-.student-view-delete-btn {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    gap: 7px;
-
-    padding: 10px 15px;
+    padding: 10px 16px;
 
     border: none;
+    border-radius: 9px;
 
-    border-radius: 8px;
+    background: #04547c;
+    color: #ffffff;
 
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 600;
 
     cursor: pointer;
@@ -157,49 +81,34 @@
     transition: 0.2s ease;
 }
 
+.edit-student-btn:hover {
+    background: #034362;
 
-/* EDIT */
+    transform: translateY(-1px);
 
-.student-view-edit-btn {
-    background: #eef8f1;
-
-    color: #21853d;
+    box-shadow:
+        0 5px 14px rgba(4, 84, 124, 0.2);
 }
 
-.student-view-edit-btn:hover {
-    background: #21853d;
-
-    color: white;
-}
-
-
-/* DELETE */
-
-.student-view-delete-btn {
-    background: #fff0f0;
-
-    color: #dc3545;
-}
-
-.student-view-delete-btn:hover {
-    background: #dc3545;
-
-    color: white;
+.edit-student-btn:active {
+    transform: scale(0.98);
 }
 
 
 /* =========================================
-   INFORMATION CARD
+   PROFILE CARD
 ========================================= */
 
-.student-view-card {
-    background: #fff;
+.student-profile-card {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 28px 30px;
+
+    background: #ffffff;
 
     border-radius: 16px;
-
-    margin-bottom: 22px;
-
-    padding: 25px 28px;
 
     box-shadow:
         0 8px 28px rgba(0, 0, 0, 0.07);
@@ -207,74 +116,30 @@
 
 
 /* =========================================
-   CARD HEADER
+   PROFILE HEADER
 ========================================= */
 
-.student-view-card-header {
+.student-profile-header {
     display: flex;
     align-items: center;
 
-    gap: 10px;
+    gap: 18px;
 
-    margin-bottom: 20px;
+    margin-bottom: 30px;
 
-    padding-bottom: 13px;
+    padding-bottom: 25px;
 
     border-bottom: 1px solid #e9eef1;
 }
 
-.student-view-card-header svg {
-    color: #04547c;
-
-    font-size: 18px;
-}
-
-.student-view-card-header h2 {
-    margin: 0;
-
-    color: #222;
-
-    font-size: 18px;
-}
-
 
 /* =========================================
-   INFORMATION GRID
+   LARGE AVATAR
 ========================================= */
 
-.student-view-info-grid {
-    display: grid;
-
-    grid-template-columns:
-        repeat(2, minmax(0, 1fr));
-
-    gap: 20px;
-}
-
-
-/* =========================================
-   INFORMATION ITEM
-========================================= */
-
-.student-view-info-item {
-    display: flex;
-
-    align-items: flex-start;
-
-    gap: 12px;
-
-    padding: 13px;
-
-    border-radius: 10px;
-
-    background: #f8fafb;
-
-    border: 1px solid #edf0f2;
-}
-
-.student-view-info-icon {
-    width: 34px;
-    height: 34px;
+.student-big-avatar {
+    width: 78px;
+    height: 78px;
 
     flex-shrink: 0;
 
@@ -282,28 +147,157 @@
     align-items: center;
     justify-content: center;
 
-    border-radius: 8px;
+    border-radius: 50%;
 
     background: #edf6ff;
 
+    border: 3px solid #e5eef3;
+
     color: #04547c;
+
+    font-size: 30px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   PROFILE TITLE
+========================================= */
+
+.student-profile-title {
+    min-width: 0;
+}
+
+.student-profile-title h1 {
+    margin: 0;
+
+    color: #222;
+
+    font-size: 27px;
+    font-weight: 700;
+
+    word-break: break-word;
+}
+
+.student-profile-title p {
+    margin: 6px 0 4px;
+
+    color: #777;
 
     font-size: 14px;
 }
 
-.student-view-info-content {
-    min-width: 0;
+.student-profile-title span {
+    display: inline-block;
+
+    color: #04547c;
+
+    font-size: 13px;
+    font-weight: 600;
 }
 
-.student-view-info-content span {
+
+/* =========================================
+   INFORMATION SECTION
+========================================= */
+
+.student-section {
+    margin-bottom: 30px;
+}
+
+.student-section:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   SECTION TITLE
+========================================= */
+
+.student-section-title {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 18px;
+
+    padding-bottom: 12px;
+
+    border-bottom: 1px solid #e9eef1;
+}
+
+.student-section-title svg {
+    flex-shrink: 0;
+
+    color: #04547c;
+
+    font-size: 18px;
+}
+
+.student-section-title h2 {
+    margin: 0;
+
+    color: #222;
+
+    font-size: 18px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   INFORMATION GRID
+========================================= */
+
+.student-info-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 16px;
+}
+
+
+/* =========================================
+   INFORMATION BOX
+========================================= */
+
+.student-info-box {
+    min-width: 0;
+
+    padding: 15px 16px;
+
+    background: #f8fafb;
+
+    border: 1px solid #edf0f2;
+
+    border-radius: 10px;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.student-info-box:hover {
+    background: #f5f9fb;
+
+    border-color: #dfe8ed;
+}
+
+
+/* =========================================
+   INFORMATION LABEL
+========================================= */
+
+.student-info-box span {
     display: block;
 
-    margin-bottom: 4px;
+    margin-bottom: 6px;
 
     color: #888;
 
     font-size: 11px;
-
     font-weight: 600;
 
     text-transform: uppercase;
@@ -311,14 +305,20 @@
     letter-spacing: 0.4px;
 }
 
-.student-view-info-content strong {
+
+/* =========================================
+   INFORMATION VALUE
+========================================= */
+
+.student-info-box strong {
     display: block;
 
     color: #333;
 
     font-size: 14px;
-
     font-weight: 600;
+
+    line-height: 1.5;
 
     word-break: break-word;
 }
@@ -328,15 +328,14 @@
    LOADING
 ========================================= */
 
-.student-view-loading {
+.student-profile-loading {
     min-height: 300px;
 
     display: flex;
-
     align-items: center;
     justify-content: center;
 
-    background: #fff;
+    background: #ffffff;
 
     border-radius: 16px;
 
@@ -348,23 +347,11 @@
         0 8px 28px rgba(0, 0, 0, 0.07);
 }
 
+.student-profile-loading h2 {
+    margin: 0;
 
-/* =========================================
-   ERROR
-========================================= */
-
-.student-view-error {
-    padding: 20px;
-
-    border-radius: 12px;
-
-    background: #fff1f1;
-
-    color: #dc3545;
-
-    text-align: center;
-
-    font-size: 14px;
+    font-size: 16px;
+    font-weight: 500;
 }
 
 
@@ -374,7 +361,11 @@
 
 @media (max-width: 900px) {
 
-    .student-view-info-grid {
+    .student-profile-card {
+        padding: 24px;
+    }
+
+    .student-info-grid {
         grid-template-columns: 1fr;
     }
 
@@ -387,35 +378,61 @@
 
 @media (max-width: 768px) {
 
-    .student-view-profile {
-        flex-wrap: wrap;
+    .student-view-header {
+        align-items: stretch;
 
-        padding: 20px;
+        flex-direction: column;
+
+        gap: 10px;
     }
 
-    .student-view-profile-info {
-        min-width: calc(100% - 100px);
+    .back-btn {
+        align-self: flex-start;
     }
 
-    .student-view-profile-info h1 {
-        font-size: 22px;
-    }
-
-    .student-view-actions {
+    .edit-student-btn {
         width: 100%;
     }
 
-    .student-view-edit-btn,
-    .student-view-delete-btn {
-        flex: 1;
-    }
-
-    .student-view-card {
+    .student-profile-card {
         padding: 20px 16px;
+
+        border-radius: 13px;
     }
 
-    .student-view-card-header h2 {
+    .student-profile-header {
+        gap: 14px;
+
+        margin-bottom: 25px;
+
+        padding-bottom: 20px;
+    }
+
+    .student-big-avatar {
+        width: 65px;
+        height: 65px;
+
+        font-size: 25px;
+    }
+
+    .student-profile-title h1 {
+        font-size: 22px;
+    }
+
+    .student-profile-title p {
+        font-size: 13px;
+    }
+
+    .student-profile-title span {
+        font-size: 12px;
+    }
+
+    .student-section-title h2 {
         font-size: 17px;
+    }
+
+    .student-info-box {
+        padding: 13px 14px;
     }
 
 }
@@ -427,46 +444,74 @@
 
 @media (max-width: 480px) {
 
-    .student-view-profile {
+    .student-view-header {
+        margin-bottom: 18px;
+    }
+
+    .back-btn {
+        padding: 8px 10px;
+
+        font-size: 13px;
+    }
+
+    .student-profile-card {
+        padding: 18px 13px;
+    }
+
+    .student-profile-header {
+        align-items: flex-start;
+
         gap: 12px;
-
-        padding: 17px;
     }
 
-    .student-view-avatar {
-        width: 62px;
-        height: 62px;
+    .student-big-avatar {
+        width: 56px;
+        height: 56px;
 
-        font-size: 25px;
+        font-size: 22px;
     }
 
-    .student-view-profile-info {
-        min-width: calc(100% - 75px);
-    }
-
-    .student-view-profile-info h1 {
+    .student-profile-title h1 {
         font-size: 19px;
     }
 
-    .student-view-profile-info p {
+    .student-profile-title p {
+        margin-top: 4px;
+
         font-size: 12px;
     }
 
-    .student-view-actions {
-        flex-direction: column;
+    .student-section {
+        margin-bottom: 25px;
     }
 
-    .student-view-edit-btn,
-    .student-view-delete-btn {
-        width: 100%;
+    .student-section-title {
+        gap: 8px;
+
+        margin-bottom: 14px;
     }
 
-    .student-view-card {
-        padding: 17px 13px;
+    .student-section-title svg {
+        font-size: 16px;
     }
 
-    .student-view-info-item {
-        padding: 11px;
+    .student-section-title h2 {
+        font-size: 16px;
     }
 
+    .student-info-grid {
+        gap: 12px;
+    }
+
+    .student-info-box {
+        padding: 12px;
+    }
+
+    .student-info-box span {
+        font-size: 10px;
+    }
+
+    .student-info-box strong {
+        font-size: 13px;
+    }
 }
